@@ -1,0 +1,3 @@
+import StaticPage from '@/components/store/StaticPage';
+export const metadata = { title: 'Returns & refunds' };
+export default function Page() { return <StaticPage title="Returns & refunds" intro="Simple, fair returns on everything you buy." sections={[['When can I return?', 'Fresh items within 24 hours of delivery, packaged goods within 7 days, if damaged, wrong or expired.'], ['How to return', 'Open the order in My orders and tap Return / refund. Choose the items and a reason.'], ['Refunds', 'Approved refunds go back to the original payment method. In this demo, refunds are shown as status only.']]} />; }

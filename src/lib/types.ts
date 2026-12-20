@@ -1,0 +1,31 @@
+export type Variant = { id: string; label: string; mrp: number; price: number; stock: number; sku: string; storeStock?: Record<string, number> };
+export type Product = {
+  id: string; slug: string; name: string; brand: string; categoryId: string; description: string; highlights: string[];
+  images: string[]; variants: Variant[]; tags: string[]; rating: number; ratingCount: number; gst: number; popularity: number;
+  createdAt: string; featured: boolean; active: boolean;
+};
+export type Category = { id: string; slug: string; name: string; image: string; bg: string; accent: string; tagline: string; sort: number; active: boolean };
+export type Brand = { name: string; slug: string; image: string; count: number };
+export type OrderStatus = 'placed' | 'confirmed' | 'processing' | 'packed' | 'out_for_delivery' | 'delivered' | 'cancelled';
+export type PaymentMethod = 'cod' | 'online_demo';
+export type PaymentStatus = 'cod_pending' | 'cod_collected' | 'demo_simulated' | 'awaiting_demo_payment' | 'refund_processing' | 'refunded' | 'not_charged';
+export type Address = { id: string; userId: string; label: string; name: string; phone: string; line1: string; line2?: string; city: string; state: string; pincode: string; isDefault?: boolean };
+export type OrderItem = { productId: string; variantId: string; name: string; variantLabel: string; image: string; price: number; mrp: number; qty: number; gst: number };
+export type OrderEvent = { status: OrderStatus | 'return_requested' | 'refund_processing' | 'refunded' | 'payment'; note: string; at: string; by: string };
+export type Order = {
+  id: string; orderNo: string; userId: string; storeId: string; customerName: string; customerPhone: string; customerEmail: string;
+  items: OrderItem[]; subtotal: number; mrpTotal: number; discount: number; couponCode?: string; couponDiscount: number; deliveryFee: number; handlingFee: number; tax: number; total: number;
+  paymentMethod: PaymentMethod; paymentStatus: PaymentStatus; deliveryType: 'standard' | 'express'; slotId?: string; slotLabel: string; deliveryDate: string;
+  address: Omit<Address, 'id' | 'userId'>; status: OrderStatus; riderId?: string; createdAt: string; events: OrderEvent[]; zoneId?: string; notes?: string;
+};
+export type Coupon = { id: string; code: string; description: string; type: 'percent' | 'flat' | 'free_delivery'; value: number; minOrder: number; maxDiscount?: number; active: boolean; expiresAt: string; uses: number };
+export type DeliveryZone = { id: string; storeId: string; name: string; pincodes: string[]; baseFee: number; freeAbove: number; expressFee: number; expressAvailable: boolean; etaMins: number; active: boolean };
+export type DeliverySlot = { id: string; storeId: string; label: string; start: string; end: string; capacity: number; active: boolean };
+export type Banner = { id: string; title: string; subtitle: string; cta: string; href: string; images: string[]; theme: 'green' | 'dark' | 'sunset' | 'ocean' | 'berry' | 'lime'; placement: 'hero' | 'promo'; sort: number; active: boolean };
+export type Customer = { id: string; name: string; email: string; phone: string; passHash?: string; createdAt: string; blocked?: boolean; tier?: 'Gold' | 'Silver' | 'New' };
+export type Rider = { id: string; storeId: string; name: string; phone: string; vehicle: string; active: boolean };
+export type ReturnRequest = { id: string; orderNo: string; userId: string; reason: string; details: string; status: 'requested' | 'approved' | 'rejected' | 'refunded'; amount: number; createdAt: string };
+export type Notice = { id: string; userId: string; title: string; body: string; href?: string; read: boolean; at: string };
+export type Ticket = { id: string; userId: string; orderNo?: string; subject: string; message: string; status: 'open' | 'resolved'; at: string; reply?: string };
+export type Store = { id: string; name: string; city: string; address: string; phone: string; manager: string; managerEmail: string; active: boolean; openTime: string; closeTime: string };
+export type Settings = { storeName: string; supportPhone: string; supportEmail: string; handlingFee: number; currentStoreId: string };

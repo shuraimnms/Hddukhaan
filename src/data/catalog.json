@@ -1,0 +1,9118 @@
+{
+"categories": [
+{
+"id": "c01",
+"slug": "fruits-vegetables",
+"name": "Fruits & Vegetables",
+"image": "/img/c/fruits-vegetables.webp",
+"bg": "#ECF8EE",
+"accent": "#1E8E3E",
+"tagline": "Farm-fresh, picked this morning",
+"sort": 1,
+"active": true
+},
+{
+"id": "c02",
+"slug": "dairy-bread-eggs",
+"name": "Dairy, Bread & Eggs",
+"image": "/img/c/dairy-bread-eggs.webp",
+"bg": "#EEF5FD",
+"accent": "#2563EB",
+"tagline": "Morning essentials, delivered chilled",
+"sort": 2,
+"active": true
+},
+{
+"id": "c03",
+"slug": "rice-atta-dal",
+"name": "Rice, Atta & Dal",
+"image": "/img/c/rice-atta-dal.webp",
+"bg": "#FBF4E6",
+"accent": "#B7791F",
+"tagline": "Staples for every Indian kitchen",
+"sort": 3,
+"active": true
+},
+{
+"id": "c04",
+"slug": "cooking-oil-ghee",
+"name": "Cooking Oil & Ghee",
+"image": "/img/c/cooking-oil-ghee.webp",
+"bg": "#FFF8E1",
+"accent": "#C99400",
+"tagline": "Pure oils and desi ghee",
+"sort": 4,
+"active": true
+},
+{
+"id": "c05",
+"slug": "snacks-munchies",
+"name": "Snacks & Munchies",
+"image": "/img/c/snacks-munchies.webp",
+"bg": "#FFF1EC",
+"accent": "#E4572E",
+"tagline": "Crunchy, spicy, irresistible",
+"sort": 5,
+"active": true
+},
+{
+"id": "c06",
+"slug": "beverages",
+"name": "Beverages",
+"image": "/img/c/beverages.webp",
+"bg": "#F5EFEA",
+"accent": "#7C4A2D",
+"tagline": "Tea, coffee and health drinks",
+"sort": 6,
+"active": true
+},
+{
+"id": "c07",
+"slug": "cold-drinks-juices",
+"name": "Cold Drinks & Juices",
+"image": "/img/c/cold-drinks-juices.webp",
+"bg": "#FDEEF1",
+"accent": "#D6336C",
+"tagline": "Chilled sips for every mood",
+"sort": 7,
+"active": true
+},
+{
+"id": "c08",
+"slug": "bakery-cakes",
+"name": "Bakery & Cakes",
+"image": "/img/c/bakery-cakes.webp",
+"bg": "#FDF0F6",
+"accent": "#C2417A",
+"tagline": "Baked fresh every day",
+"sort": 8,
+"active": true
+},
+{
+"id": "c09",
+"slug": "personal-care",
+"name": "Personal Care",
+"image": "/img/c/personal-care.webp",
+"bg": "#EEF7F9",
+"accent": "#0E7C86",
+"tagline": "Everyday self-care",
+"sort": 9,
+"active": true
+},
+{
+"id": "c10",
+"slug": "beauty-cosmetics",
+"name": "Beauty & Cosmetics",
+"image": "/img/c/beauty-cosmetics.webp",
+"bg": "#FCEEF3",
+"accent": "#BE185D",
+"tagline": "Glow, glam and grooming",
+"sort": 10,
+"active": true
+},
+{
+"id": "c11",
+"slug": "baby-care",
+"name": "Baby Care",
+"image": "/img/c/baby-care.webp",
+"bg": "#F0F4FE",
+"accent": "#4F6BD8",
+"tagline": "Gentle care for little ones",
+"sort": 11,
+"active": true
+},
+{
+"id": "c12",
+"slug": "household-essentials",
+"name": "Household Essentials",
+"image": "/img/c/household-essentials.webp",
+"bg": "#F3F4F6",
+"accent": "#4B5563",
+"tagline": "Run your home smoothly",
+"sort": 12,
+"active": true
+},
+{
+"id": "c13",
+"slug": "cleaning-supplies",
+"name": "Cleaning Supplies",
+"image": "/img/c/cleaning-supplies.webp",
+"bg": "#EAF7F4",
+"accent": "#0F8A6C",
+"tagline": "Sparkling clean, every corner",
+"sort": 13,
+"active": true
+},
+{
+"id": "c14",
+"slug": "home-kitchen",
+"name": "Home & Kitchen",
+"image": "/img/c/home-kitchen.webp",
+"bg": "#FFF4E8",
+"accent": "#C2611A",
+"tagline": "Cookware and home needs",
+"sort": 14,
+"active": true
+},
+{
+"id": "c15",
+"slug": "electronics-accessories",
+"name": "Electronics & Accessories",
+"image": "/img/c/electronics-accessories.webp",
+"bg": "#EEF0FB",
+"accent": "#4338CA",
+"tagline": "Gadgets and accessories",
+"sort": 15,
+"active": true
+},
+{
+"id": "c16",
+"slug": "stationery-books",
+"name": "Stationery & Books",
+"image": "/img/c/stationery-books.webp",
+"bg": "#FFFBEA",
+"accent": "#A16207",
+"tagline": "For school, office and more",
+"sort": 16,
+"active": true
+},
+{
+"id": "c17",
+"slug": "pet-supplies",
+"name": "Pet Supplies",
+"image": "/img/c/pet-supplies.webp",
+"bg": "#F6F0FB",
+"accent": "#7E3FB4",
+"tagline": "Food and care for your pets",
+"sort": 17,
+"active": true
+},
+{
+"id": "c18",
+"slug": "frozen-foods",
+"name": "Frozen Foods",
+"image": "/img/c/frozen-foods.webp",
+"bg": "#EDF7FC",
+"accent": "#0284C7",
+"tagline": "Ready to cook in minutes",
+"sort": 18,
+"active": true
+},
+{
+"id": "c19",
+"slug": "meat-seafood",
+"name": "Meat & Seafood",
+"image": "/img/c/meat-seafood.webp",
+"bg": "#FDEEEE",
+"accent": "#C53030",
+"tagline": "Fresh cuts, hygienically packed",
+"sort": 19,
+"active": true
+},
+{
+"id": "c20",
+"slug": "organic-products",
+"name": "Organic Products",
+"image": "/img/c/organic-products.webp",
+"bg": "#EEF8EA",
+"accent": "#3F8F1F",
+"tagline": "Certified organic goodness",
+"sort": 20,
+"active": true
+},
+{
+"id": "c21",
+"slug": "health-wellness",
+"name": "Health & Wellness",
+"image": "/img/c/health-wellness.webp",
+"bg": "#EFF6FF",
+"accent": "#1D4ED8",
+"tagline": "Stay healthy, stay strong",
+"sort": 21,
+"active": true
+},
+{
+"id": "c22",
+"slug": "dry-fruits",
+"name": "Dry Fruits",
+"image": "/img/c/dry-fruits.webp",
+"bg": "#FAF1E8",
+"accent": "#9A5B13",
+"tagline": "Premium nuts and dry fruits",
+"sort": 22,
+"active": true
+},
+{
+"id": "c23",
+"slug": "spices-masalas",
+"name": "Spices & Masalas",
+"image": "/img/c/spices-masalas.webp",
+"bg": "#FDEFEA",
+"accent": "#C0392B",
+"tagline": "Authentic Indian flavours",
+"sort": 23,
+"active": true
+},
+{
+"id": "c24",
+"slug": "instant-food",
+"name": "Instant Food",
+"image": "/img/c/instant-food.webp",
+"bg": "#FFF6E5",
+"accent": "#D97706",
+"tagline": "Quick meals, real taste",
+"sort": 24,
+"active": true
+}
+],
+"products": [
+{
+"id": "p001",
+"slug": "fresh-bananas-robusta",
+"name": "Fresh Bananas (Robusta)",
+"brand": "HD Fresh",
+"categoryId": "c01",
+"description": "Fresh Bananas (Robusta) by HD Fresh. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/fresh-bananas-robusta-1.webp",
+"/img/p/fresh-bananas-robusta-2.webp",
+"/img/p/fresh-bananas-robusta-3.webp"
+],
+"variants": [
+{
+"id": "p001v1",
+"label": "6 pcs",
+"mrp": 60,
+"price": 45,
+"stock": 18,
+"sku": "HD0011"
+},
+{
+"id": "p001v2",
+"label": "12 pcs",
+"mrp": 115,
+"price": 84,
+"stock": 40,
+"sku": "HD0012"
+}
+],
+"tags": [
+"bestseller",
+"daily",
+"flash"
+],
+"rating": 4.1,
+"ratingCount": 881,
+"gst": 0,
+"popularity": 13035,
+"createdAt": "2026-06-14T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p002",
+"slug": "shimla-red-apples",
+"name": "Shimla Red Apples",
+"brand": "Kisan Bagh",
+"categoryId": "c01",
+"description": "Shimla Red Apples by Kisan Bagh. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/shimla-red-apples-1.webp",
+"/img/p/shimla-red-apples-2.webp",
+"/img/p/shimla-red-apples-3.webp"
+],
+"variants": [
+{
+"id": "p002v1",
+"label": "500 g",
+"mrp": 120,
+"price": 99,
+"stock": 40,
+"sku": "HD0021"
+},
+{
+"id": "p002v2",
+"label": "1 kg",
+"mrp": 230,
+"price": 185,
+"stock": 18,
+"sku": "HD0022"
+}
+],
+"tags": [
+"bestseller",
+"trending"
+],
+"rating": 4.5,
+"ratingCount": 4506,
+"gst": 0,
+"popularity": 12973,
+"createdAt": "2026-07-15T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p003",
+"slug": "green-apples-granny-smith",
+"name": "Green Apples (Granny Smith)",
+"brand": "Kisan Bagh",
+"categoryId": "c01",
+"description": "Green Apples (Granny Smith) by Kisan Bagh. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/green-apples-granny-smith-1.webp",
+"/img/p/green-apples-granny-smith-2.webp",
+"/img/p/green-apples-granny-smith-3.webp"
+],
+"variants": [
+{
+"id": "p003v1",
+"label": "4 pcs",
+"mrp": 180,
+"price": 155,
+"stock": 18,
+"sku": "HD0031"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.7,
+"ratingCount": 1349,
+"gst": 0,
+"popularity": 7024,
+"createdAt": "2026-08-09T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p004",
+"slug": "alphonso-mangoes",
+"name": "Alphonso Mangoes",
+"brand": "Green Basket",
+"categoryId": "c01",
+"description": "Alphonso Mangoes by Green Basket. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/alphonso-mangoes-1.webp",
+"/img/p/alphonso-mangoes-2.webp",
+"/img/p/alphonso-mangoes-3.webp"
+],
+"variants": [
+{
+"id": "p004v1",
+"label": "1 kg",
+"mrp": 499,
+"price": 399,
+"stock": 64,
+"sku": "HD0041"
+},
+{
+"id": "p004v2",
+"label": "2 kg",
+"mrp": 960,
+"price": 749,
+"stock": 80,
+"sku": "HD0042"
+}
+],
+"tags": [
+"trending",
+"flash"
+],
+"rating": 4.0,
+"ratingCount": 2859,
+"gst": 0,
+"popularity": 11991,
+"createdAt": "2026-08-02T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p005",
+"slug": "seedless-black-grapes",
+"name": "Seedless Black Grapes",
+"brand": "Green Basket",
+"categoryId": "c01",
+"description": "Seedless Black Grapes by Green Basket. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/seedless-black-grapes-1.webp",
+"/img/p/seedless-black-grapes-2.webp",
+"/img/p/seedless-black-grapes-3.webp"
+],
+"variants": [
+{
+"id": "p005v1",
+"label": "500 g",
+"mrp": 110,
+"price": 89,
+"stock": 25,
+"sku": "HD0051"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 4.9,
+"ratingCount": 3142,
+"gst": 0,
+"popularity": 3391,
+"createdAt": "2026-10-10T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p006",
+"slug": "fresh-strawberries",
+"name": "Fresh Strawberries",
+"brand": "Kisan Bagh",
+"categoryId": "c01",
+"description": "Fresh Strawberries by Kisan Bagh. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/fresh-strawberries-1.webp",
+"/img/p/fresh-strawberries-2.webp",
+"/img/p/fresh-strawberries-3.webp"
+],
+"variants": [
+{
+"id": "p006v1",
+"label": "200 g",
+"mrp": 149,
+"price": 119,
+"stock": 64,
+"sku": "HD0061"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.5,
+"ratingCount": 611,
+"gst": 0,
+"popularity": 850,
+"createdAt": "2026-11-08T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p007",
+"slug": "nagpur-oranges",
+"name": "Nagpur Oranges",
+"brand": "HD Fresh",
+"categoryId": "c01",
+"description": "Nagpur Oranges by HD Fresh. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/nagpur-oranges-1.webp",
+"/img/p/nagpur-oranges-2.webp",
+"/img/p/nagpur-oranges-3.webp"
+],
+"variants": [
+{
+"id": "p007v1",
+"label": "1 kg",
+"mrp": 140,
+"price": 109,
+"stock": 25,
+"sku": "HD0071"
+}
+],
+"tags": [
+"daily"
+],
+"rating": 4.8,
+"ratingCount": 869,
+"gst": 0,
+"popularity": 6327,
+"createdAt": "2026-08-15T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p008",
+"slug": "kiwi-fruit",
+"name": "Kiwi Fruit",
+"brand": "Green Basket",
+"categoryId": "c01",
+"description": "Kiwi Fruit by Green Basket. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/kiwi-fruit-1.webp",
+"/img/p/kiwi-fruit-2.webp",
+"/img/p/kiwi-fruit-3.webp"
+],
+"variants": [
+{
+"id": "p008v1",
+"label": "3 pcs",
+"mrp": 120,
+"price": 99,
+"stock": 64,
+"sku": "HD0081"
+}
+],
+"tags": [],
+"rating": 4.1,
+"ratingCount": 2952,
+"gst": 0,
+"popularity": 3532,
+"createdAt": "2026-11-09T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p009",
+"slug": "pineapple-queen",
+"name": "Pineapple (Queen)",
+"brand": "HD Fresh",
+"categoryId": "c01",
+"description": "Pineapple (Queen) by HD Fresh. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/pineapple-queen-1.webp",
+"/img/p/pineapple-queen-2.webp",
+"/img/p/pineapple-queen-3.webp"
+],
+"variants": [
+{
+"id": "p009v1",
+"label": "1 pc",
+"mrp": 99,
+"price": 79,
+"stock": 25,
+"sku": "HD0091"
+}
+],
+"tags": [
+"flash"
+],
+"rating": 4.5,
+"ratingCount": 1443,
+"gst": 0,
+"popularity": 8851,
+"createdAt": "2026-11-08T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p010",
+"slug": "watermelon-kiran",
+"name": "Watermelon (Kiran)",
+"brand": "HD Fresh",
+"categoryId": "c01",
+"description": "Watermelon (Kiran) by HD Fresh. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/watermelon-kiran-1.webp",
+"/img/p/watermelon-kiran-2.webp",
+"/img/p/watermelon-kiran-3.webp"
+],
+"variants": [
+{
+"id": "p010v1",
+"label": "1 pc (2-3 kg)",
+"mrp": 110,
+"price": 89,
+"stock": 80,
+"sku": "HD0101"
+}
+],
+"tags": [],
+"rating": 4.2,
+"ratingCount": 4604,
+"gst": 0,
+"popularity": 3698,
+"createdAt": "2026-11-11T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p011",
+"slug": "fresh-tomatoes-hybrid",
+"name": "Fresh Tomatoes (Hybrid)",
+"brand": "HD Fresh",
+"categoryId": "c01",
+"description": "Fresh Tomatoes (Hybrid) by HD Fresh. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/fresh-tomatoes-hybrid-1.webp",
+"/img/p/fresh-tomatoes-hybrid-2.webp",
+"/img/p/fresh-tomatoes-hybrid-3.webp"
+],
+"variants": [
+{
+"id": "p011v1",
+"label": "500 g",
+"mrp": 40,
+"price": 29,
+"stock": 18,
+"sku": "HD0111"
+},
+{
+"id": "p011v2",
+"label": "1 kg",
+"mrp": 78,
+"price": 55,
+"stock": 18,
+"sku": "HD0112"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.7,
+"ratingCount": 3328,
+"gst": 0,
+"popularity": 8486,
+"createdAt": "2026-06-07T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p012",
+"slug": "onions-pyaz",
+"name": "Onions (Pyaz)",
+"brand": "HD Fresh",
+"categoryId": "c01",
+"description": "Onions (Pyaz) by HD Fresh. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/onions-pyaz-1.webp",
+"/img/p/onions-pyaz-2.webp",
+"/img/p/onions-pyaz-3.webp"
+],
+"variants": [
+{
+"id": "p012v1",
+"label": "1 kg",
+"mrp": 55,
+"price": 42,
+"stock": 64,
+"sku": "HD0121"
+},
+{
+"id": "p012v2",
+"label": "2 kg",
+"mrp": 108,
+"price": 79,
+"stock": 120,
+"sku": "HD0122"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.3,
+"ratingCount": 3800,
+"gst": 0,
+"popularity": 6440,
+"createdAt": "2026-08-05T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p013",
+"slug": "potatoes-aloo",
+"name": "Potatoes (Aloo)",
+"brand": "HD Fresh",
+"categoryId": "c01",
+"description": "Potatoes (Aloo) by HD Fresh. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/potatoes-aloo-1.webp",
+"/img/p/potatoes-aloo-2.webp",
+"/img/p/potatoes-aloo-3.webp"
+],
+"variants": [
+{
+"id": "p013v1",
+"label": "1 kg",
+"mrp": 45,
+"price": 35,
+"stock": 55,
+"sku": "HD0131"
+},
+{
+"id": "p013v2",
+"label": "2 kg",
+"mrp": 88,
+"price": 66,
+"stock": 80,
+"sku": "HD0132"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.8,
+"ratingCount": 3313,
+"gst": 0,
+"popularity": 10030,
+"createdAt": "2026-07-05T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p014",
+"slug": "carrots-ooty",
+"name": "Carrots (Ooty)",
+"brand": "Kisan Bagh",
+"categoryId": "c01",
+"description": "Carrots (Ooty) by Kisan Bagh. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/carrots-ooty-1.webp",
+"/img/p/carrots-ooty-2.webp",
+"/img/p/carrots-ooty-3.webp"
+],
+"variants": [
+{
+"id": "p014v1",
+"label": "500 g",
+"mrp": 45,
+"price": 36,
+"stock": 18,
+"sku": "HD0141"
+}
+],
+"tags": [
+"daily"
+],
+"rating": 4.8,
+"ratingCount": 1294,
+"gst": 0,
+"popularity": 2721,
+"createdAt": "2026-12-14T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p015",
+"slug": "broccoli",
+"name": "Broccoli",
+"brand": "Green Basket",
+"categoryId": "c01",
+"description": "Broccoli by Green Basket. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/broccoli-1.webp",
+"/img/p/broccoli-2.webp",
+"/img/p/broccoli-3.webp"
+],
+"variants": [
+{
+"id": "p015v1",
+"label": "1 pc (~300 g)",
+"mrp": 89,
+"price": 69,
+"stock": 80,
+"sku": "HD0151"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.3,
+"ratingCount": 3876,
+"gst": 0,
+"popularity": 8769,
+"createdAt": "2026-08-18T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p016",
+"slug": "cucumber-kheera",
+"name": "Cucumber (Kheera)",
+"brand": "HD Fresh",
+"categoryId": "c01",
+"description": "Cucumber (Kheera) by HD Fresh. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/cucumber-kheera-1.webp",
+"/img/p/cucumber-kheera-2.webp",
+"/img/p/cucumber-kheera-3.webp"
+],
+"variants": [
+{
+"id": "p016v1",
+"label": "500 g",
+"mrp": 35,
+"price": 28,
+"stock": 18,
+"sku": "HD0161"
+}
+],
+"tags": [
+"daily"
+],
+"rating": 4.6,
+"ratingCount": 980,
+"gst": 0,
+"popularity": 8897,
+"createdAt": "2026-12-09T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p017",
+"slug": "green-capsicum",
+"name": "Green Capsicum",
+"brand": "HD Fresh",
+"categoryId": "c01",
+"description": "Green Capsicum by HD Fresh. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/green-capsicum-1.webp",
+"/img/p/green-capsicum-2.webp",
+"/img/p/green-capsicum-3.webp"
+],
+"variants": [
+{
+"id": "p017v1",
+"label": "250 g",
+"mrp": 40,
+"price": 32,
+"stock": 64,
+"sku": "HD0171"
+}
+],
+"tags": [],
+"rating": 4.0,
+"ratingCount": 3603,
+"gst": 0,
+"popularity": 2691,
+"createdAt": "2026-09-01T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p018",
+"slug": "fresh-garlic-lehsun",
+"name": "Fresh Garlic (Lehsun)",
+"brand": "Kisan Bagh",
+"categoryId": "c01",
+"description": "Fresh Garlic (Lehsun) by Kisan Bagh. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/fresh-garlic-lehsun-1.webp",
+"/img/p/fresh-garlic-lehsun-2.webp",
+"/img/p/fresh-garlic-lehsun-3.webp"
+],
+"variants": [
+{
+"id": "p018v1",
+"label": "200 g",
+"mrp": 70,
+"price": 56,
+"stock": 55,
+"sku": "HD0181"
+}
+],
+"tags": [],
+"rating": 4.9,
+"ratingCount": 1505,
+"gst": 0,
+"popularity": 8417,
+"createdAt": "2026-06-10T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p019",
+"slug": "ginger-adrak",
+"name": "Ginger (Adrak)",
+"brand": "Kisan Bagh",
+"categoryId": "c01",
+"description": "Ginger (Adrak) by Kisan Bagh. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/ginger-adrak-1.webp",
+"/img/p/ginger-adrak-2.webp",
+"/img/p/ginger-adrak-3.webp"
+],
+"variants": [
+{
+"id": "p019v1",
+"label": "200 g",
+"mrp": 45,
+"price": 36,
+"stock": 40,
+"sku": "HD0191"
+}
+],
+"tags": [
+"daily"
+],
+"rating": 4.1,
+"ratingCount": 1365,
+"gst": 0,
+"popularity": 8937,
+"createdAt": "2026-12-17T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p020",
+"slug": "sweet-corn",
+"name": "Sweet Corn",
+"brand": "HD Fresh",
+"categoryId": "c01",
+"description": "Sweet Corn by HD Fresh. Handpicked at peak freshness and quality-checked before packing.",
+"highlights": [
+"Sourced directly from farms",
+"Washed and sorted",
+"Best consumed within 3-4 days",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/sweet-corn-1.webp",
+"/img/p/sweet-corn-2.webp",
+"/img/p/sweet-corn-3.webp"
+],
+"variants": [
+{
+"id": "p020v1",
+"label": "2 pcs",
+"mrp": 50,
+"price": 40,
+"stock": 64,
+"sku": "HD0201"
+}
+],
+"tags": [],
+"rating": 4.4,
+"ratingCount": 958,
+"gst": 0,
+"popularity": 6047,
+"createdAt": "2026-12-10T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p021",
+"slug": "toned-milk",
+"name": "Toned Milk",
+"brand": "Gauri Dairy",
+"categoryId": "c02",
+"description": "Toned Milk by Gauri Dairy. Delivered chilled to keep it fresh, from trusted dairies and bakeries.",
+"highlights": [
+"Hygienically packed",
+"Cold-chain delivery",
+"Rich in protein and calcium",
+"Check pack for best-before date"
+],
+"images": [
+"/img/p/toned-milk-1.webp",
+"/img/p/toned-milk-2.webp",
+"/img/p/toned-milk-3.webp"
+],
+"variants": [
+{
+"id": "p021v1",
+"label": "500 ml",
+"mrp": 30,
+"price": 29,
+"stock": 40,
+"sku": "HD0211"
+},
+{
+"id": "p021v2",
+"label": "1 L",
+"mrp": 58,
+"price": 56,
+"stock": 25,
+"sku": "HD0212"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.0,
+"ratingCount": 4023,
+"gst": 5,
+"popularity": 5233,
+"createdAt": "2026-12-18T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p022",
+"slug": "full-cream-milk",
+"name": "Full Cream Milk",
+"brand": "Morning Pure",
+"categoryId": "c02",
+"description": "Full Cream Milk by Morning Pure. Delivered chilled to keep it fresh, from trusted dairies and bakeries.",
+"highlights": [
+"Hygienically packed",
+"Cold-chain delivery",
+"Rich in protein and calcium",
+"Check pack for best-before date"
+],
+"images": [
+"/img/p/full-cream-milk-1.webp",
+"/img/p/full-cream-milk-2.webp",
+"/img/p/full-cream-milk-3.webp"
+],
+"variants": [
+{
+"id": "p022v1",
+"label": "1 L",
+"mrp": 70,
+"price": 68,
+"stock": 120,
+"sku": "HD0221"
+}
+],
+"tags": [
+"daily"
+],
+"rating": 4.8,
+"ratingCount": 1394,
+"gst": 5,
+"popularity": 4442,
+"createdAt": "2026-10-14T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p023",
+"slug": "fresh-paneer",
+"name": "Fresh Paneer",
+"brand": "Gauri Dairy",
+"categoryId": "c02",
+"description": "Fresh Paneer by Gauri Dairy. Delivered chilled to keep it fresh, from trusted dairies and bakeries.",
+"highlights": [
+"Hygienically packed",
+"Cold-chain delivery",
+"Rich in protein and calcium",
+"Check pack for best-before date"
+],
+"images": [
+"/img/p/fresh-paneer-1.webp",
+"/img/p/fresh-paneer-2.webp",
+"/img/p/fresh-paneer-3.webp"
+],
+"variants": [
+{
+"id": "p023v1",
+"label": "200 g",
+"mrp": 95,
+"price": 89,
+"stock": 40,
+"sku": "HD0231"
+},
+{
+"id": "p023v2",
+"label": "500 g",
+"mrp": 230,
+"price": 215,
+"stock": 80,
+"sku": "HD0232"
+}
+],
+"tags": [
+"bestseller",
+"trending"
+],
+"rating": 4.9,
+"ratingCount": 3101,
+"gst": 5,
+"popularity": 13277,
+"createdAt": "2026-10-15T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p024",
+"slug": "salted-butter",
+"name": "Salted Butter",
+"brand": "Morning Pure",
+"categoryId": "c02",
+"description": "Salted Butter by Morning Pure. Delivered chilled to keep it fresh, from trusted dairies and bakeries.",
+"highlights": [
+"Hygienically packed",
+"Cold-chain delivery",
+"Rich in protein and calcium",
+"Check pack for best-before date"
+],
+"images": [
+"/img/p/salted-butter-1.webp",
+"/img/p/salted-butter-2.webp",
+"/img/p/salted-butter-3.webp"
+],
+"variants": [
+{
+"id": "p024v1",
+"label": "100 g",
+"mrp": 58,
+"price": 56,
+"stock": 64,
+"sku": "HD0241"
+},
+{
+"id": "p024v2",
+"label": "500 g",
+"mrp": 285,
+"price": 275,
+"stock": 7,
+"sku": "HD0242"
+}
+],
+"tags": [
+"bestseller"
+],
+"rating": 4.1,
+"ratingCount": 1846,
+"gst": 5,
+"popularity": 4217,
+"createdAt": "2026-06-02T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p025",
+"slug": "cheese-slices",
+"name": "Cheese Slices",
+"brand": "Morning Pure",
+"categoryId": "c02",
+"description": "Cheese Slices by Morning Pure. Delivered chilled to keep it fresh, from trusted dairies and bakeries.",
+"highlights": [
+"Hygienically packed",
+"Cold-chain delivery",
+"Rich in protein and calcium",
+"Check pack for best-before date"
+],
+"images": [
+"/img/p/cheese-slices-1.webp",
+"/img/p/cheese-slices-2.webp",
+"/img/p/cheese-slices-3.webp"
+],
+"variants": [
+{
+"id": "p025v1",
+"label": "200 g (10 slices)",
+"mrp": 150,
+"price": 139,
+"stock": 64,
+"sku": "HD0251"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 4.0,
+"ratingCount": 1991,
+"gst": 5,
+"popularity": 6662,
+"createdAt": "2026-11-16T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p026",
+"slug": "farm-fresh-eggs",
+"name": "Farm Fresh Eggs",
+"brand": "Desi Poultry",
+"categoryId": "c02",
+"description": "Farm Fresh Eggs by Desi Poultry. Delivered chilled to keep it fresh, from trusted dairies and bakeries.",
+"highlights": [
+"Hygienically packed",
+"Cold-chain delivery",
+"Rich in protein and calcium",
+"Check pack for best-before date"
+],
+"images": [
+"/img/p/farm-fresh-eggs-1.webp",
+"/img/p/farm-fresh-eggs-2.webp",
+"/img/p/farm-fresh-eggs-3.webp"
+],
+"variants": [
+{
+"id": "p026v1",
+"label": "6 pcs",
+"mrp": 54,
+"price": 48,
+"stock": 32,
+"sku": "HD0261"
+},
+{
+"id": "p026v2",
+"label": "12 pcs",
+"mrp": 105,
+"price": 92,
+"stock": 120,
+"sku": "HD0262"
+},
+{
+"id": "p026v3",
+"label": "30 pcs",
+"mrp": 255,
+"price": 225,
+"stock": 120,
+"sku": "HD0263"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.7,
+"ratingCount": 1601,
+"gst": 5,
+"popularity": 5645,
+"createdAt": "2026-06-14T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p027",
+"slug": "brown-bread",
+"name": "Brown Bread",
+"brand": "Oven Fresh",
+"categoryId": "c02",
+"description": "Brown Bread by Oven Fresh. Delivered chilled to keep it fresh, from trusted dairies and bakeries.",
+"highlights": [
+"Hygienically packed",
+"Cold-chain delivery",
+"Rich in protein and calcium",
+"Check pack for best-before date"
+],
+"images": [
+"/img/p/brown-bread-1.webp",
+"/img/p/brown-bread-2.webp",
+"/img/p/brown-bread-3.webp"
+],
+"variants": [
+{
+"id": "p027v1",
+"label": "400 g",
+"mrp": 55,
+"price": 50,
+"stock": 18,
+"sku": "HD0271"
+}
+],
+"tags": [
+"daily"
+],
+"rating": 4.6,
+"ratingCount": 848,
+"gst": 5,
+"popularity": 1093,
+"createdAt": "2026-09-11T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p028",
+"slug": "milk-bread",
+"name": "Milk Bread",
+"brand": "Oven Fresh",
+"categoryId": "c02",
+"description": "Milk Bread by Oven Fresh. Delivered chilled to keep it fresh, from trusted dairies and bakeries.",
+"highlights": [
+"Hygienically packed",
+"Cold-chain delivery",
+"Rich in protein and calcium",
+"Check pack for best-before date"
+],
+"images": [
+"/img/p/milk-bread-1.webp",
+"/img/p/milk-bread-2.webp",
+"/img/p/milk-bread-3.webp"
+],
+"variants": [
+{
+"id": "p028v1",
+"label": "400 g",
+"mrp": 45,
+"price": 42,
+"stock": 25,
+"sku": "HD0281"
+}
+],
+"tags": [
+"daily"
+],
+"rating": 4.1,
+"ratingCount": 1600,
+"gst": 5,
+"popularity": 8886,
+"createdAt": "2026-09-05T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p029",
+"slug": "curd-dahi",
+"name": "Curd (Dahi)",
+"brand": "Gauri Dairy",
+"categoryId": "c02",
+"description": "Curd (Dahi) by Gauri Dairy. Delivered chilled to keep it fresh, from trusted dairies and bakeries.",
+"highlights": [
+"Hygienically packed",
+"Cold-chain delivery",
+"Rich in protein and calcium",
+"Check pack for best-before date"
+],
+"images": [
+"/img/p/curd-dahi-1.webp",
+"/img/p/curd-dahi-2.webp",
+"/img/p/curd-dahi-3.webp"
+],
+"variants": [
+{
+"id": "p029v1",
+"label": "400 g",
+"mrp": 45,
+"price": 42,
+"stock": 55,
+"sku": "HD0291"
+},
+{
+"id": "p029v2",
+"label": "1 kg",
+"mrp": 95,
+"price": 88,
+"stock": 25,
+"sku": "HD0292"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.3,
+"ratingCount": 4550,
+"gst": 5,
+"popularity": 5704,
+"createdAt": "2026-06-18T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p030",
+"slug": "greek-yogurt-blueberry",
+"name": "Greek Yogurt Blueberry",
+"brand": "Morning Pure",
+"categoryId": "c02",
+"description": "Greek Yogurt Blueberry by Morning Pure. Delivered chilled to keep it fresh, from trusted dairies and bakeries.",
+"highlights": [
+"Hygienically packed",
+"Cold-chain delivery",
+"Rich in protein and calcium",
+"Check pack for best-before date"
+],
+"images": [
+"/img/p/greek-yogurt-blueberry-1.webp",
+"/img/p/greek-yogurt-blueberry-2.webp",
+"/img/p/greek-yogurt-blueberry-3.webp"
+],
+"variants": [
+{
+"id": "p030v1",
+"label": "100 g",
+"mrp": 60,
+"price": 50,
+"stock": 40,
+"sku": "HD0301"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.1,
+"ratingCount": 4020,
+"gst": 5,
+"popularity": 7986,
+"createdAt": "2026-07-13T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p031",
+"slug": "buttermilk-chaas",
+"name": "Buttermilk (Chaas)",
+"brand": "Gauri Dairy",
+"categoryId": "c02",
+"description": "Buttermilk (Chaas) by Gauri Dairy. Delivered chilled to keep it fresh, from trusted dairies and bakeries.",
+"highlights": [
+"Hygienically packed",
+"Cold-chain delivery",
+"Rich in protein and calcium",
+"Check pack for best-before date"
+],
+"images": [
+"/img/p/buttermilk-chaas-1.webp",
+"/img/p/buttermilk-chaas-2.webp",
+"/img/p/buttermilk-chaas-3.webp"
+],
+"variants": [
+{
+"id": "p031v1",
+"label": "500 ml",
+"mrp": 30,
+"price": 28,
+"stock": 32,
+"sku": "HD0311"
+}
+],
+"tags": [],
+"rating": 4.3,
+"ratingCount": 3240,
+"gst": 5,
+"popularity": 4445,
+"createdAt": "2026-12-15T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p032",
+"slug": "premium-basmati-rice",
+"name": "Premium Basmati Rice",
+"brand": "Royal Harvest",
+"categoryId": "c03",
+"description": "Premium Basmati Rice by Royal Harvest. Carefully cleaned and sorted staples for everyday Indian cooking.",
+"highlights": [
+"Machine cleaned, stone-free",
+"No added preservatives",
+"Rich source of energy",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/premium-basmati-rice-1.webp",
+"/img/p/premium-basmati-rice-2.webp",
+"/img/p/premium-basmati-rice-3.webp"
+],
+"variants": [
+{
+"id": "p032v1",
+"label": "1 kg",
+"mrp": 180,
+"price": 149,
+"stock": 120,
+"sku": "HD0321"
+},
+{
+"id": "p032v2",
+"label": "5 kg",
+"mrp": 860,
+"price": 699,
+"stock": 55,
+"sku": "HD0322"
+}
+],
+"tags": [
+"bestseller",
+"trending"
+],
+"rating": 4.1,
+"ratingCount": 521,
+"gst": 5,
+"popularity": 15589,
+"createdAt": "2026-11-18T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p033",
+"slug": "sona-masoori-rice",
+"name": "Sona Masoori Rice",
+"brand": "Kheti Gold",
+"categoryId": "c03",
+"description": "Sona Masoori Rice by Kheti Gold. Carefully cleaned and sorted staples for everyday Indian cooking.",
+"highlights": [
+"Machine cleaned, stone-free",
+"No added preservatives",
+"Rich source of energy",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/sona-masoori-rice-1.webp",
+"/img/p/sona-masoori-rice-2.webp",
+"/img/p/sona-masoori-rice-3.webp"
+],
+"variants": [
+{
+"id": "p033v1",
+"label": "5 kg",
+"mrp": 420,
+"price": 369,
+"stock": 18,
+"sku": "HD0331"
+},
+{
+"id": "p033v2",
+"label": "10 kg",
+"mrp": 820,
+"price": 699,
+"stock": 32,
+"sku": "HD0332"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.0,
+"ratingCount": 4202,
+"gst": 5,
+"popularity": 5412,
+"createdAt": "2026-12-06T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p034",
+"slug": "whole-wheat-atta",
+"name": "Whole Wheat Atta",
+"brand": "Desi Chakki",
+"categoryId": "c03",
+"description": "Whole Wheat Atta by Desi Chakki. Carefully cleaned and sorted staples for everyday Indian cooking.",
+"highlights": [
+"Machine cleaned, stone-free",
+"No added preservatives",
+"Rich source of energy",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/whole-wheat-atta-1.webp",
+"/img/p/whole-wheat-atta-2.webp",
+"/img/p/whole-wheat-atta-3.webp"
+],
+"variants": [
+{
+"id": "p034v1",
+"label": "5 kg",
+"mrp": 285,
+"price": 249,
+"stock": 40,
+"sku": "HD0341"
+},
+{
+"id": "p034v2",
+"label": "10 kg",
+"mrp": 560,
+"price": 479,
+"stock": 40,
+"sku": "HD0342"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.5,
+"ratingCount": 367,
+"gst": 5,
+"popularity": 5443,
+"createdAt": "2026-09-17T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p035",
+"slug": "multigrain-atta",
+"name": "Multigrain Atta",
+"brand": "Desi Chakki",
+"categoryId": "c03",
+"description": "Multigrain Atta by Desi Chakki. Carefully cleaned and sorted staples for everyday Indian cooking.",
+"highlights": [
+"Machine cleaned, stone-free",
+"No added preservatives",
+"Rich source of energy",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/multigrain-atta-1.webp",
+"/img/p/multigrain-atta-2.webp",
+"/img/p/multigrain-atta-3.webp"
+],
+"variants": [
+{
+"id": "p035v1",
+"label": "5 kg",
+"mrp": 350,
+"price": 309,
+"stock": 64,
+"sku": "HD0351"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.1,
+"ratingCount": 3284,
+"gst": 5,
+"popularity": 2244,
+"createdAt": "2026-11-10T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p036",
+"slug": "toor-dal",
+"name": "Toor Dal",
+"brand": "Kheti Gold",
+"categoryId": "c03",
+"description": "Toor Dal by Kheti Gold. Carefully cleaned and sorted staples for everyday Indian cooking.",
+"highlights": [
+"Machine cleaned, stone-free",
+"No added preservatives",
+"Rich source of energy",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/toor-dal-1.webp",
+"/img/p/toor-dal-2.webp",
+"/img/p/toor-dal-3.webp"
+],
+"variants": [
+{
+"id": "p036v1",
+"label": "1 kg",
+"mrp": 180,
+"price": 159,
+"stock": 25,
+"sku": "HD0361"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 3.9,
+"ratingCount": 4654,
+"gst": 5,
+"popularity": 5738,
+"createdAt": "2026-06-18T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p037",
+"slug": "moong-dal",
+"name": "Moong Dal",
+"brand": "Kheti Gold",
+"categoryId": "c03",
+"description": "Moong Dal by Kheti Gold. Carefully cleaned and sorted staples for everyday Indian cooking.",
+"highlights": [
+"Machine cleaned, stone-free",
+"No added preservatives",
+"Rich source of energy",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/moong-dal-1.webp",
+"/img/p/moong-dal-2.webp",
+"/img/p/moong-dal-3.webp"
+],
+"variants": [
+{
+"id": "p037v1",
+"label": "1 kg",
+"mrp": 160,
+"price": 139,
+"stock": 64,
+"sku": "HD0371"
+}
+],
+"tags": [],
+"rating": 4.8,
+"ratingCount": 2043,
+"gst": 5,
+"popularity": 6154,
+"createdAt": "2026-08-06T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p038",
+"slug": "chana-dal",
+"name": "Chana Dal",
+"brand": "Kheti Gold",
+"categoryId": "c03",
+"description": "Chana Dal by Kheti Gold. Carefully cleaned and sorted staples for everyday Indian cooking.",
+"highlights": [
+"Machine cleaned, stone-free",
+"No added preservatives",
+"Rich source of energy",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/chana-dal-1.webp",
+"/img/p/chana-dal-2.webp",
+"/img/p/chana-dal-3.webp"
+],
+"variants": [
+{
+"id": "p038v1",
+"label": "1 kg",
+"mrp": 120,
+"price": 99,
+"stock": 55,
+"sku": "HD0381"
+}
+],
+"tags": [],
+"rating": 4.5,
+"ratingCount": 4375,
+"gst": 5,
+"popularity": 228,
+"createdAt": "2026-11-18T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p039",
+"slug": "masoor-dal",
+"name": "Masoor Dal",
+"brand": "Royal Harvest",
+"categoryId": "c03",
+"description": "Masoor Dal by Royal Harvest. Carefully cleaned and sorted staples for everyday Indian cooking.",
+"highlights": [
+"Machine cleaned, stone-free",
+"No added preservatives",
+"Rich source of energy",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/masoor-dal-1.webp",
+"/img/p/masoor-dal-2.webp",
+"/img/p/masoor-dal-3.webp"
+],
+"variants": [
+{
+"id": "p039v1",
+"label": "1 kg",
+"mrp": 130,
+"price": 112,
+"stock": 25,
+"sku": "HD0391"
+}
+],
+"tags": [],
+"rating": 4.8,
+"ratingCount": 1142,
+"gst": 5,
+"popularity": 4433,
+"createdAt": "2026-06-04T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p040",
+"slug": "rajma-red-kidney-beans",
+"name": "Rajma (Red Kidney Beans)",
+"brand": "Royal Harvest",
+"categoryId": "c03",
+"description": "Rajma (Red Kidney Beans) by Royal Harvest. Carefully cleaned and sorted staples for everyday Indian cooking.",
+"highlights": [
+"Machine cleaned, stone-free",
+"No added preservatives",
+"Rich source of energy",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/rajma-red-kidney-beans-1.webp",
+"/img/p/rajma-red-kidney-beans-2.webp",
+"/img/p/rajma-red-kidney-beans-3.webp"
+],
+"variants": [
+{
+"id": "p040v1",
+"label": "500 g",
+"mrp": 95,
+"price": 82,
+"stock": 32,
+"sku": "HD0401"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 4.2,
+"ratingCount": 1767,
+"gst": 5,
+"popularity": 7717,
+"createdAt": "2026-07-09T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p041",
+"slug": "poha-thick",
+"name": "Poha (Thick)",
+"brand": "Desi Chakki",
+"categoryId": "c03",
+"description": "Poha (Thick) by Desi Chakki. Carefully cleaned and sorted staples for everyday Indian cooking.",
+"highlights": [
+"Machine cleaned, stone-free",
+"No added preservatives",
+"Rich source of energy",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/poha-thick-1.webp",
+"/img/p/poha-thick-2.webp",
+"/img/p/poha-thick-3.webp"
+],
+"variants": [
+{
+"id": "p041v1",
+"label": "500 g",
+"mrp": 55,
+"price": 45,
+"stock": 55,
+"sku": "HD0411"
+}
+],
+"tags": [],
+"rating": 4.8,
+"ratingCount": 458,
+"gst": 5,
+"popularity": 1612,
+"createdAt": "2026-11-14T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p042",
+"slug": "idli-rice",
+"name": "Idli Rice",
+"brand": "Kheti Gold",
+"categoryId": "c03",
+"description": "Idli Rice by Kheti Gold. Carefully cleaned and sorted staples for everyday Indian cooking.",
+"highlights": [
+"Machine cleaned, stone-free",
+"No added preservatives",
+"Rich source of energy",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/idli-rice-1.webp",
+"/img/p/idli-rice-2.webp",
+"/img/p/idli-rice-3.webp"
+],
+"variants": [
+{
+"id": "p042v1",
+"label": "5 kg",
+"mrp": 350,
+"price": 299,
+"stock": 18,
+"sku": "HD0421"
+}
+],
+"tags": [],
+"rating": 3.9,
+"ratingCount": 1113,
+"gst": 5,
+"popularity": 4391,
+"createdAt": "2026-07-15T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p043",
+"slug": "refined-sunflower-oil",
+"name": "Refined Sunflower Oil",
+"brand": "Suryodaya",
+"categoryId": "c04",
+"description": "Refined Sunflower Oil by Suryodaya. Pure and wholesome cooking medium for healthy, tasty meals.",
+"highlights": [
+"Lab tested for purity",
+"Rich aroma and taste",
+"Ideal for daily cooking",
+"Store away from direct sunlight"
+],
+"images": [
+"/img/p/refined-sunflower-oil-1.webp",
+"/img/p/refined-sunflower-oil-2.webp",
+"/img/p/refined-sunflower-oil-3.webp"
+],
+"variants": [
+{
+"id": "p043v1",
+"label": "1 L",
+"mrp": 175,
+"price": 149,
+"stock": 80,
+"sku": "HD0431"
+},
+{
+"id": "p043v2",
+"label": "5 L",
+"mrp": 840,
+"price": 715,
+"stock": 25,
+"sku": "HD0432"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.0,
+"ratingCount": 1263,
+"gst": 5,
+"popularity": 13038,
+"createdAt": "2026-06-12T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p044",
+"slug": "cold-pressed-groundnut-oil",
+"name": "Cold Pressed Groundnut Oil",
+"brand": "Kachi Ghani Co.",
+"categoryId": "c04",
+"description": "Cold Pressed Groundnut Oil by Kachi Ghani Co.. Pure and wholesome cooking medium for healthy, tasty meals.",
+"highlights": [
+"Lab tested for purity",
+"Rich aroma and taste",
+"Ideal for daily cooking",
+"Store away from direct sunlight"
+],
+"images": [
+"/img/p/cold-pressed-groundnut-oil-1.webp",
+"/img/p/cold-pressed-groundnut-oil-2.webp",
+"/img/p/cold-pressed-groundnut-oil-3.webp"
+],
+"variants": [
+{
+"id": "p044v1",
+"label": "1 L",
+"mrp": 280,
+"price": 239,
+"stock": 32,
+"sku": "HD0441"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 3.9,
+"ratingCount": 3029,
+"gst": 5,
+"popularity": 2753,
+"createdAt": "2026-08-07T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p045",
+"slug": "kachi-ghani-mustard-oil",
+"name": "Kachi Ghani Mustard Oil",
+"brand": "Kachi Ghani Co.",
+"categoryId": "c04",
+"description": "Kachi Ghani Mustard Oil by Kachi Ghani Co.. Pure and wholesome cooking medium for healthy, tasty meals.",
+"highlights": [
+"Lab tested for purity",
+"Rich aroma and taste",
+"Ideal for daily cooking",
+"Store away from direct sunlight"
+],
+"images": [
+"/img/p/kachi-ghani-mustard-oil-1.webp",
+"/img/p/kachi-ghani-mustard-oil-2.webp",
+"/img/p/kachi-ghani-mustard-oil-3.webp"
+],
+"variants": [
+{
+"id": "p045v1",
+"label": "1 L",
+"mrp": 210,
+"price": 179,
+"stock": 25,
+"sku": "HD0451"
+}
+],
+"tags": [],
+"rating": 4.3,
+"ratingCount": 4628,
+"gst": 5,
+"popularity": 6758,
+"createdAt": "2026-10-05T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p046",
+"slug": "pure-desi-cow-ghee",
+"name": "Pure Desi Cow Ghee",
+"brand": "Ghee Ghar",
+"categoryId": "c04",
+"description": "Pure Desi Cow Ghee by Ghee Ghar. Pure and wholesome cooking medium for healthy, tasty meals.",
+"highlights": [
+"Lab tested for purity",
+"Rich aroma and taste",
+"Ideal for daily cooking",
+"Store away from direct sunlight"
+],
+"images": [
+"/img/p/pure-desi-cow-ghee-1.webp",
+"/img/p/pure-desi-cow-ghee-2.webp",
+"/img/p/pure-desi-cow-ghee-3.webp"
+],
+"variants": [
+{
+"id": "p046v1",
+"label": "500 ml",
+"mrp": 375,
+"price": 345,
+"stock": 40,
+"sku": "HD0461"
+},
+{
+"id": "p046v2",
+"label": "1 L",
+"mrp": 720,
+"price": 659,
+"stock": 32,
+"sku": "HD0462"
+}
+],
+"tags": [
+"bestseller",
+"trending"
+],
+"rating": 4.8,
+"ratingCount": 245,
+"gst": 5,
+"popularity": 9038,
+"createdAt": "2026-11-11T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p047",
+"slug": "extra-virgin-olive-oil",
+"name": "Extra Virgin Olive Oil",
+"brand": "Oliva Gold",
+"categoryId": "c04",
+"description": "Extra Virgin Olive Oil by Oliva Gold. Pure and wholesome cooking medium for healthy, tasty meals.",
+"highlights": [
+"Lab tested for purity",
+"Rich aroma and taste",
+"Ideal for daily cooking",
+"Store away from direct sunlight"
+],
+"images": [
+"/img/p/extra-virgin-olive-oil-1.webp",
+"/img/p/extra-virgin-olive-oil-2.webp",
+"/img/p/extra-virgin-olive-oil-3.webp"
+],
+"variants": [
+{
+"id": "p047v1",
+"label": "500 ml",
+"mrp": 699,
+"price": 549,
+"stock": 40,
+"sku": "HD0471"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.2,
+"ratingCount": 927,
+"gst": 5,
+"popularity": 6367,
+"createdAt": "2026-12-02T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p048",
+"slug": "virgin-coconut-oil",
+"name": "Virgin Coconut Oil",
+"brand": "Kerala Pure",
+"categoryId": "c04",
+"description": "Virgin Coconut Oil by Kerala Pure. Pure and wholesome cooking medium for healthy, tasty meals.",
+"highlights": [
+"Lab tested for purity",
+"Rich aroma and taste",
+"Ideal for daily cooking",
+"Store away from direct sunlight"
+],
+"images": [
+"/img/p/virgin-coconut-oil-1.webp",
+"/img/p/virgin-coconut-oil-2.webp",
+"/img/p/virgin-coconut-oil-3.webp"
+],
+"variants": [
+{
+"id": "p048v1",
+"label": "500 ml",
+"mrp": 320,
+"price": 279,
+"stock": 40,
+"sku": "HD0481"
+}
+],
+"tags": [],
+"rating": 4.1,
+"ratingCount": 3812,
+"gst": 5,
+"popularity": 5828,
+"createdAt": "2026-08-08T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p049",
+"slug": "rice-bran-oil",
+"name": "Rice Bran Oil",
+"brand": "Suryodaya",
+"categoryId": "c04",
+"description": "Rice Bran Oil by Suryodaya. Pure and wholesome cooking medium for healthy, tasty meals.",
+"highlights": [
+"Lab tested for purity",
+"Rich aroma and taste",
+"Ideal for daily cooking",
+"Store away from direct sunlight"
+],
+"images": [
+"/img/p/rice-bran-oil-1.webp",
+"/img/p/rice-bran-oil-2.webp",
+"/img/p/rice-bran-oil-3.webp"
+],
+"variants": [
+{
+"id": "p049v1",
+"label": "1 L",
+"mrp": 185,
+"price": 159,
+"stock": 40,
+"sku": "HD0491"
+}
+],
+"tags": [],
+"rating": 4.3,
+"ratingCount": 2324,
+"gst": 5,
+"popularity": 1237,
+"createdAt": "2026-12-09T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p050",
+"slug": "gingelly-sesame-oil",
+"name": "Gingelly (Sesame) Oil",
+"brand": "Kachi Ghani Co.",
+"categoryId": "c04",
+"description": "Gingelly (Sesame) Oil by Kachi Ghani Co.. Pure and wholesome cooking medium for healthy, tasty meals.",
+"highlights": [
+"Lab tested for purity",
+"Rich aroma and taste",
+"Ideal for daily cooking",
+"Store away from direct sunlight"
+],
+"images": [
+"/img/p/gingelly-sesame-oil-1.webp",
+"/img/p/gingelly-sesame-oil-2.webp",
+"/img/p/gingelly-sesame-oil-3.webp"
+],
+"variants": [
+{
+"id": "p050v1",
+"label": "1 L",
+"mrp": 360,
+"price": 310,
+"stock": 80,
+"sku": "HD0501"
+}
+],
+"tags": [],
+"rating": 4.6,
+"ratingCount": 4434,
+"gst": 5,
+"popularity": 5525,
+"createdAt": "2026-06-04T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p051",
+"slug": "classic-salted-chips",
+"name": "Classic Salted Chips",
+"brand": "Crunchy Bites",
+"categoryId": "c05",
+"description": "Classic Salted Chips by Crunchy Bites. Crunchy, tasty snacks for tea-time, parties and late-night cravings.",
+"highlights": [
+"Great for sharing",
+"Freshly packed",
+"Perfect with tea or coffee",
+"Reseal after opening"
+],
+"images": [
+"/img/p/classic-salted-chips-1.webp",
+"/img/p/classic-salted-chips-2.webp",
+"/img/p/classic-salted-chips-3.webp"
+],
+"variants": [
+{
+"id": "p051v1",
+"label": "52 g",
+"mrp": 20,
+"price": 20,
+"stock": 55,
+"sku": "HD0511"
+},
+{
+"id": "p051v2",
+"label": "115 g",
+"mrp": 50,
+"price": 45,
+"stock": 55,
+"sku": "HD0512"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 3.9,
+"ratingCount": 3601,
+"gst": 12,
+"popularity": 9763,
+"createdAt": "2026-11-11T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p052",
+"slug": "masala-magic-chips",
+"name": "Masala Magic Chips",
+"brand": "Crunchy Bites",
+"categoryId": "c05",
+"description": "Masala Magic Chips by Crunchy Bites. Crunchy, tasty snacks for tea-time, parties and late-night cravings.",
+"highlights": [
+"Great for sharing",
+"Freshly packed",
+"Perfect with tea or coffee",
+"Reseal after opening"
+],
+"images": [
+"/img/p/masala-magic-chips-1.webp",
+"/img/p/masala-magic-chips-2.webp",
+"/img/p/masala-magic-chips-3.webp"
+],
+"variants": [
+{
+"id": "p052v1",
+"label": "115 g",
+"mrp": 50,
+"price": 45,
+"stock": 25,
+"sku": "HD0521"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 4.3,
+"ratingCount": 4765,
+"gst": 12,
+"popularity": 5214,
+"createdAt": "2026-08-02T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p053",
+"slug": "aloo-bhujia",
+"name": "Aloo Bhujia",
+"brand": "Namkeen House",
+"categoryId": "c05",
+"description": "Aloo Bhujia by Namkeen House. Crunchy, tasty snacks for tea-time, parties and late-night cravings.",
+"highlights": [
+"Great for sharing",
+"Freshly packed",
+"Perfect with tea or coffee",
+"Reseal after opening"
+],
+"images": [
+"/img/p/aloo-bhujia-1.webp",
+"/img/p/aloo-bhujia-2.webp",
+"/img/p/aloo-bhujia-3.webp"
+],
+"variants": [
+{
+"id": "p053v1",
+"label": "400 g",
+"mrp": 110,
+"price": 95,
+"stock": 18,
+"sku": "HD0531"
+}
+],
+"tags": [
+"bestseller"
+],
+"rating": 4.4,
+"ratingCount": 4452,
+"gst": 12,
+"popularity": 7328,
+"createdAt": "2026-08-14T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p054",
+"slug": "butter-popcorn",
+"name": "Butter Popcorn",
+"brand": "Munchwala",
+"categoryId": "c05",
+"description": "Butter Popcorn by Munchwala. Crunchy, tasty snacks for tea-time, parties and late-night cravings.",
+"highlights": [
+"Great for sharing",
+"Freshly packed",
+"Perfect with tea or coffee",
+"Reseal after opening"
+],
+"images": [
+"/img/p/butter-popcorn-1.webp",
+"/img/p/butter-popcorn-2.webp",
+"/img/p/butter-popcorn-3.webp"
+],
+"variants": [
+{
+"id": "p054v1",
+"label": "90 g",
+"mrp": 60,
+"price": 50,
+"stock": 64,
+"sku": "HD0541"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.5,
+"ratingCount": 1062,
+"gst": 12,
+"popularity": 5020,
+"createdAt": "2026-10-10T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p055",
+"slug": "salted-pretzels",
+"name": "Salted Pretzels",
+"brand": "Munchwala",
+"categoryId": "c05",
+"description": "Salted Pretzels by Munchwala. Crunchy, tasty snacks for tea-time, parties and late-night cravings.",
+"highlights": [
+"Great for sharing",
+"Freshly packed",
+"Perfect with tea or coffee",
+"Reseal after opening"
+],
+"images": [
+"/img/p/salted-pretzels-1.webp",
+"/img/p/salted-pretzels-2.webp",
+"/img/p/salted-pretzels-3.webp"
+],
+"variants": [
+{
+"id": "p055v1",
+"label": "150 g",
+"mrp": 120,
+"price": 99,
+"stock": 64,
+"sku": "HD0551"
+}
+],
+"tags": [],
+"rating": 4.3,
+"ratingCount": 2464,
+"gst": 12,
+"popularity": 9183,
+"createdAt": "2026-07-07T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p056",
+"slug": "choco-chip-cookies",
+"name": "Choco Chip Cookies",
+"brand": "Sweet Crumb",
+"categoryId": "c05",
+"description": "Choco Chip Cookies by Sweet Crumb. Crunchy, tasty snacks for tea-time, parties and late-night cravings.",
+"highlights": [
+"Great for sharing",
+"Freshly packed",
+"Perfect with tea or coffee",
+"Reseal after opening"
+],
+"images": [
+"/img/p/choco-chip-cookies-1.webp",
+"/img/p/choco-chip-cookies-2.webp",
+"/img/p/choco-chip-cookies-3.webp"
+],
+"variants": [
+{
+"id": "p056v1",
+"label": "200 g",
+"mrp": 80,
+"price": 70,
+"stock": 80,
+"sku": "HD0561"
+}
+],
+"tags": [
+"bestseller",
+"trending"
+],
+"rating": 4.6,
+"ratingCount": 1467,
+"gst": 12,
+"popularity": 15424,
+"createdAt": "2026-08-13T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p057",
+"slug": "dark-chocolate-70",
+"name": "Dark Chocolate 70%",
+"brand": "Cocoa Craft",
+"categoryId": "c05",
+"description": "Dark Chocolate 70% by Cocoa Craft. Crunchy, tasty snacks for tea-time, parties and late-night cravings.",
+"highlights": [
+"Great for sharing",
+"Freshly packed",
+"Perfect with tea or coffee",
+"Reseal after opening"
+],
+"images": [
+"/img/p/dark-chocolate-70-1.webp",
+"/img/p/dark-chocolate-70-2.webp",
+"/img/p/dark-chocolate-70-3.webp"
+],
+"variants": [
+{
+"id": "p057v1",
+"label": "90 g",
+"mrp": 180,
+"price": 155,
+"stock": 4,
+"sku": "HD0571"
+}
+],
+"tags": [
+"flash"
+],
+"rating": 4.1,
+"ratingCount": 4793,
+"gst": 12,
+"popularity": 5379,
+"createdAt": "2026-09-15T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p058",
+"slug": "milk-chocolate-bar",
+"name": "Milk Chocolate Bar",
+"brand": "Cocoa Craft",
+"categoryId": "c05",
+"description": "Milk Chocolate Bar by Cocoa Craft. Crunchy, tasty snacks for tea-time, parties and late-night cravings.",
+"highlights": [
+"Great for sharing",
+"Freshly packed",
+"Perfect with tea or coffee",
+"Reseal after opening"
+],
+"images": [
+"/img/p/milk-chocolate-bar-1.webp",
+"/img/p/milk-chocolate-bar-2.webp",
+"/img/p/milk-chocolate-bar-3.webp"
+],
+"variants": [
+{
+"id": "p058v1",
+"label": "50 g",
+"mrp": 50,
+"price": 45,
+"stock": 40,
+"sku": "HD0581"
+}
+],
+"tags": [
+"bestseller"
+],
+"rating": 4.4,
+"ratingCount": 1432,
+"gst": 12,
+"popularity": 5489,
+"createdAt": "2026-08-17T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p059",
+"slug": "masala-peanuts",
+"name": "Masala Peanuts",
+"brand": "Namkeen House",
+"categoryId": "c05",
+"description": "Masala Peanuts by Namkeen House. Crunchy, tasty snacks for tea-time, parties and late-night cravings.",
+"highlights": [
+"Great for sharing",
+"Freshly packed",
+"Perfect with tea or coffee",
+"Reseal after opening"
+],
+"images": [
+"/img/p/masala-peanuts-1.webp",
+"/img/p/masala-peanuts-2.webp",
+"/img/p/masala-peanuts-3.webp"
+],
+"variants": [
+{
+"id": "p059v1",
+"label": "200 g",
+"mrp": 65,
+"price": 55,
+"stock": 25,
+"sku": "HD0591"
+}
+],
+"tags": [],
+"rating": 4.7,
+"ratingCount": 1966,
+"gst": 12,
+"popularity": 5185,
+"createdAt": "2026-07-07T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p060",
+"slug": "fruit-candy-pack",
+"name": "Fruit Candy Pack",
+"brand": "Sweet Crumb",
+"categoryId": "c05",
+"description": "Fruit Candy Pack by Sweet Crumb. Crunchy, tasty snacks for tea-time, parties and late-night cravings.",
+"highlights": [
+"Great for sharing",
+"Freshly packed",
+"Perfect with tea or coffee",
+"Reseal after opening"
+],
+"images": [
+"/img/p/fruit-candy-pack-1.webp",
+"/img/p/fruit-candy-pack-2.webp",
+"/img/p/fruit-candy-pack-3.webp"
+],
+"variants": [
+{
+"id": "p060v1",
+"label": "200 g",
+"mrp": 99,
+"price": 85,
+"stock": 18,
+"sku": "HD0601"
+}
+],
+"tags": [],
+"rating": 4.1,
+"ratingCount": 3934,
+"gst": 12,
+"popularity": 1293,
+"createdAt": "2026-09-14T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p061",
+"slug": "swirl-lollipops",
+"name": "Swirl Lollipops",
+"brand": "Sweet Crumb",
+"categoryId": "c05",
+"description": "Swirl Lollipops by Sweet Crumb. Crunchy, tasty snacks for tea-time, parties and late-night cravings.",
+"highlights": [
+"Great for sharing",
+"Freshly packed",
+"Perfect with tea or coffee",
+"Reseal after opening"
+],
+"images": [
+"/img/p/swirl-lollipops-1.webp",
+"/img/p/swirl-lollipops-2.webp",
+"/img/p/swirl-lollipops-3.webp"
+],
+"variants": [
+{
+"id": "p061v1",
+"label": "10 pcs",
+"mrp": 50,
+"price": 45,
+"stock": 40,
+"sku": "HD0611"
+}
+],
+"tags": [],
+"rating": 4.6,
+"ratingCount": 3187,
+"gst": 12,
+"popularity": 8199,
+"createdAt": "2026-09-08T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p062",
+"slug": "assam-premium-tea",
+"name": "Assam Premium Tea",
+"brand": "Chai Bagan",
+"categoryId": "c06",
+"description": "Assam Premium Tea by Chai Bagan. Refreshing beverages to start your morning or recharge your evening.",
+"highlights": [
+"Rich aroma",
+"Carefully blended",
+"Easy to prepare",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/assam-premium-tea-1.webp",
+"/img/p/assam-premium-tea-2.webp",
+"/img/p/assam-premium-tea-3.webp"
+],
+"variants": [
+{
+"id": "p062v1",
+"label": "250 g",
+"mrp": 160,
+"price": 139,
+"stock": 18,
+"sku": "HD0621"
+},
+{
+"id": "p062v2",
+"label": "500 g",
+"mrp": 310,
+"price": 265,
+"stock": 25,
+"sku": "HD0622"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.7,
+"ratingCount": 1834,
+"gst": 5,
+"popularity": 6981,
+"createdAt": "2026-12-17T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p063",
+"slug": "masala-chai-blend",
+"name": "Masala Chai Blend",
+"brand": "Chai Bagan",
+"categoryId": "c06",
+"description": "Masala Chai Blend by Chai Bagan. Refreshing beverages to start your morning or recharge your evening.",
+"highlights": [
+"Rich aroma",
+"Carefully blended",
+"Easy to prepare",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/masala-chai-blend-1.webp",
+"/img/p/masala-chai-blend-2.webp",
+"/img/p/masala-chai-blend-3.webp"
+],
+"variants": [
+{
+"id": "p063v1",
+"label": "250 g",
+"mrp": 190,
+"price": 165,
+"stock": 25,
+"sku": "HD0631"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 4.4,
+"ratingCount": 3848,
+"gst": 5,
+"popularity": 10802,
+"createdAt": "2026-10-11T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p064",
+"slug": "green-tea-25-bags",
+"name": "Green Tea (25 bags)",
+"brand": "Chai Bagan",
+"categoryId": "c06",
+"description": "Green Tea (25 bags) by Chai Bagan. Refreshing beverages to start your morning or recharge your evening.",
+"highlights": [
+"Rich aroma",
+"Carefully blended",
+"Easy to prepare",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/green-tea-25-bags-1.webp",
+"/img/p/green-tea-25-bags-2.webp",
+"/img/p/green-tea-25-bags-3.webp"
+],
+"variants": [
+{
+"id": "p064v1",
+"label": "25 bags",
+"mrp": 180,
+"price": 149,
+"stock": 120,
+"sku": "HD0641"
+}
+],
+"tags": [
+"organic"
+],
+"rating": 4.5,
+"ratingCount": 4177,
+"gst": 5,
+"popularity": 7091,
+"createdAt": "2026-12-18T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p065",
+"slug": "filter-coffee-powder",
+"name": "Filter Coffee Powder",
+"brand": "Kaapi Co.",
+"categoryId": "c06",
+"description": "Filter Coffee Powder by Kaapi Co.. Refreshing beverages to start your morning or recharge your evening.",
+"highlights": [
+"Rich aroma",
+"Carefully blended",
+"Easy to prepare",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/filter-coffee-powder-1.webp",
+"/img/p/filter-coffee-powder-2.webp",
+"/img/p/filter-coffee-powder-3.webp"
+],
+"variants": [
+{
+"id": "p065v1",
+"label": "500 g",
+"mrp": 320,
+"price": 279,
+"stock": 32,
+"sku": "HD0651"
+}
+],
+"tags": [
+"bestseller"
+],
+"rating": 4.6,
+"ratingCount": 3930,
+"gst": 5,
+"popularity": 11473,
+"createdAt": "2026-08-08T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p066",
+"slug": "instant-coffee",
+"name": "Instant Coffee",
+"brand": "Brew Bharat",
+"categoryId": "c06",
+"description": "Instant Coffee by Brew Bharat. Refreshing beverages to start your morning or recharge your evening.",
+"highlights": [
+"Rich aroma",
+"Carefully blended",
+"Easy to prepare",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/instant-coffee-1.webp",
+"/img/p/instant-coffee-2.webp",
+"/img/p/instant-coffee-3.webp"
+],
+"variants": [
+{
+"id": "p066v1",
+"label": "100 g",
+"mrp": 270,
+"price": 235,
+"stock": 120,
+"sku": "HD0661"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 4.5,
+"ratingCount": 2291,
+"gst": 5,
+"popularity": 9306,
+"createdAt": "2026-06-10T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p067",
+"slug": "cold-coffee-can",
+"name": "Cold Coffee Can",
+"brand": "Brew Bharat",
+"categoryId": "c06",
+"description": "Cold Coffee Can by Brew Bharat. Refreshing beverages to start your morning or recharge your evening.",
+"highlights": [
+"Rich aroma",
+"Carefully blended",
+"Easy to prepare",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/cold-coffee-can-1.webp",
+"/img/p/cold-coffee-can-2.webp",
+"/img/p/cold-coffee-can-3.webp"
+],
+"variants": [
+{
+"id": "p067v1",
+"label": "180 ml",
+"mrp": 60,
+"price": 55,
+"stock": 64,
+"sku": "HD0671"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.2,
+"ratingCount": 4466,
+"gst": 5,
+"popularity": 1420,
+"createdAt": "2026-07-05T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p068",
+"slug": "malt-health-drink",
+"name": "Malt Health Drink",
+"brand": "NutriFit",
+"categoryId": "c06",
+"description": "Malt Health Drink by NutriFit. Refreshing beverages to start your morning or recharge your evening.",
+"highlights": [
+"Rich aroma",
+"Carefully blended",
+"Easy to prepare",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/malt-health-drink-1.webp",
+"/img/p/malt-health-drink-2.webp",
+"/img/p/malt-health-drink-3.webp"
+],
+"variants": [
+{
+"id": "p068v1",
+"label": "500 g",
+"mrp": 285,
+"price": 249,
+"stock": 32,
+"sku": "HD0681"
+}
+],
+"tags": [],
+"rating": 4.6,
+"ratingCount": 568,
+"gst": 5,
+"popularity": 6897,
+"createdAt": "2026-09-11T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p069",
+"slug": "honey-lemon-ginger-tea",
+"name": "Honey Lemon Ginger Tea",
+"brand": "Chai Bagan",
+"categoryId": "c06",
+"description": "Honey Lemon Ginger Tea by Chai Bagan. Refreshing beverages to start your morning or recharge your evening.",
+"highlights": [
+"Rich aroma",
+"Carefully blended",
+"Easy to prepare",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/honey-lemon-ginger-tea-1.webp",
+"/img/p/honey-lemon-ginger-tea-2.webp",
+"/img/p/honey-lemon-ginger-tea-3.webp"
+],
+"variants": [
+{
+"id": "p069v1",
+"label": "20 bags",
+"mrp": 150,
+"price": 129,
+"stock": 80,
+"sku": "HD0691"
+}
+],
+"tags": [],
+"rating": 4.0,
+"ratingCount": 3483,
+"gst": 5,
+"popularity": 6481,
+"createdAt": "2026-12-01T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p070",
+"slug": "cola-fizz",
+"name": "Cola Fizz",
+"brand": "Fizzup",
+"categoryId": "c07",
+"description": "Cola Fizz by Fizzup. Best served chilled. A refreshing sip for any time of day.",
+"highlights": [
+"Serve chilled",
+"Refreshing taste",
+"Great for parties",
+"Refrigerate after opening"
+],
+"images": [
+"/img/p/cola-fizz-1.webp",
+"/img/p/cola-fizz-2.webp",
+"/img/p/cola-fizz-3.webp"
+],
+"variants": [
+{
+"id": "p070v1",
+"label": "750 ml",
+"mrp": 40,
+"price": 38,
+"stock": 80,
+"sku": "HD0701"
+},
+{
+"id": "p070v2",
+"label": "2 L",
+"mrp": 95,
+"price": 90,
+"stock": 64,
+"sku": "HD0702"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.2,
+"ratingCount": 3236,
+"gst": 12,
+"popularity": 10965,
+"createdAt": "2026-10-18T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p071",
+"slug": "lemon-soda",
+"name": "Lemon Soda",
+"brand": "Fizzup",
+"categoryId": "c07",
+"description": "Lemon Soda by Fizzup. Best served chilled. A refreshing sip for any time of day.",
+"highlights": [
+"Serve chilled",
+"Refreshing taste",
+"Great for parties",
+"Refrigerate after opening"
+],
+"images": [
+"/img/p/lemon-soda-1.webp",
+"/img/p/lemon-soda-2.webp",
+"/img/p/lemon-soda-3.webp"
+],
+"variants": [
+{
+"id": "p071v1",
+"label": "750 ml",
+"mrp": 40,
+"price": 35,
+"stock": 120,
+"sku": "HD0711"
+}
+],
+"tags": [],
+"rating": 4.1,
+"ratingCount": 3612,
+"gst": 12,
+"popularity": 8056,
+"createdAt": "2026-06-13T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p072",
+"slug": "mixed-fruit-juice",
+"name": "Mixed Fruit Juice",
+"brand": "Fruitee",
+"categoryId": "c07",
+"description": "Mixed Fruit Juice by Fruitee. Best served chilled. A refreshing sip for any time of day.",
+"highlights": [
+"Serve chilled",
+"Refreshing taste",
+"Great for parties",
+"Refrigerate after opening"
+],
+"images": [
+"/img/p/mixed-fruit-juice-1.webp",
+"/img/p/mixed-fruit-juice-2.webp",
+"/img/p/mixed-fruit-juice-3.webp"
+],
+"variants": [
+{
+"id": "p072v1",
+"label": "1 L",
+"mrp": 120,
+"price": 99,
+"stock": 80,
+"sku": "HD0721"
+}
+],
+"tags": [
+"bestseller"
+],
+"rating": 4.6,
+"ratingCount": 3870,
+"gst": 12,
+"popularity": 6191,
+"createdAt": "2026-10-18T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p073",
+"slug": "mango-drink",
+"name": "Mango Drink",
+"brand": "Fruitee",
+"categoryId": "c07",
+"description": "Mango Drink by Fruitee. Best served chilled. A refreshing sip for any time of day.",
+"highlights": [
+"Serve chilled",
+"Refreshing taste",
+"Great for parties",
+"Refrigerate after opening"
+],
+"images": [
+"/img/p/mango-drink-1.webp",
+"/img/p/mango-drink-2.webp",
+"/img/p/mango-drink-3.webp"
+],
+"variants": [
+{
+"id": "p073v1",
+"label": "1.2 L",
+"mrp": 75,
+"price": 68,
+"stock": 18,
+"sku": "HD0731"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 4.0,
+"ratingCount": 3553,
+"gst": 12,
+"popularity": 4323,
+"createdAt": "2026-12-15T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p074",
+"slug": "orange-juice-no-added-sugar",
+"name": "Orange Juice (No Added Sugar)",
+"brand": "Fruitee",
+"categoryId": "c07",
+"description": "Orange Juice (No Added Sugar) by Fruitee. Best served chilled. A refreshing sip for any time of day.",
+"highlights": [
+"Serve chilled",
+"Refreshing taste",
+"Great for parties",
+"Refrigerate after opening"
+],
+"images": [
+"/img/p/orange-juice-no-added-sugar-1.webp",
+"/img/p/orange-juice-no-added-sugar-2.webp",
+"/img/p/orange-juice-no-added-sugar-3.webp"
+],
+"variants": [
+{
+"id": "p074v1",
+"label": "1 L",
+"mrp": 140,
+"price": 119,
+"stock": 55,
+"sku": "HD0741"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.3,
+"ratingCount": 1775,
+"gst": 12,
+"popularity": 7549,
+"createdAt": "2026-08-11T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p075",
+"slug": "apple-juice",
+"name": "Apple Juice",
+"brand": "Fruitee",
+"categoryId": "c07",
+"description": "Apple Juice by Fruitee. Best served chilled. A refreshing sip for any time of day.",
+"highlights": [
+"Serve chilled",
+"Refreshing taste",
+"Great for parties",
+"Refrigerate after opening"
+],
+"images": [
+"/img/p/apple-juice-1.webp",
+"/img/p/apple-juice-2.webp",
+"/img/p/apple-juice-3.webp"
+],
+"variants": [
+{
+"id": "p075v1",
+"label": "1 L",
+"mrp": 130,
+"price": 115,
+"stock": 80,
+"sku": "HD0751"
+}
+],
+"tags": [],
+"rating": 4.2,
+"ratingCount": 3495,
+"gst": 12,
+"popularity": 4233,
+"createdAt": "2026-12-03T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p076",
+"slug": "tender-coconut-water",
+"name": "Tender Coconut Water",
+"brand": "Coolio",
+"categoryId": "c07",
+"description": "Tender Coconut Water by Coolio. Best served chilled. A refreshing sip for any time of day.",
+"highlights": [
+"Serve chilled",
+"Refreshing taste",
+"Great for parties",
+"Refrigerate after opening"
+],
+"images": [
+"/img/p/tender-coconut-water-1.webp",
+"/img/p/tender-coconut-water-2.webp",
+"/img/p/tender-coconut-water-3.webp"
+],
+"variants": [
+{
+"id": "p076v1",
+"label": "200 ml",
+"mrp": 50,
+"price": 45,
+"stock": 18,
+"sku": "HD0761"
+}
+],
+"tags": [
+"flash"
+],
+"rating": 4.9,
+"ratingCount": 2908,
+"gst": 12,
+"popularity": 3773,
+"createdAt": "2026-11-03T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p077",
+"slug": "bubble-milk-tea",
+"name": "Bubble Milk Tea",
+"brand": "Coolio",
+"categoryId": "c07",
+"description": "Bubble Milk Tea by Coolio. Best served chilled. A refreshing sip for any time of day.",
+"highlights": [
+"Serve chilled",
+"Refreshing taste",
+"Great for parties",
+"Refrigerate after opening"
+],
+"images": [
+"/img/p/bubble-milk-tea-1.webp",
+"/img/p/bubble-milk-tea-2.webp",
+"/img/p/bubble-milk-tea-3.webp"
+],
+"variants": [
+{
+"id": "p077v1",
+"label": "250 ml",
+"mrp": 99,
+"price": 85,
+"stock": 18,
+"sku": "HD0771"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.7,
+"ratingCount": 2067,
+"gst": 12,
+"popularity": 3366,
+"createdAt": "2026-12-01T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p078",
+"slug": "packaged-ice-cubes",
+"name": "Packaged Ice Cubes",
+"brand": "Coolio",
+"categoryId": "c07",
+"description": "Packaged Ice Cubes by Coolio. Best served chilled. A refreshing sip for any time of day.",
+"highlights": [
+"Serve chilled",
+"Refreshing taste",
+"Great for parties",
+"Refrigerate after opening"
+],
+"images": [
+"/img/p/packaged-ice-cubes-1.webp",
+"/img/p/packaged-ice-cubes-2.webp",
+"/img/p/packaged-ice-cubes-3.webp"
+],
+"variants": [
+{
+"id": "p078v1",
+"label": "1 kg",
+"mrp": 40,
+"price": 35,
+"stock": 40,
+"sku": "HD0781"
+}
+],
+"tags": [],
+"rating": 4.0,
+"ratingCount": 979,
+"gst": 12,
+"popularity": 9340,
+"createdAt": "2026-07-15T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p079",
+"slug": "chocolate-truffle-cake",
+"name": "Chocolate Truffle Cake",
+"brand": "Oven Fresh",
+"categoryId": "c08",
+"description": "Chocolate Truffle Cake by Oven Fresh. Freshly baked by our partner bakeries with quality ingredients.",
+"highlights": [
+"Baked fresh daily",
+"Soft and delicious",
+"Perfect for celebrations",
+"Best consumed within 2 days"
+],
+"images": [
+"/img/p/chocolate-truffle-cake-1.webp",
+"/img/p/chocolate-truffle-cake-2.webp",
+"/img/p/chocolate-truffle-cake-3.webp"
+],
+"variants": [
+{
+"id": "p079v1",
+"label": "500 g",
+"mrp": 550,
+"price": 475,
+"stock": 64,
+"sku": "HD0791"
+},
+{
+"id": "p079v2",
+"label": "1 kg",
+"mrp": 1050,
+"price": 899,
+"stock": 25,
+"sku": "HD0792"
+}
+],
+"tags": [
+"bestseller",
+"trending"
+],
+"rating": 4.7,
+"ratingCount": 1383,
+"gst": 18,
+"popularity": 11196,
+"createdAt": "2026-06-01T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p080",
+"slug": "butter-croissant",
+"name": "Butter Croissant",
+"brand": "Oven Fresh",
+"categoryId": "c08",
+"description": "Butter Croissant by Oven Fresh. Freshly baked by our partner bakeries with quality ingredients.",
+"highlights": [
+"Baked fresh daily",
+"Soft and delicious",
+"Perfect for celebrations",
+"Best consumed within 2 days"
+],
+"images": [
+"/img/p/butter-croissant-1.webp",
+"/img/p/butter-croissant-2.webp",
+"/img/p/butter-croissant-3.webp"
+],
+"variants": [
+{
+"id": "p080v1",
+"label": "2 pcs",
+"mrp": 120,
+"price": 99,
+"stock": 80,
+"sku": "HD0801"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.3,
+"ratingCount": 1666,
+"gst": 18,
+"popularity": 1345,
+"createdAt": "2026-10-08T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p081",
+"slug": "red-velvet-cupcakes",
+"name": "Red Velvet Cupcakes",
+"brand": "Sweet Crumb",
+"categoryId": "c08",
+"description": "Red Velvet Cupcakes by Sweet Crumb. Freshly baked by our partner bakeries with quality ingredients.",
+"highlights": [
+"Baked fresh daily",
+"Soft and delicious",
+"Perfect for celebrations",
+"Best consumed within 2 days"
+],
+"images": [
+"/img/p/red-velvet-cupcakes-1.webp",
+"/img/p/red-velvet-cupcakes-2.webp",
+"/img/p/red-velvet-cupcakes-3.webp"
+],
+"variants": [
+{
+"id": "p081v1",
+"label": "4 pcs",
+"mrp": 220,
+"price": 189,
+"stock": 55,
+"sku": "HD0811"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 4.8,
+"ratingCount": 1033,
+"gst": 18,
+"popularity": 11372,
+"createdAt": "2026-12-02T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p082",
+"slug": "strawberry-pastry",
+"name": "Strawberry Pastry",
+"brand": "Sweet Crumb",
+"categoryId": "c08",
+"description": "Strawberry Pastry by Sweet Crumb. Freshly baked by our partner bakeries with quality ingredients.",
+"highlights": [
+"Baked fresh daily",
+"Soft and delicious",
+"Perfect for celebrations",
+"Best consumed within 2 days"
+],
+"images": [
+"/img/p/strawberry-pastry-1.webp",
+"/img/p/strawberry-pastry-2.webp",
+"/img/p/strawberry-pastry-3.webp"
+],
+"variants": [
+{
+"id": "p082v1",
+"label": "2 pcs",
+"mrp": 160,
+"price": 139,
+"stock": 80,
+"sku": "HD0821"
+}
+],
+"tags": [],
+"rating": 4.6,
+"ratingCount": 606,
+"gst": 18,
+"popularity": 8389,
+"createdAt": "2026-11-11T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p083",
+"slug": "glazed-donuts",
+"name": "Glazed Donuts",
+"brand": "Sweet Crumb",
+"categoryId": "c08",
+"description": "Glazed Donuts by Sweet Crumb. Freshly baked by our partner bakeries with quality ingredients.",
+"highlights": [
+"Baked fresh daily",
+"Soft and delicious",
+"Perfect for celebrations",
+"Best consumed within 2 days"
+],
+"images": [
+"/img/p/glazed-donuts-1.webp",
+"/img/p/glazed-donuts-2.webp",
+"/img/p/glazed-donuts-3.webp"
+],
+"variants": [
+{
+"id": "p083v1",
+"label": "4 pcs",
+"mrp": 240,
+"price": 199,
+"stock": 4,
+"sku": "HD0831"
+}
+],
+"tags": [
+"flash"
+],
+"rating": 4.7,
+"ratingCount": 906,
+"gst": 18,
+"popularity": 7202,
+"createdAt": "2026-08-15T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p084",
+"slug": "french-baguette",
+"name": "French Baguette",
+"brand": "Oven Fresh",
+"categoryId": "c08",
+"description": "French Baguette by Oven Fresh. Freshly baked by our partner bakeries with quality ingredients.",
+"highlights": [
+"Baked fresh daily",
+"Soft and delicious",
+"Perfect for celebrations",
+"Best consumed within 2 days"
+],
+"images": [
+"/img/p/french-baguette-1.webp",
+"/img/p/french-baguette-2.webp",
+"/img/p/french-baguette-3.webp"
+],
+"variants": [
+{
+"id": "p084v1",
+"label": "1 pc",
+"mrp": 90,
+"price": 79,
+"stock": 80,
+"sku": "HD0841"
+}
+],
+"tags": [],
+"rating": 4.1,
+"ratingCount": 4316,
+"gst": 18,
+"popularity": 4525,
+"createdAt": "2026-10-18T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p085",
+"slug": "sesame-bagels",
+"name": "Sesame Bagels",
+"brand": "Oven Fresh",
+"categoryId": "c08",
+"description": "Sesame Bagels by Oven Fresh. Freshly baked by our partner bakeries with quality ingredients.",
+"highlights": [
+"Baked fresh daily",
+"Soft and delicious",
+"Perfect for celebrations",
+"Best consumed within 2 days"
+],
+"images": [
+"/img/p/sesame-bagels-1.webp",
+"/img/p/sesame-bagels-2.webp",
+"/img/p/sesame-bagels-3.webp"
+],
+"variants": [
+{
+"id": "p085v1",
+"label": "4 pcs",
+"mrp": 160,
+"price": 139,
+"stock": 120,
+"sku": "HD0851"
+}
+],
+"tags": [],
+"rating": 4.3,
+"ratingCount": 2240,
+"gst": 18,
+"popularity": 5380,
+"createdAt": "2026-12-08T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p086",
+"slug": "apple-pie",
+"name": "Apple Pie",
+"brand": "Sweet Crumb",
+"categoryId": "c08",
+"description": "Apple Pie by Sweet Crumb. Freshly baked by our partner bakeries with quality ingredients.",
+"highlights": [
+"Baked fresh daily",
+"Soft and delicious",
+"Perfect for celebrations",
+"Best consumed within 2 days"
+],
+"images": [
+"/img/p/apple-pie-1.webp",
+"/img/p/apple-pie-2.webp",
+"/img/p/apple-pie-3.webp"
+],
+"variants": [
+{
+"id": "p086v1",
+"label": "1 pc (6 in)",
+"mrp": 320,
+"price": 279,
+"stock": 25,
+"sku": "HD0861"
+}
+],
+"tags": [],
+"rating": 4.2,
+"ratingCount": 3734,
+"gst": 18,
+"popularity": 4095,
+"createdAt": "2026-12-15T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p087",
+"slug": "caramel-custard",
+"name": "Caramel Custard",
+"brand": "Sweet Crumb",
+"categoryId": "c08",
+"description": "Caramel Custard by Sweet Crumb. Freshly baked by our partner bakeries with quality ingredients.",
+"highlights": [
+"Baked fresh daily",
+"Soft and delicious",
+"Perfect for celebrations",
+"Best consumed within 2 days"
+],
+"images": [
+"/img/p/caramel-custard-1.webp",
+"/img/p/caramel-custard-2.webp",
+"/img/p/caramel-custard-3.webp"
+],
+"variants": [
+{
+"id": "p087v1",
+"label": "2 cups",
+"mrp": 120,
+"price": 105,
+"stock": 80,
+"sku": "HD0871"
+}
+],
+"tags": [],
+"rating": 4.2,
+"ratingCount": 4091,
+"gst": 18,
+"popularity": 5425,
+"createdAt": "2026-07-16T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p088",
+"slug": "neem-face-wash",
+"name": "Neem Face Wash",
+"brand": "Herbal Roots",
+"categoryId": "c09",
+"description": "Neem Face Wash by Herbal Roots. Everyday personal care products that are gentle and effective.",
+"highlights": [
+"Dermatologically tested",
+"Suitable for daily use",
+"Pleasant fragrance",
+"For external use only"
+],
+"images": [
+"/img/p/neem-face-wash-1.webp",
+"/img/p/neem-face-wash-2.webp",
+"/img/p/neem-face-wash-3.webp"
+],
+"variants": [
+{
+"id": "p088v1",
+"label": "100 ml",
+"mrp": 180,
+"price": 149,
+"stock": 55,
+"sku": "HD0881"
+}
+],
+"tags": [
+"bestseller"
+],
+"rating": 4.2,
+"ratingCount": 2305,
+"gst": 18,
+"popularity": 13206,
+"createdAt": "2026-06-17T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p089",
+"slug": "aloe-vera-body-lotion",
+"name": "Aloe Vera Body Lotion",
+"brand": "PureGlow",
+"categoryId": "c09",
+"description": "Aloe Vera Body Lotion by PureGlow. Everyday personal care products that are gentle and effective.",
+"highlights": [
+"Dermatologically tested",
+"Suitable for daily use",
+"Pleasant fragrance",
+"For external use only"
+],
+"images": [
+"/img/p/aloe-vera-body-lotion-1.webp",
+"/img/p/aloe-vera-body-lotion-2.webp",
+"/img/p/aloe-vera-body-lotion-3.webp"
+],
+"variants": [
+{
+"id": "p089v1",
+"label": "400 ml",
+"mrp": 399,
+"price": 319,
+"stock": 80,
+"sku": "HD0891"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 4.4,
+"ratingCount": 2010,
+"gst": 18,
+"popularity": 9900,
+"createdAt": "2026-11-16T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p090",
+"slug": "sandal-bathing-soap",
+"name": "Sandal Bathing Soap",
+"brand": "Herbal Roots",
+"categoryId": "c09",
+"description": "Sandal Bathing Soap by Herbal Roots. Everyday personal care products that are gentle and effective.",
+"highlights": [
+"Dermatologically tested",
+"Suitable for daily use",
+"Pleasant fragrance",
+"For external use only"
+],
+"images": [
+"/img/p/sandal-bathing-soap-1.webp",
+"/img/p/sandal-bathing-soap-2.webp",
+"/img/p/sandal-bathing-soap-3.webp"
+],
+"variants": [
+{
+"id": "p090v1",
+"label": "4 x 100 g",
+"mrp": 180,
+"price": 155,
+"stock": 18,
+"sku": "HD0901"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.0,
+"ratingCount": 1857,
+"gst": 18,
+"popularity": 10725,
+"createdAt": "2026-11-08T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p091",
+"slug": "anti-dandruff-shampoo",
+"name": "Anti-Dandruff Shampoo",
+"brand": "PureGlow",
+"categoryId": "c09",
+"description": "Anti-Dandruff Shampoo by PureGlow. Everyday personal care products that are gentle and effective.",
+"highlights": [
+"Dermatologically tested",
+"Suitable for daily use",
+"Pleasant fragrance",
+"For external use only"
+],
+"images": [
+"/img/p/anti-dandruff-shampoo-1.webp",
+"/img/p/anti-dandruff-shampoo-2.webp",
+"/img/p/anti-dandruff-shampoo-3.webp"
+],
+"variants": [
+{
+"id": "p091v1",
+"label": "340 ml",
+"mrp": 375,
+"price": 299,
+"stock": 120,
+"sku": "HD0911"
+}
+],
+"tags": [],
+"rating": 4.5,
+"ratingCount": 2858,
+"gst": 18,
+"popularity": 7071,
+"createdAt": "2026-11-18T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p092",
+"slug": "soft-bristle-toothbrush",
+"name": "Soft Bristle Toothbrush",
+"brand": "Fresh Mint",
+"categoryId": "c09",
+"description": "Soft Bristle Toothbrush by Fresh Mint. Everyday personal care products that are gentle and effective.",
+"highlights": [
+"Dermatologically tested",
+"Suitable for daily use",
+"Pleasant fragrance",
+"For external use only"
+],
+"images": [
+"/img/p/soft-bristle-toothbrush-1.webp",
+"/img/p/soft-bristle-toothbrush-2.webp",
+"/img/p/soft-bristle-toothbrush-3.webp"
+],
+"variants": [
+{
+"id": "p092v1",
+"label": "Pack of 4",
+"mrp": 120,
+"price": 99,
+"stock": 120,
+"sku": "HD0921"
+}
+],
+"tags": [
+"daily"
+],
+"rating": 4.2,
+"ratingCount": 2101,
+"gst": 18,
+"popularity": 3877,
+"createdAt": "2026-06-07T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p093",
+"slug": "herbal-toothpaste",
+"name": "Herbal Toothpaste",
+"brand": "Fresh Mint",
+"categoryId": "c09",
+"description": "Herbal Toothpaste by Fresh Mint. Everyday personal care products that are gentle and effective.",
+"highlights": [
+"Dermatologically tested",
+"Suitable for daily use",
+"Pleasant fragrance",
+"For external use only"
+],
+"images": [
+"/img/p/herbal-toothpaste-1.webp",
+"/img/p/herbal-toothpaste-2.webp",
+"/img/p/herbal-toothpaste-3.webp"
+],
+"variants": [
+{
+"id": "p093v1",
+"label": "150 g",
+"mrp": 110,
+"price": 95,
+"stock": 32,
+"sku": "HD0931"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.1,
+"ratingCount": 4008,
+"gst": 18,
+"popularity": 8630,
+"createdAt": "2026-11-17T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p094",
+"slug": "men-s-razor-3-blade",
+"name": "Men's Razor (3 Blade)",
+"brand": "SharpEdge",
+"categoryId": "c09",
+"description": "Men's Razor (3 Blade) by SharpEdge. Everyday personal care products that are gentle and effective.",
+"highlights": [
+"Dermatologically tested",
+"Suitable for daily use",
+"Pleasant fragrance",
+"For external use only"
+],
+"images": [
+"/img/p/men-s-razor-3-blade-1.webp",
+"/img/p/men-s-razor-3-blade-2.webp",
+"/img/p/men-s-razor-3-blade-3.webp"
+],
+"variants": [
+{
+"id": "p094v1",
+"label": "1 razor + 2 cartridges",
+"mrp": 299,
+"price": 249,
+"stock": 40,
+"sku": "HD0941"
+}
+],
+"tags": [],
+"rating": 4.2,
+"ratingCount": 2998,
+"gst": 18,
+"popularity": 3039,
+"createdAt": "2026-08-01T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p095",
+"slug": "wide-tooth-comb",
+"name": "Wide Tooth Comb",
+"brand": "PureGlow",
+"categoryId": "c09",
+"description": "Wide Tooth Comb by PureGlow. Everyday personal care products that are gentle and effective.",
+"highlights": [
+"Dermatologically tested",
+"Suitable for daily use",
+"Pleasant fragrance",
+"For external use only"
+],
+"images": [
+"/img/p/wide-tooth-comb-1.webp",
+"/img/p/wide-tooth-comb-2.webp",
+"/img/p/wide-tooth-comb-3.webp"
+],
+"variants": [
+{
+"id": "p095v1",
+"label": "1 pc",
+"mrp": 99,
+"price": 79,
+"stock": 32,
+"sku": "HD0951"
+}
+],
+"tags": [],
+"rating": 4.2,
+"ratingCount": 488,
+"gst": 18,
+"popularity": 9166,
+"createdAt": "2026-08-05T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p096",
+"slug": "handwash-refill",
+"name": "Handwash Refill",
+"brand": "Herbal Roots",
+"categoryId": "c09",
+"description": "Handwash Refill by Herbal Roots. Everyday personal care products that are gentle and effective.",
+"highlights": [
+"Dermatologically tested",
+"Suitable for daily use",
+"Pleasant fragrance",
+"For external use only"
+],
+"images": [
+"/img/p/handwash-refill-1.webp",
+"/img/p/handwash-refill-2.webp",
+"/img/p/handwash-refill-3.webp"
+],
+"variants": [
+{
+"id": "p096v1",
+"label": "750 ml",
+"mrp": 149,
+"price": 119,
+"stock": 120,
+"sku": "HD0961"
+}
+],
+"tags": [
+"daily"
+],
+"rating": 4.0,
+"ratingCount": 142,
+"gst": 18,
+"popularity": 9505,
+"createdAt": "2026-08-16T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p097",
+"slug": "matte-lipstick-ruby-red",
+"name": "Matte Lipstick - Ruby Red",
+"brand": "Velvet Bloom",
+"categoryId": "c10",
+"description": "Matte Lipstick - Ruby Red by Velvet Bloom. Premium beauty essentials for your everyday glam.",
+"highlights": [
+"Long lasting",
+"Cruelty free",
+"Skin friendly formula",
+"Patch test before first use"
+],
+"images": [
+"/img/p/matte-lipstick-ruby-red-1.webp",
+"/img/p/matte-lipstick-ruby-red-2.webp",
+"/img/p/matte-lipstick-ruby-red-3.webp"
+],
+"variants": [
+{
+"id": "p097v1",
+"label": "4.2 g",
+"mrp": 499,
+"price": 399,
+"stock": 64,
+"sku": "HD0971"
+}
+],
+"tags": [
+"bestseller",
+"trending"
+],
+"rating": 4.1,
+"ratingCount": 462,
+"gst": 18,
+"popularity": 10236,
+"createdAt": "2026-12-16T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p098",
+"slug": "gel-nail-polish-blush",
+"name": "Gel Nail Polish - Blush",
+"brand": "Velvet Bloom",
+"categoryId": "c10",
+"description": "Gel Nail Polish - Blush by Velvet Bloom. Premium beauty essentials for your everyday glam.",
+"highlights": [
+"Long lasting",
+"Cruelty free",
+"Skin friendly formula",
+"Patch test before first use"
+],
+"images": [
+"/img/p/gel-nail-polish-blush-1.webp",
+"/img/p/gel-nail-polish-blush-2.webp",
+"/img/p/gel-nail-polish-blush-3.webp"
+],
+"variants": [
+{
+"id": "p098v1",
+"label": "10 ml",
+"mrp": 249,
+"price": 199,
+"stock": 120,
+"sku": "HD0981"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.0,
+"ratingCount": 481,
+"gst": 18,
+"popularity": 2585,
+"createdAt": "2026-07-10T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p099",
+"slug": "vitamin-c-face-serum",
+"name": "Vitamin C Face Serum",
+"brand": "Glam Street",
+"categoryId": "c10",
+"description": "Vitamin C Face Serum by Glam Street. Premium beauty essentials for your everyday glam.",
+"highlights": [
+"Long lasting",
+"Cruelty free",
+"Skin friendly formula",
+"Patch test before first use"
+],
+"images": [
+"/img/p/vitamin-c-face-serum-1.webp",
+"/img/p/vitamin-c-face-serum-2.webp",
+"/img/p/vitamin-c-face-serum-3.webp"
+],
+"variants": [
+{
+"id": "p099v1",
+"label": "30 ml",
+"mrp": 699,
+"price": 549,
+"stock": 40,
+"sku": "HD0991"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 4.0,
+"ratingCount": 3451,
+"gst": 18,
+"popularity": 11866,
+"createdAt": "2026-12-08T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p100",
+"slug": "floral-eau-de-parfum",
+"name": "Floral Eau de Parfum",
+"brand": "Glam Street",
+"categoryId": "c10",
+"description": "Floral Eau de Parfum by Glam Street. Premium beauty essentials for your everyday glam.",
+"highlights": [
+"Long lasting",
+"Cruelty free",
+"Skin friendly formula",
+"Patch test before first use"
+],
+"images": [
+"/img/p/floral-eau-de-parfum-1.webp",
+"/img/p/floral-eau-de-parfum-2.webp",
+"/img/p/floral-eau-de-parfum-3.webp"
+],
+"variants": [
+{
+"id": "p100v1",
+"label": "50 ml",
+"mrp": 1299,
+"price": 999,
+"stock": 80,
+"sku": "HD1001"
+}
+],
+"tags": [
+"flash"
+],
+"rating": 4.4,
+"ratingCount": 3668,
+"gst": 18,
+"popularity": 4971,
+"createdAt": "2026-12-14T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p101",
+"slug": "compact-mirror",
+"name": "Compact Mirror",
+"brand": "Velvet Bloom",
+"categoryId": "c10",
+"description": "Compact Mirror by Velvet Bloom. Premium beauty essentials for your everyday glam.",
+"highlights": [
+"Long lasting",
+"Cruelty free",
+"Skin friendly formula",
+"Patch test before first use"
+],
+"images": [
+"/img/p/compact-mirror-1.webp",
+"/img/p/compact-mirror-2.webp",
+"/img/p/compact-mirror-3.webp"
+],
+"variants": [
+{
+"id": "p101v1",
+"label": "1 pc",
+"mrp": 199,
+"price": 159,
+"stock": 18,
+"sku": "HD1011"
+}
+],
+"tags": [],
+"rating": 4.5,
+"ratingCount": 854,
+"gst": 18,
+"popularity": 3504,
+"createdAt": "2026-11-07T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p102",
+"slug": "lip-balm-cherry",
+"name": "Lip Balm (Cherry)",
+"brand": "Velvet Bloom",
+"categoryId": "c10",
+"description": "Lip Balm (Cherry) by Velvet Bloom. Premium beauty essentials for your everyday glam.",
+"highlights": [
+"Long lasting",
+"Cruelty free",
+"Skin friendly formula",
+"Patch test before first use"
+],
+"images": [
+"/img/p/lip-balm-cherry-1.webp",
+"/img/p/lip-balm-cherry-2.webp",
+"/img/p/lip-balm-cherry-3.webp"
+],
+"variants": [
+{
+"id": "p102v1",
+"label": "4.5 g",
+"mrp": 150,
+"price": 125,
+"stock": 25,
+"sku": "HD1021"
+}
+],
+"tags": [],
+"rating": 4.1,
+"ratingCount": 1465,
+"gst": 18,
+"popularity": 9143,
+"createdAt": "2026-06-06T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p103",
+"slug": "kajal-smudge-proof",
+"name": "Kajal (Smudge Proof)",
+"brand": "Glam Street",
+"categoryId": "c10",
+"description": "Kajal (Smudge Proof) by Glam Street. Premium beauty essentials for your everyday glam.",
+"highlights": [
+"Long lasting",
+"Cruelty free",
+"Skin friendly formula",
+"Patch test before first use"
+],
+"images": [
+"/img/p/kajal-smudge-proof-1.webp",
+"/img/p/kajal-smudge-proof-2.webp",
+"/img/p/kajal-smudge-proof-3.webp"
+],
+"variants": [
+{
+"id": "p103v1",
+"label": "0.35 g",
+"mrp": 199,
+"price": 169,
+"stock": 4,
+"sku": "HD1031"
+}
+],
+"tags": [
+"bestseller"
+],
+"rating": 4.6,
+"ratingCount": 3891,
+"gst": 18,
+"popularity": 8871,
+"createdAt": "2026-06-08T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p104",
+"slug": "spf-50-sunscreen",
+"name": "SPF 50 Sunscreen",
+"brand": "PureGlow",
+"categoryId": "c10",
+"description": "SPF 50 Sunscreen by PureGlow. Premium beauty essentials for your everyday glam.",
+"highlights": [
+"Long lasting",
+"Cruelty free",
+"Skin friendly formula",
+"Patch test before first use"
+],
+"images": [
+"/img/p/spf-50-sunscreen-1.webp",
+"/img/p/spf-50-sunscreen-2.webp",
+"/img/p/spf-50-sunscreen-3.webp"
+],
+"variants": [
+{
+"id": "p104v1",
+"label": "50 g",
+"mrp": 449,
+"price": 379,
+"stock": 120,
+"sku": "HD1041"
+}
+],
+"tags": [],
+"rating": 4.0,
+"ratingCount": 1954,
+"gst": 18,
+"popularity": 4434,
+"createdAt": "2026-12-07T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p105",
+"slug": "baby-feeding-bottle",
+"name": "Baby Feeding Bottle",
+"brand": "Little Bloom",
+"categoryId": "c11",
+"description": "Baby Feeding Bottle by Little Bloom. Gentle and safe products made for your little one's delicate needs.",
+"highlights": [
+"Paediatrician recommended",
+"Gentle on skin",
+"Free from harsh chemicals",
+"Keep out of reach of children"
+],
+"images": [
+"/img/p/baby-feeding-bottle-1.webp",
+"/img/p/baby-feeding-bottle-2.webp",
+"/img/p/baby-feeding-bottle-3.webp"
+],
+"variants": [
+{
+"id": "p105v1",
+"label": "250 ml",
+"mrp": 349,
+"price": 279,
+"stock": 40,
+"sku": "HD1051"
+}
+],
+"tags": [
+"bestseller"
+],
+"rating": 4.5,
+"ratingCount": 2218,
+"gst": 12,
+"popularity": 6430,
+"createdAt": "2026-06-02T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p106",
+"slug": "baby-diapers-m",
+"name": "Baby Diapers (M)",
+"brand": "Tiny Toes",
+"categoryId": "c11",
+"description": "Baby Diapers (M) by Tiny Toes. Gentle and safe products made for your little one's delicate needs.",
+"highlights": [
+"Paediatrician recommended",
+"Gentle on skin",
+"Free from harsh chemicals",
+"Keep out of reach of children"
+],
+"images": [
+"/img/p/baby-diapers-m-1.webp",
+"/img/p/baby-diapers-m-2.webp",
+"/img/p/baby-diapers-m-3.webp"
+],
+"variants": [
+{
+"id": "p106v1",
+"label": "Pack of 56",
+"mrp": 1299,
+"price": 899,
+"stock": 55,
+"sku": "HD1061"
+}
+],
+"tags": [
+"bestseller",
+"daily",
+"flash"
+],
+"rating": 4.3,
+"ratingCount": 3881,
+"gst": 12,
+"popularity": 9082,
+"createdAt": "2026-11-13T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p107",
+"slug": "baby-wipes-aloe",
+"name": "Baby Wipes (Aloe)",
+"brand": "Tiny Toes",
+"categoryId": "c11",
+"description": "Baby Wipes (Aloe) by Tiny Toes. Gentle and safe products made for your little one's delicate needs.",
+"highlights": [
+"Paediatrician recommended",
+"Gentle on skin",
+"Free from harsh chemicals",
+"Keep out of reach of children"
+],
+"images": [
+"/img/p/baby-wipes-aloe-1.webp",
+"/img/p/baby-wipes-aloe-2.webp",
+"/img/p/baby-wipes-aloe-3.webp"
+],
+"variants": [
+{
+"id": "p107v1",
+"label": "72 wipes",
+"mrp": 199,
+"price": 149,
+"stock": 120,
+"sku": "HD1071"
+}
+],
+"tags": [
+"daily"
+],
+"rating": 4.3,
+"ratingCount": 368,
+"gst": 12,
+"popularity": 7178,
+"createdAt": "2026-11-11T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p108",
+"slug": "gentle-baby-shampoo",
+"name": "Gentle Baby Shampoo",
+"brand": "Little Bloom",
+"categoryId": "c11",
+"description": "Gentle Baby Shampoo by Little Bloom. Gentle and safe products made for your little one's delicate needs.",
+"highlights": [
+"Paediatrician recommended",
+"Gentle on skin",
+"Free from harsh chemicals",
+"Keep out of reach of children"
+],
+"images": [
+"/img/p/gentle-baby-shampoo-1.webp",
+"/img/p/gentle-baby-shampoo-2.webp",
+"/img/p/gentle-baby-shampoo-3.webp"
+],
+"variants": [
+{
+"id": "p108v1",
+"label": "200 ml",
+"mrp": 249,
+"price": 209,
+"stock": 18,
+"sku": "HD1081"
+}
+],
+"tags": [],
+"rating": 4.0,
+"ratingCount": 4754,
+"gst": 12,
+"popularity": 9719,
+"createdAt": "2026-06-09T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p109",
+"slug": "baby-massage-oil",
+"name": "Baby Massage Oil",
+"brand": "Little Bloom",
+"categoryId": "c11",
+"description": "Baby Massage Oil by Little Bloom. Gentle and safe products made for your little one's delicate needs.",
+"highlights": [
+"Paediatrician recommended",
+"Gentle on skin",
+"Free from harsh chemicals",
+"Keep out of reach of children"
+],
+"images": [
+"/img/p/baby-massage-oil-1.webp",
+"/img/p/baby-massage-oil-2.webp",
+"/img/p/baby-massage-oil-3.webp"
+],
+"variants": [
+{
+"id": "p109v1",
+"label": "200 ml",
+"mrp": 225,
+"price": 189,
+"stock": 32,
+"sku": "HD1091"
+}
+],
+"tags": [],
+"rating": 4.4,
+"ratingCount": 3664,
+"gst": 12,
+"popularity": 4657,
+"createdAt": "2026-07-14T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p110",
+"slug": "soft-plush-teddy",
+"name": "Soft Plush Teddy",
+"brand": "Little Bloom",
+"categoryId": "c11",
+"description": "Soft Plush Teddy by Little Bloom. Gentle and safe products made for your little one's delicate needs.",
+"highlights": [
+"Paediatrician recommended",
+"Gentle on skin",
+"Free from harsh chemicals",
+"Keep out of reach of children"
+],
+"images": [
+"/img/p/soft-plush-teddy-1.webp",
+"/img/p/soft-plush-teddy-2.webp",
+"/img/p/soft-plush-teddy-3.webp"
+],
+"variants": [
+{
+"id": "p110v1",
+"label": "1 pc (30 cm)",
+"mrp": 599,
+"price": 449,
+"stock": 120,
+"sku": "HD1101"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.9,
+"ratingCount": 3892,
+"gst": 12,
+"popularity": 5800,
+"createdAt": "2026-09-11T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p111",
+"slug": "baby-socks-set",
+"name": "Baby Socks Set",
+"brand": "Tiny Toes",
+"categoryId": "c11",
+"description": "Baby Socks Set by Tiny Toes. Gentle and safe products made for your little one's delicate needs.",
+"highlights": [
+"Paediatrician recommended",
+"Gentle on skin",
+"Free from harsh chemicals",
+"Keep out of reach of children"
+],
+"images": [
+"/img/p/baby-socks-set-1.webp",
+"/img/p/baby-socks-set-2.webp",
+"/img/p/baby-socks-set-3.webp"
+],
+"variants": [
+{
+"id": "p111v1",
+"label": "3 pairs",
+"mrp": 299,
+"price": 239,
+"stock": 25,
+"sku": "HD1111"
+}
+],
+"tags": [],
+"rating": 4.8,
+"ratingCount": 2743,
+"gst": 12,
+"popularity": 6844,
+"createdAt": "2026-11-16T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p112",
+"slug": "baby-cereal-rice",
+"name": "Baby Cereal (Rice)",
+"brand": "Little Bloom",
+"categoryId": "c11",
+"description": "Baby Cereal (Rice) by Little Bloom. Gentle and safe products made for your little one's delicate needs.",
+"highlights": [
+"Paediatrician recommended",
+"Gentle on skin",
+"Free from harsh chemicals",
+"Keep out of reach of children"
+],
+"images": [
+"/img/p/baby-cereal-rice-1.webp",
+"/img/p/baby-cereal-rice-2.webp",
+"/img/p/baby-cereal-rice-3.webp"
+],
+"variants": [
+{
+"id": "p112v1",
+"label": "300 g",
+"mrp": 260,
+"price": 229,
+"stock": 80,
+"sku": "HD1121"
+}
+],
+"tags": [],
+"rating": 4.7,
+"ratingCount": 4548,
+"gst": 12,
+"popularity": 701,
+"createdAt": "2026-09-03T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p113",
+"slug": "toilet-tissue-rolls",
+"name": "Toilet Tissue Rolls",
+"brand": "HomeBright",
+"categoryId": "c12",
+"description": "Toilet Tissue Rolls by HomeBright. Smart household essentials to keep your home running smoothly.",
+"highlights": [
+"Durable quality",
+"Value pack",
+"Everyday essential",
+"Easy to use"
+],
+"images": [
+"/img/p/toilet-tissue-rolls-1.webp",
+"/img/p/toilet-tissue-rolls-2.webp",
+"/img/p/toilet-tissue-rolls-3.webp"
+],
+"variants": [
+{
+"id": "p113v1",
+"label": "Pack of 6",
+"mrp": 240,
+"price": 199,
+"stock": 64,
+"sku": "HD1131"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.0,
+"ratingCount": 3353,
+"gst": 18,
+"popularity": 12531,
+"createdAt": "2026-12-01T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p114",
+"slug": "kitchen-towel-rolls",
+"name": "Kitchen Towel Rolls",
+"brand": "HomeBright",
+"categoryId": "c12",
+"description": "Kitchen Towel Rolls by HomeBright. Smart household essentials to keep your home running smoothly.",
+"highlights": [
+"Durable quality",
+"Value pack",
+"Everyday essential",
+"Easy to use"
+],
+"images": [
+"/img/p/kitchen-towel-rolls-1.webp",
+"/img/p/kitchen-towel-rolls-2.webp",
+"/img/p/kitchen-towel-rolls-3.webp"
+],
+"variants": [
+{
+"id": "p114v1",
+"label": "Pack of 2",
+"mrp": 150,
+"price": 129,
+"stock": 80,
+"sku": "HD1141"
+}
+],
+"tags": [],
+"rating": 4.0,
+"ratingCount": 4289,
+"gst": 18,
+"popularity": 6027,
+"createdAt": "2026-10-16T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p115",
+"slug": "aroma-candles",
+"name": "Aroma Candles",
+"brand": "HomeBright",
+"categoryId": "c12",
+"description": "Aroma Candles by HomeBright. Smart household essentials to keep your home running smoothly.",
+"highlights": [
+"Durable quality",
+"Value pack",
+"Everyday essential",
+"Easy to use"
+],
+"images": [
+"/img/p/aroma-candles-1.webp",
+"/img/p/aroma-candles-2.webp",
+"/img/p/aroma-candles-3.webp"
+],
+"variants": [
+{
+"id": "p115v1",
+"label": "Set of 3",
+"mrp": 399,
+"price": 299,
+"stock": 18,
+"sku": "HD1151"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.1,
+"ratingCount": 4541,
+"gst": 18,
+"popularity": 2246,
+"createdAt": "2026-08-15T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p116",
+"slug": "led-bulb-9w",
+"name": "LED Bulb 9W",
+"brand": "Zentrix",
+"categoryId": "c12",
+"description": "LED Bulb 9W by Zentrix. Smart household essentials to keep your home running smoothly.",
+"highlights": [
+"Durable quality",
+"Value pack",
+"Everyday essential",
+"Easy to use"
+],
+"images": [
+"/img/p/led-bulb-9w-1.webp",
+"/img/p/led-bulb-9w-2.webp",
+"/img/p/led-bulb-9w-3.webp"
+],
+"variants": [
+{
+"id": "p116v1",
+"label": "Pack of 2",
+"mrp": 299,
+"price": 199,
+"stock": 120,
+"sku": "HD1161"
+}
+],
+"tags": [
+"bestseller"
+],
+"rating": 4.0,
+"ratingCount": 2002,
+"gst": 18,
+"popularity": 6694,
+"createdAt": "2026-08-18T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p117",
+"slug": "aa-batteries",
+"name": "AA Batteries",
+"brand": "Zentrix",
+"categoryId": "c12",
+"description": "AA Batteries by Zentrix. Smart household essentials to keep your home running smoothly.",
+"highlights": [
+"Durable quality",
+"Value pack",
+"Everyday essential",
+"Easy to use"
+],
+"images": [
+"/img/p/aa-batteries-1.webp",
+"/img/p/aa-batteries-2.webp",
+"/img/p/aa-batteries-3.webp"
+],
+"variants": [
+{
+"id": "p117v1",
+"label": "Pack of 4",
+"mrp": 120,
+"price": 99,
+"stock": 40,
+"sku": "HD1171"
+}
+],
+"tags": [
+"daily"
+],
+"rating": 4.9,
+"ratingCount": 971,
+"gst": 18,
+"popularity": 7660,
+"createdAt": "2026-06-05T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p118",
+"slug": "garbage-bags-medium",
+"name": "Garbage Bags (Medium)",
+"brand": "Sparkle Home",
+"categoryId": "c12",
+"description": "Garbage Bags (Medium) by Sparkle Home. Smart household essentials to keep your home running smoothly.",
+"highlights": [
+"Durable quality",
+"Value pack",
+"Everyday essential",
+"Easy to use"
+],
+"images": [
+"/img/p/garbage-bags-medium-1.webp",
+"/img/p/garbage-bags-medium-2.webp",
+"/img/p/garbage-bags-medium-3.webp"
+],
+"variants": [
+{
+"id": "p118v1",
+"label": "30 bags",
+"mrp": 120,
+"price": 99,
+"stock": 55,
+"sku": "HD1181"
+}
+],
+"tags": [
+"daily"
+],
+"rating": 4.4,
+"ratingCount": 2281,
+"gst": 18,
+"popularity": 6907,
+"createdAt": "2026-12-16T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p119",
+"slug": "safety-pins",
+"name": "Safety Pins",
+"brand": "HomeBright",
+"categoryId": "c12",
+"description": "Safety Pins by HomeBright. Smart household essentials to keep your home running smoothly.",
+"highlights": [
+"Durable quality",
+"Value pack",
+"Everyday essential",
+"Easy to use"
+],
+"images": [
+"/img/p/safety-pins-1.webp",
+"/img/p/safety-pins-2.webp",
+"/img/p/safety-pins-3.webp"
+],
+"variants": [
+{
+"id": "p119v1",
+"label": "Pack of 50",
+"mrp": 40,
+"price": 35,
+"stock": 40,
+"sku": "HD1191"
+}
+],
+"tags": [],
+"rating": 4.4,
+"ratingCount": 1226,
+"gst": 18,
+"popularity": 6384,
+"createdAt": "2026-07-17T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p120",
+"slug": "storage-basket",
+"name": "Storage Basket",
+"brand": "HomeBright",
+"categoryId": "c12",
+"description": "Storage Basket by HomeBright. Smart household essentials to keep your home running smoothly.",
+"highlights": [
+"Durable quality",
+"Value pack",
+"Everyday essential",
+"Easy to use"
+],
+"images": [
+"/img/p/storage-basket-1.webp",
+"/img/p/storage-basket-2.webp",
+"/img/p/storage-basket-3.webp"
+],
+"variants": [
+{
+"id": "p120v1",
+"label": "1 pc",
+"mrp": 499,
+"price": 379,
+"stock": 32,
+"sku": "HD1201"
+}
+],
+"tags": [],
+"rating": 4.8,
+"ratingCount": 2305,
+"gst": 18,
+"popularity": 6898,
+"createdAt": "2026-08-17T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p121",
+"slug": "floor-cleaner-lavender",
+"name": "Floor Cleaner (Lavender)",
+"brand": "CleanPro",
+"categoryId": "c13",
+"description": "Floor Cleaner (Lavender) by CleanPro. Powerful cleaning that keeps every corner of your home sparkling.",
+"highlights": [
+"Removes tough stains",
+"Kills 99.9% germs*",
+"Pleasant fragrance",
+"Keep away from children"
+],
+"images": [
+"/img/p/floor-cleaner-lavender-1.webp",
+"/img/p/floor-cleaner-lavender-2.webp",
+"/img/p/floor-cleaner-lavender-3.webp"
+],
+"variants": [
+{
+"id": "p121v1",
+"label": "1 L",
+"mrp": 220,
+"price": 185,
+"stock": 18,
+"sku": "HD1211"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.2,
+"ratingCount": 2487,
+"gst": 18,
+"popularity": 13716,
+"createdAt": "2026-10-16T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p122",
+"slug": "dishwash-gel-lemon",
+"name": "Dishwash Gel (Lemon)",
+"brand": "ShineMax",
+"categoryId": "c13",
+"description": "Dishwash Gel (Lemon) by ShineMax. Powerful cleaning that keeps every corner of your home sparkling.",
+"highlights": [
+"Removes tough stains",
+"Kills 99.9% germs*",
+"Pleasant fragrance",
+"Keep away from children"
+],
+"images": [
+"/img/p/dishwash-gel-lemon-1.webp",
+"/img/p/dishwash-gel-lemon-2.webp",
+"/img/p/dishwash-gel-lemon-3.webp"
+],
+"variants": [
+{
+"id": "p122v1",
+"label": "750 ml",
+"mrp": 175,
+"price": 149,
+"stock": 120,
+"sku": "HD1221"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.2,
+"ratingCount": 4563,
+"gst": 18,
+"popularity": 13003,
+"createdAt": "2026-09-15T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p123",
+"slug": "scrub-sponges",
+"name": "Scrub Sponges",
+"brand": "ShineMax",
+"categoryId": "c13",
+"description": "Scrub Sponges by ShineMax. Powerful cleaning that keeps every corner of your home sparkling.",
+"highlights": [
+"Removes tough stains",
+"Kills 99.9% germs*",
+"Pleasant fragrance",
+"Keep away from children"
+],
+"images": [
+"/img/p/scrub-sponges-1.webp",
+"/img/p/scrub-sponges-2.webp",
+"/img/p/scrub-sponges-3.webp"
+],
+"variants": [
+{
+"id": "p123v1",
+"label": "Pack of 3",
+"mrp": 90,
+"price": 75,
+"stock": 40,
+"sku": "HD1231"
+}
+],
+"tags": [
+"daily"
+],
+"rating": 4.5,
+"ratingCount": 1955,
+"gst": 18,
+"popularity": 6830,
+"createdAt": "2026-06-11T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p124",
+"slug": "detergent-powder",
+"name": "Detergent Powder",
+"brand": "CleanPro",
+"categoryId": "c13",
+"description": "Detergent Powder by CleanPro. Powerful cleaning that keeps every corner of your home sparkling.",
+"highlights": [
+"Removes tough stains",
+"Kills 99.9% germs*",
+"Pleasant fragrance",
+"Keep away from children"
+],
+"images": [
+"/img/p/detergent-powder-1.webp",
+"/img/p/detergent-powder-2.webp",
+"/img/p/detergent-powder-3.webp"
+],
+"variants": [
+{
+"id": "p124v1",
+"label": "4 kg",
+"mrp": 520,
+"price": 449,
+"stock": 80,
+"sku": "HD1241"
+}
+],
+"tags": [
+"bestseller"
+],
+"rating": 4.3,
+"ratingCount": 1288,
+"gst": 18,
+"popularity": 12215,
+"createdAt": "2026-06-05T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p125",
+"slug": "soft-broom",
+"name": "Soft Broom",
+"brand": "CleanPro",
+"categoryId": "c13",
+"description": "Soft Broom by CleanPro. Powerful cleaning that keeps every corner of your home sparkling.",
+"highlights": [
+"Removes tough stains",
+"Kills 99.9% germs*",
+"Pleasant fragrance",
+"Keep away from children"
+],
+"images": [
+"/img/p/soft-broom-1.webp",
+"/img/p/soft-broom-2.webp",
+"/img/p/soft-broom-3.webp"
+],
+"variants": [
+{
+"id": "p125v1",
+"label": "1 pc",
+"mrp": 180,
+"price": 149,
+"stock": 25,
+"sku": "HD1251"
+}
+],
+"tags": [],
+"rating": 4.8,
+"ratingCount": 3648,
+"gst": 18,
+"popularity": 1733,
+"createdAt": "2026-10-15T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p126",
+"slug": "plastic-bucket",
+"name": "Plastic Bucket",
+"brand": "Sparkle Home",
+"categoryId": "c13",
+"description": "Plastic Bucket by Sparkle Home. Powerful cleaning that keeps every corner of your home sparkling.",
+"highlights": [
+"Removes tough stains",
+"Kills 99.9% germs*",
+"Pleasant fragrance",
+"Keep away from children"
+],
+"images": [
+"/img/p/plastic-bucket-1.webp",
+"/img/p/plastic-bucket-2.webp",
+"/img/p/plastic-bucket-3.webp"
+],
+"variants": [
+{
+"id": "p126v1",
+"label": "16 L",
+"mrp": 299,
+"price": 249,
+"stock": 0,
+"sku": "HD1261"
+}
+],
+"tags": [],
+"rating": 4.3,
+"ratingCount": 1306,
+"gst": 18,
+"popularity": 1325,
+"createdAt": "2026-09-09T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p127",
+"slug": "toilet-plunger",
+"name": "Toilet Plunger",
+"brand": "Sparkle Home",
+"categoryId": "c13",
+"description": "Toilet Plunger by Sparkle Home. Powerful cleaning that keeps every corner of your home sparkling.",
+"highlights": [
+"Removes tough stains",
+"Kills 99.9% germs*",
+"Pleasant fragrance",
+"Keep away from children"
+],
+"images": [
+"/img/p/toilet-plunger-1.webp",
+"/img/p/toilet-plunger-2.webp",
+"/img/p/toilet-plunger-3.webp"
+],
+"variants": [
+{
+"id": "p127v1",
+"label": "1 pc",
+"mrp": 199,
+"price": 169,
+"stock": 80,
+"sku": "HD1271"
+}
+],
+"tags": [],
+"rating": 4.5,
+"ratingCount": 2733,
+"gst": 18,
+"popularity": 8842,
+"createdAt": "2026-09-11T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p128",
+"slug": "cleaning-gloves",
+"name": "Cleaning Gloves",
+"brand": "ShineMax",
+"categoryId": "c13",
+"description": "Cleaning Gloves by ShineMax. Powerful cleaning that keeps every corner of your home sparkling.",
+"highlights": [
+"Removes tough stains",
+"Kills 99.9% germs*",
+"Pleasant fragrance",
+"Keep away from children"
+],
+"images": [
+"/img/p/cleaning-gloves-1.webp",
+"/img/p/cleaning-gloves-2.webp",
+"/img/p/cleaning-gloves-3.webp"
+],
+"variants": [
+{
+"id": "p128v1",
+"label": "1 pair",
+"mrp": 120,
+"price": 99,
+"stock": 120,
+"sku": "HD1281"
+}
+],
+"tags": [],
+"rating": 4.8,
+"ratingCount": 336,
+"gst": 18,
+"popularity": 1221,
+"createdAt": "2026-07-10T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p129",
+"slug": "non-stick-fry-pan",
+"name": "Non-Stick Fry Pan",
+"brand": "Kitchen Kraft",
+"categoryId": "c14",
+"description": "Non-Stick Fry Pan by Kitchen Kraft. Thoughtfully designed kitchen and home products built to last.",
+"highlights": [
+"Premium build quality",
+"Easy to clean",
+"Long lasting",
+"1 year brand warranty*"
+],
+"images": [
+"/img/p/non-stick-fry-pan-1.webp",
+"/img/p/non-stick-fry-pan-2.webp",
+"/img/p/non-stick-fry-pan-3.webp"
+],
+"variants": [
+{
+"id": "p129v1",
+"label": "24 cm",
+"mrp": 1199,
+"price": 799,
+"stock": 25,
+"sku": "HD1291"
+}
+],
+"tags": [
+"bestseller",
+"flash"
+],
+"rating": 4.3,
+"ratingCount": 848,
+"gst": 12,
+"popularity": 5746,
+"createdAt": "2026-09-06T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p130",
+"slug": "kadai-with-lid",
+"name": "Kadai with Lid",
+"brand": "Kitchen Kraft",
+"categoryId": "c14",
+"description": "Kadai with Lid by Kitchen Kraft. Thoughtfully designed kitchen and home products built to last.",
+"highlights": [
+"Premium build quality",
+"Easy to clean",
+"Long lasting",
+"1 year brand warranty*"
+],
+"images": [
+"/img/p/kadai-with-lid-1.webp",
+"/img/p/kadai-with-lid-2.webp",
+"/img/p/kadai-with-lid-3.webp"
+],
+"variants": [
+{
+"id": "p130v1",
+"label": "2.5 L",
+"mrp": 1499,
+"price": 1099,
+"stock": 18,
+"sku": "HD1301"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 4.2,
+"ratingCount": 501,
+"gst": 12,
+"popularity": 6906,
+"createdAt": "2026-08-12T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p131",
+"slug": "steel-tiffin-box",
+"name": "Steel Tiffin Box",
+"brand": "CookEase",
+"categoryId": "c14",
+"description": "Steel Tiffin Box by CookEase. Thoughtfully designed kitchen and home products built to last.",
+"highlights": [
+"Premium build quality",
+"Easy to clean",
+"Long lasting",
+"1 year brand warranty*"
+],
+"images": [
+"/img/p/steel-tiffin-box-1.webp",
+"/img/p/steel-tiffin-box-2.webp",
+"/img/p/steel-tiffin-box-3.webp"
+],
+"variants": [
+{
+"id": "p131v1",
+"label": "3 tier",
+"mrp": 599,
+"price": 449,
+"stock": 40,
+"sku": "HD1311"
+}
+],
+"tags": [],
+"rating": 4.4,
+"ratingCount": 4678,
+"gst": 12,
+"popularity": 3050,
+"createdAt": "2026-07-06T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p132",
+"slug": "chef-knife",
+"name": "Chef Knife",
+"brand": "CookEase",
+"categoryId": "c14",
+"description": "Chef Knife by CookEase. Thoughtfully designed kitchen and home products built to last.",
+"highlights": [
+"Premium build quality",
+"Easy to clean",
+"Long lasting",
+"1 year brand warranty*"
+],
+"images": [
+"/img/p/chef-knife-1.webp",
+"/img/p/chef-knife-2.webp",
+"/img/p/chef-knife-3.webp"
+],
+"variants": [
+{
+"id": "p132v1",
+"label": "8 inch",
+"mrp": 499,
+"price": 379,
+"stock": 80,
+"sku": "HD1321"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.5,
+"ratingCount": 2014,
+"gst": 12,
+"popularity": 8253,
+"createdAt": "2026-10-05T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p133",
+"slug": "dinner-plate-set",
+"name": "Dinner Plate Set",
+"brand": "Kitchen Kraft",
+"categoryId": "c14",
+"description": "Dinner Plate Set by Kitchen Kraft. Thoughtfully designed kitchen and home products built to last.",
+"highlights": [
+"Premium build quality",
+"Easy to clean",
+"Long lasting",
+"1 year brand warranty*"
+],
+"images": [
+"/img/p/dinner-plate-set-1.webp",
+"/img/p/dinner-plate-set-2.webp",
+"/img/p/dinner-plate-set-3.webp"
+],
+"variants": [
+{
+"id": "p133v1",
+"label": "Set of 6",
+"mrp": 899,
+"price": 699,
+"stock": 55,
+"sku": "HD1331"
+}
+],
+"tags": [],
+"rating": 4.4,
+"ratingCount": 118,
+"gst": 12,
+"popularity": 7722,
+"createdAt": "2026-08-18T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p134",
+"slug": "glass-storage-jar",
+"name": "Glass Storage Jar",
+"brand": "CookEase",
+"categoryId": "c14",
+"description": "Glass Storage Jar by CookEase. Thoughtfully designed kitchen and home products built to last.",
+"highlights": [
+"Premium build quality",
+"Easy to clean",
+"Long lasting",
+"1 year brand warranty*"
+],
+"images": [
+"/img/p/glass-storage-jar-1.webp",
+"/img/p/glass-storage-jar-2.webp",
+"/img/p/glass-storage-jar-3.webp"
+],
+"variants": [
+{
+"id": "p134v1",
+"label": "1 L",
+"mrp": 299,
+"price": 229,
+"stock": 120,
+"sku": "HD1341"
+}
+],
+"tags": [],
+"rating": 4.8,
+"ratingCount": 2492,
+"gst": 12,
+"popularity": 7051,
+"createdAt": "2026-11-09T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p135",
+"slug": "ceramic-tea-pot",
+"name": "Ceramic Tea Pot",
+"brand": "Kitchen Kraft",
+"categoryId": "c14",
+"description": "Ceramic Tea Pot by Kitchen Kraft. Thoughtfully designed kitchen and home products built to last.",
+"highlights": [
+"Premium build quality",
+"Easy to clean",
+"Long lasting",
+"1 year brand warranty*"
+],
+"images": [
+"/img/p/ceramic-tea-pot-1.webp",
+"/img/p/ceramic-tea-pot-2.webp",
+"/img/p/ceramic-tea-pot-3.webp"
+],
+"variants": [
+{
+"id": "p135v1",
+"label": "750 ml",
+"mrp": 799,
+"price": 599,
+"stock": 55,
+"sku": "HD1351"
+}
+],
+"tags": [],
+"rating": 4.1,
+"ratingCount": 3193,
+"gst": 12,
+"popularity": 8016,
+"createdAt": "2026-06-08T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p136",
+"slug": "measuring-spoons",
+"name": "Measuring Spoons",
+"brand": "CookEase",
+"categoryId": "c14",
+"description": "Measuring Spoons by CookEase. Thoughtfully designed kitchen and home products built to last.",
+"highlights": [
+"Premium build quality",
+"Easy to clean",
+"Long lasting",
+"1 year brand warranty*"
+],
+"images": [
+"/img/p/measuring-spoons-1.webp",
+"/img/p/measuring-spoons-2.webp",
+"/img/p/measuring-spoons-3.webp"
+],
+"variants": [
+{
+"id": "p136v1",
+"label": "Set of 4",
+"mrp": 199,
+"price": 149,
+"stock": 64,
+"sku": "HD1361"
+}
+],
+"tags": [],
+"rating": 4.5,
+"ratingCount": 2460,
+"gst": 12,
+"popularity": 459,
+"createdAt": "2026-12-13T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p137",
+"slug": "indoor-money-plant",
+"name": "Indoor Money Plant",
+"brand": "Green Basket",
+"categoryId": "c14",
+"description": "Indoor Money Plant by Green Basket. Thoughtfully designed kitchen and home products built to last.",
+"highlights": [
+"Premium build quality",
+"Easy to clean",
+"Long lasting",
+"1 year brand warranty*"
+],
+"images": [
+"/img/p/indoor-money-plant-1.webp",
+"/img/p/indoor-money-plant-2.webp",
+"/img/p/indoor-money-plant-3.webp"
+],
+"variants": [
+{
+"id": "p137v1",
+"label": "1 pot",
+"mrp": 349,
+"price": 279,
+"stock": 18,
+"sku": "HD1371"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.8,
+"ratingCount": 4111,
+"gst": 12,
+"popularity": 4789,
+"createdAt": "2026-12-08T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p138",
+"slug": "wireless-headphones",
+"name": "Wireless Headphones",
+"brand": "Zentrix",
+"categoryId": "c15",
+"description": "Wireless Headphones by Zentrix. Reliable gadgets and accessories for work, travel and play.",
+"highlights": [
+"Brand warranty included",
+"Tested for safety",
+"Sleek design",
+"7-day replacement*"
+],
+"images": [
+"/img/p/wireless-headphones-1.webp",
+"/img/p/wireless-headphones-2.webp",
+"/img/p/wireless-headphones-3.webp"
+],
+"variants": [
+{
+"id": "p138v1",
+"label": "1 pc",
+"mrp": 2999,
+"price": 1799,
+"stock": 64,
+"sku": "HD1381"
+}
+],
+"tags": [
+"bestseller",
+"trending"
+],
+"rating": 4.1,
+"ratingCount": 1599,
+"gst": 18,
+"popularity": 10206,
+"createdAt": "2026-11-05T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p139",
+"slug": "fast-charger-20w",
+"name": "Fast Charger 20W",
+"brand": "Volt",
+"categoryId": "c15",
+"description": "Fast Charger 20W by Volt. Reliable gadgets and accessories for work, travel and play.",
+"highlights": [
+"Brand warranty included",
+"Tested for safety",
+"Sleek design",
+"7-day replacement*"
+],
+"images": [
+"/img/p/fast-charger-20w-1.webp",
+"/img/p/fast-charger-20w-2.webp",
+"/img/p/fast-charger-20w-3.webp"
+],
+"variants": [
+{
+"id": "p139v1",
+"label": "1 pc",
+"mrp": 999,
+"price": 599,
+"stock": 18,
+"sku": "HD1391"
+}
+],
+"tags": [
+"bestseller"
+],
+"rating": 4.2,
+"ratingCount": 3653,
+"gst": 18,
+"popularity": 4646,
+"createdAt": "2026-10-12T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p140",
+"slug": "bluetooth-speaker",
+"name": "Bluetooth Speaker",
+"brand": "Boomtune",
+"categoryId": "c15",
+"description": "Bluetooth Speaker by Boomtune. Reliable gadgets and accessories for work, travel and play.",
+"highlights": [
+"Brand warranty included",
+"Tested for safety",
+"Sleek design",
+"7-day replacement*"
+],
+"images": [
+"/img/p/bluetooth-speaker-1.webp",
+"/img/p/bluetooth-speaker-2.webp",
+"/img/p/bluetooth-speaker-3.webp"
+],
+"variants": [
+{
+"id": "p140v1",
+"label": "1 pc",
+"mrp": 1999,
+"price": 1299,
+"stock": 55,
+"sku": "HD1401"
+}
+],
+"tags": [
+"flash"
+],
+"rating": 4.2,
+"ratingCount": 3445,
+"gst": 18,
+"popularity": 2977,
+"createdAt": "2026-07-05T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p141",
+"slug": "smart-watch",
+"name": "Smart Watch",
+"brand": "Zentrix",
+"categoryId": "c15",
+"description": "Smart Watch by Zentrix. Reliable gadgets and accessories for work, travel and play.",
+"highlights": [
+"Brand warranty included",
+"Tested for safety",
+"Sleek design",
+"7-day replacement*"
+],
+"images": [
+"/img/p/smart-watch-1.webp",
+"/img/p/smart-watch-2.webp",
+"/img/p/smart-watch-3.webp"
+],
+"variants": [
+{
+"id": "p141v1",
+"label": "1 pc",
+"mrp": 3999,
+"price": 2499,
+"stock": 64,
+"sku": "HD1411"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 4.4,
+"ratingCount": 2274,
+"gst": 18,
+"popularity": 4795,
+"createdAt": "2026-08-16T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p142",
+"slug": "wireless-mouse",
+"name": "Wireless Mouse",
+"brand": "Volt",
+"categoryId": "c15",
+"description": "Wireless Mouse by Volt. Reliable gadgets and accessories for work, travel and play.",
+"highlights": [
+"Brand warranty included",
+"Tested for safety",
+"Sleek design",
+"7-day replacement*"
+],
+"images": [
+"/img/p/wireless-mouse-1.webp",
+"/img/p/wireless-mouse-2.webp",
+"/img/p/wireless-mouse-3.webp"
+],
+"variants": [
+{
+"id": "p142v1",
+"label": "1 pc",
+"mrp": 799,
+"price": 499,
+"stock": 55,
+"sku": "HD1421"
+}
+],
+"tags": [],
+"rating": 4.6,
+"ratingCount": 2816,
+"gst": 18,
+"popularity": 1986,
+"createdAt": "2026-09-03T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p143",
+"slug": "power-bank-10000-mah",
+"name": "Power Bank 10000 mAh",
+"brand": "Volt",
+"categoryId": "c15",
+"description": "Power Bank 10000 mAh by Volt. Reliable gadgets and accessories for work, travel and play.",
+"highlights": [
+"Brand warranty included",
+"Tested for safety",
+"Sleek design",
+"7-day replacement*"
+],
+"images": [
+"/img/p/power-bank-10000-mah-1.webp",
+"/img/p/power-bank-10000-mah-2.webp",
+"/img/p/power-bank-10000-mah-3.webp"
+],
+"variants": [
+{
+"id": "p143v1",
+"label": "1 pc",
+"mrp": 1499,
+"price": 999,
+"stock": 40,
+"sku": "HD1431"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.8,
+"ratingCount": 3297,
+"gst": 18,
+"popularity": 9231,
+"createdAt": "2026-08-03T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p144",
+"slug": "rechargeable-torch",
+"name": "Rechargeable Torch",
+"brand": "Volt",
+"categoryId": "c15",
+"description": "Rechargeable Torch by Volt. Reliable gadgets and accessories for work, travel and play.",
+"highlights": [
+"Brand warranty included",
+"Tested for safety",
+"Sleek design",
+"7-day replacement*"
+],
+"images": [
+"/img/p/rechargeable-torch-1.webp",
+"/img/p/rechargeable-torch-2.webp",
+"/img/p/rechargeable-torch-3.webp"
+],
+"variants": [
+{
+"id": "p144v1",
+"label": "1 pc",
+"mrp": 599,
+"price": 449,
+"stock": 18,
+"sku": "HD1441"
+}
+],
+"tags": [],
+"rating": 4.2,
+"ratingCount": 1054,
+"gst": 18,
+"popularity": 7551,
+"createdAt": "2026-08-09T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p145",
+"slug": "wired-keyboard",
+"name": "Wired Keyboard",
+"brand": "Zentrix",
+"categoryId": "c15",
+"description": "Wired Keyboard by Zentrix. Reliable gadgets and accessories for work, travel and play.",
+"highlights": [
+"Brand warranty included",
+"Tested for safety",
+"Sleek design",
+"7-day replacement*"
+],
+"images": [
+"/img/p/wired-keyboard-1.webp",
+"/img/p/wired-keyboard-2.webp",
+"/img/p/wired-keyboard-3.webp"
+],
+"variants": [
+{
+"id": "p145v1",
+"label": "1 pc",
+"mrp": 699,
+"price": 499,
+"stock": 64,
+"sku": "HD1451"
+}
+],
+"tags": [],
+"rating": 4.0,
+"ratingCount": 1957,
+"gst": 18,
+"popularity": 7824,
+"createdAt": "2026-06-18T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p146",
+"slug": "ruled-notebooks",
+"name": "Ruled Notebooks",
+"brand": "Scholar",
+"categoryId": "c16",
+"description": "Ruled Notebooks by Scholar. Quality stationery for school, office and creative minds.",
+"highlights": [
+"Smooth writing",
+"Durable material",
+"Student friendly",
+"Value pack"
+],
+"images": [
+"/img/p/ruled-notebooks-1.webp",
+"/img/p/ruled-notebooks-2.webp",
+"/img/p/ruled-notebooks-3.webp"
+],
+"variants": [
+{
+"id": "p146v1",
+"label": "Pack of 6",
+"mrp": 360,
+"price": 299,
+"stock": 40,
+"sku": "HD1461"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.5,
+"ratingCount": 3845,
+"gst": 12,
+"popularity": 9051,
+"createdAt": "2026-11-14T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p147",
+"slug": "hb-pencils",
+"name": "HB Pencils",
+"brand": "InkLine",
+"categoryId": "c16",
+"description": "HB Pencils by InkLine. Quality stationery for school, office and creative minds.",
+"highlights": [
+"Smooth writing",
+"Durable material",
+"Student friendly",
+"Value pack"
+],
+"images": [
+"/img/p/hb-pencils-1.webp",
+"/img/p/hb-pencils-2.webp",
+"/img/p/hb-pencils-3.webp"
+],
+"variants": [
+{
+"id": "p147v1",
+"label": "Pack of 10",
+"mrp": 60,
+"price": 50,
+"stock": 0,
+"sku": "HD1471"
+}
+],
+"tags": [
+"daily"
+],
+"rating": 4.2,
+"ratingCount": 4077,
+"gst": 12,
+"popularity": 2002,
+"createdAt": "2026-06-08T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p148",
+"slug": "gel-pens-blue",
+"name": "Gel Pens (Blue)",
+"brand": "InkLine",
+"categoryId": "c16",
+"description": "Gel Pens (Blue) by InkLine. Quality stationery for school, office and creative minds.",
+"highlights": [
+"Smooth writing",
+"Durable material",
+"Student friendly",
+"Value pack"
+],
+"images": [
+"/img/p/gel-pens-blue-1.webp",
+"/img/p/gel-pens-blue-2.webp",
+"/img/p/gel-pens-blue-3.webp"
+],
+"variants": [
+{
+"id": "p148v1",
+"label": "Pack of 5",
+"mrp": 100,
+"price": 85,
+"stock": 32,
+"sku": "HD1481"
+}
+],
+"tags": [
+"bestseller"
+],
+"rating": 4.3,
+"ratingCount": 3081,
+"gst": 12,
+"popularity": 12950,
+"createdAt": "2026-09-05T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p149",
+"slug": "wax-crayons",
+"name": "Wax Crayons",
+"brand": "Scholar",
+"categoryId": "c16",
+"description": "Wax Crayons by Scholar. Quality stationery for school, office and creative minds.",
+"highlights": [
+"Smooth writing",
+"Durable material",
+"Student friendly",
+"Value pack"
+],
+"images": [
+"/img/p/wax-crayons-1.webp",
+"/img/p/wax-crayons-2.webp",
+"/img/p/wax-crayons-3.webp"
+],
+"variants": [
+{
+"id": "p149v1",
+"label": "24 shades",
+"mrp": 120,
+"price": 99,
+"stock": 120,
+"sku": "HD1491"
+}
+],
+"tags": [],
+"rating": 4.5,
+"ratingCount": 2333,
+"gst": 12,
+"popularity": 636,
+"createdAt": "2026-11-12T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p150",
+"slug": "geometry-box",
+"name": "Geometry Box",
+"brand": "Scholar",
+"categoryId": "c16",
+"description": "Geometry Box by Scholar. Quality stationery for school, office and creative minds.",
+"highlights": [
+"Smooth writing",
+"Durable material",
+"Student friendly",
+"Value pack"
+],
+"images": [
+"/img/p/geometry-box-1.webp",
+"/img/p/geometry-box-2.webp",
+"/img/p/geometry-box-3.webp"
+],
+"variants": [
+{
+"id": "p150v1",
+"label": "1 set",
+"mrp": 199,
+"price": 159,
+"stock": 120,
+"sku": "HD1501"
+}
+],
+"tags": [],
+"rating": 4.9,
+"ratingCount": 3013,
+"gst": 12,
+"popularity": 1727,
+"createdAt": "2026-11-12T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p151",
+"slug": "school-backpack",
+"name": "School Backpack",
+"brand": "Scholar",
+"categoryId": "c16",
+"description": "School Backpack by Scholar. Quality stationery for school, office and creative minds.",
+"highlights": [
+"Smooth writing",
+"Durable material",
+"Student friendly",
+"Value pack"
+],
+"images": [
+"/img/p/school-backpack-1.webp",
+"/img/p/school-backpack-2.webp",
+"/img/p/school-backpack-3.webp"
+],
+"variants": [
+{
+"id": "p151v1",
+"label": "1 pc",
+"mrp": 1299,
+"price": 899,
+"stock": 64,
+"sku": "HD1511"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 4.0,
+"ratingCount": 2302,
+"gst": 12,
+"popularity": 5209,
+"createdAt": "2026-06-15T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p152",
+"slug": "story-book-collection",
+"name": "Story Book Collection",
+"brand": "ReadMore",
+"categoryId": "c16",
+"description": "Story Book Collection by ReadMore. Quality stationery for school, office and creative minds.",
+"highlights": [
+"Smooth writing",
+"Durable material",
+"Student friendly",
+"Value pack"
+],
+"images": [
+"/img/p/story-book-collection-1.webp",
+"/img/p/story-book-collection-2.webp",
+"/img/p/story-book-collection-3.webp"
+],
+"variants": [
+{
+"id": "p152v1",
+"label": "Set of 5",
+"mrp": 799,
+"price": 599,
+"stock": 40,
+"sku": "HD1521"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.5,
+"ratingCount": 216,
+"gst": 12,
+"popularity": 928,
+"createdAt": "2026-12-11T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p153",
+"slug": "scissors-steel",
+"name": "Scissors (Steel)",
+"brand": "InkLine",
+"categoryId": "c16",
+"description": "Scissors (Steel) by InkLine. Quality stationery for school, office and creative minds.",
+"highlights": [
+"Smooth writing",
+"Durable material",
+"Student friendly",
+"Value pack"
+],
+"images": [
+"/img/p/scissors-steel-1.webp",
+"/img/p/scissors-steel-2.webp",
+"/img/p/scissors-steel-3.webp"
+],
+"variants": [
+{
+"id": "p153v1",
+"label": "1 pc",
+"mrp": 99,
+"price": 79,
+"stock": 32,
+"sku": "HD1531"
+}
+],
+"tags": [],
+"rating": 4.7,
+"ratingCount": 1723,
+"gst": 12,
+"popularity": 1224,
+"createdAt": "2026-12-18T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p154",
+"slug": "paper-clips",
+"name": "Paper Clips",
+"brand": "InkLine",
+"categoryId": "c16",
+"description": "Paper Clips by InkLine. Quality stationery for school, office and creative minds.",
+"highlights": [
+"Smooth writing",
+"Durable material",
+"Student friendly",
+"Value pack"
+],
+"images": [
+"/img/p/paper-clips-1.webp",
+"/img/p/paper-clips-2.webp",
+"/img/p/paper-clips-3.webp"
+],
+"variants": [
+{
+"id": "p154v1",
+"label": "100 pcs",
+"mrp": 50,
+"price": 40,
+"stock": 40,
+"sku": "HD1541"
+}
+],
+"tags": [],
+"rating": 4.7,
+"ratingCount": 1950,
+"gst": 12,
+"popularity": 5483,
+"createdAt": "2026-12-05T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p155",
+"slug": "adult-dog-food-chicken",
+"name": "Adult Dog Food (Chicken)",
+"brand": "PawPal",
+"categoryId": "c17",
+"description": "Adult Dog Food (Chicken) by PawPal. Nutritious food and care products your pets will love.",
+"highlights": [
+"Vet recommended",
+"Complete nutrition",
+"Tasty and healthy",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/adult-dog-food-chicken-1.webp",
+"/img/p/adult-dog-food-chicken-2.webp",
+"/img/p/adult-dog-food-chicken-3.webp"
+],
+"variants": [
+{
+"id": "p155v1",
+"label": "3 kg",
+"mrp": 1299,
+"price": 1099,
+"stock": 18,
+"sku": "HD1551"
+}
+],
+"tags": [
+"bestseller",
+"trending"
+],
+"rating": 4.2,
+"ratingCount": 1227,
+"gst": 18,
+"popularity": 8229,
+"createdAt": "2026-10-09T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p156",
+"slug": "cat-food-ocean-fish",
+"name": "Cat Food (Ocean Fish)",
+"brand": "Whisker Co.",
+"categoryId": "c17",
+"description": "Cat Food (Ocean Fish) by Whisker Co.. Nutritious food and care products your pets will love.",
+"highlights": [
+"Vet recommended",
+"Complete nutrition",
+"Tasty and healthy",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/cat-food-ocean-fish-1.webp",
+"/img/p/cat-food-ocean-fish-2.webp",
+"/img/p/cat-food-ocean-fish-3.webp"
+],
+"variants": [
+{
+"id": "p156v1",
+"label": "1.2 kg",
+"mrp": 599,
+"price": 499,
+"stock": 18,
+"sku": "HD1561"
+}
+],
+"tags": [
+"bestseller"
+],
+"rating": 4.0,
+"ratingCount": 2976,
+"gst": 18,
+"popularity": 7998,
+"createdAt": "2026-10-11T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p157",
+"slug": "chew-bone-treats",
+"name": "Chew Bone Treats",
+"brand": "PawPal",
+"categoryId": "c17",
+"description": "Chew Bone Treats by PawPal. Nutritious food and care products your pets will love.",
+"highlights": [
+"Vet recommended",
+"Complete nutrition",
+"Tasty and healthy",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/chew-bone-treats-1.webp",
+"/img/p/chew-bone-treats-2.webp",
+"/img/p/chew-bone-treats-3.webp"
+],
+"variants": [
+{
+"id": "p157v1",
+"label": "Pack of 6",
+"mrp": 299,
+"price": 249,
+"stock": 32,
+"sku": "HD1571"
+}
+],
+"tags": [],
+"rating": 4.6,
+"ratingCount": 4351,
+"gst": 18,
+"popularity": 1962,
+"createdAt": "2026-11-03T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p158",
+"slug": "aquarium-fish-food",
+"name": "Aquarium Fish Food",
+"brand": "Aqua Life",
+"categoryId": "c17",
+"description": "Aquarium Fish Food by Aqua Life. Nutritious food and care products your pets will love.",
+"highlights": [
+"Vet recommended",
+"Complete nutrition",
+"Tasty and healthy",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/aquarium-fish-food-1.webp",
+"/img/p/aquarium-fish-food-2.webp",
+"/img/p/aquarium-fish-food-3.webp"
+],
+"variants": [
+{
+"id": "p158v1",
+"label": "100 g",
+"mrp": 199,
+"price": 169,
+"stock": 64,
+"sku": "HD1581"
+}
+],
+"tags": [],
+"rating": 4.4,
+"ratingCount": 935,
+"gst": 18,
+"popularity": 7505,
+"createdAt": "2026-10-08T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p159",
+"slug": "pet-shampoo",
+"name": "Pet Shampoo",
+"brand": "PawPal",
+"categoryId": "c17",
+"description": "Pet Shampoo by PawPal. Nutritious food and care products your pets will love.",
+"highlights": [
+"Vet recommended",
+"Complete nutrition",
+"Tasty and healthy",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/pet-shampoo-1.webp",
+"/img/p/pet-shampoo-2.webp",
+"/img/p/pet-shampoo-3.webp"
+],
+"variants": [
+{
+"id": "p159v1",
+"label": "200 ml",
+"mrp": 349,
+"price": 289,
+"stock": 18,
+"sku": "HD1591"
+}
+],
+"tags": [],
+"rating": 4.6,
+"ratingCount": 4313,
+"gst": 18,
+"popularity": 5041,
+"createdAt": "2026-09-01T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p160",
+"slug": "bird-seed-mix",
+"name": "Bird Seed Mix",
+"brand": "Aqua Life",
+"categoryId": "c17",
+"description": "Bird Seed Mix by Aqua Life. Nutritious food and care products your pets will love.",
+"highlights": [
+"Vet recommended",
+"Complete nutrition",
+"Tasty and healthy",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/bird-seed-mix-1.webp",
+"/img/p/bird-seed-mix-2.webp",
+"/img/p/bird-seed-mix-3.webp"
+],
+"variants": [
+{
+"id": "p160v1",
+"label": "1 kg",
+"mrp": 249,
+"price": 209,
+"stock": 120,
+"sku": "HD1601"
+}
+],
+"tags": [],
+"rating": 4.7,
+"ratingCount": 3534,
+"gst": 18,
+"popularity": 1868,
+"createdAt": "2026-09-15T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p161",
+"slug": "puppy-food-milk-rice",
+"name": "Puppy Food (Milk & Rice)",
+"brand": "PawPal",
+"categoryId": "c17",
+"description": "Puppy Food (Milk & Rice) by PawPal. Nutritious food and care products your pets will love.",
+"highlights": [
+"Vet recommended",
+"Complete nutrition",
+"Tasty and healthy",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/puppy-food-milk-rice-1.webp",
+"/img/p/puppy-food-milk-rice-2.webp",
+"/img/p/puppy-food-milk-rice-3.webp"
+],
+"variants": [
+{
+"id": "p161v1",
+"label": "1 kg",
+"mrp": 549,
+"price": 469,
+"stock": 25,
+"sku": "HD1611"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.2,
+"ratingCount": 1257,
+"gst": 18,
+"popularity": 1176,
+"createdAt": "2026-07-09T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p162",
+"slug": "frozen-green-peas",
+"name": "Frozen Green Peas",
+"brand": "Frost Bite",
+"categoryId": "c18",
+"description": "Frozen Green Peas by Frost Bite. Ready-to-cook frozen foods. Delivered frozen, cooked in minutes.",
+"highlights": [
+"Ready in minutes",
+"Frozen at peak freshness",
+"No preservatives",
+"Keep frozen at -18\u00b0C"
+],
+"images": [
+"/img/p/frozen-green-peas-1.webp",
+"/img/p/frozen-green-peas-2.webp",
+"/img/p/frozen-green-peas-3.webp"
+],
+"variants": [
+{
+"id": "p162v1",
+"label": "500 g",
+"mrp": 120,
+"price": 99,
+"stock": 64,
+"sku": "HD1621"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.3,
+"ratingCount": 4388,
+"gst": 12,
+"popularity": 8931,
+"createdAt": "2026-09-17T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p163",
+"slug": "frozen-sweet-corn",
+"name": "Frozen Sweet Corn",
+"brand": "Frost Bite",
+"categoryId": "c18",
+"description": "Frozen Sweet Corn by Frost Bite. Ready-to-cook frozen foods. Delivered frozen, cooked in minutes.",
+"highlights": [
+"Ready in minutes",
+"Frozen at peak freshness",
+"No preservatives",
+"Keep frozen at -18\u00b0C"
+],
+"images": [
+"/img/p/frozen-sweet-corn-1.webp",
+"/img/p/frozen-sweet-corn-2.webp",
+"/img/p/frozen-sweet-corn-3.webp"
+],
+"variants": [
+{
+"id": "p163v1",
+"label": "500 g",
+"mrp": 140,
+"price": 119,
+"stock": 25,
+"sku": "HD1631"
+}
+],
+"tags": [],
+"rating": 4.8,
+"ratingCount": 4558,
+"gst": 12,
+"popularity": 3622,
+"createdAt": "2026-09-15T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p164",
+"slug": "french-fries",
+"name": "French Fries",
+"brand": "ChillChef",
+"categoryId": "c18",
+"description": "French Fries by ChillChef. Ready-to-cook frozen foods. Delivered frozen, cooked in minutes.",
+"highlights": [
+"Ready in minutes",
+"Frozen at peak freshness",
+"No preservatives",
+"Keep frozen at -18\u00b0C"
+],
+"images": [
+"/img/p/french-fries-1.webp",
+"/img/p/french-fries-2.webp",
+"/img/p/french-fries-3.webp"
+],
+"variants": [
+{
+"id": "p164v1",
+"label": "420 g",
+"mrp": 150,
+"price": 125,
+"stock": 80,
+"sku": "HD1641"
+}
+],
+"tags": [
+"bestseller",
+"trending"
+],
+"rating": 4.2,
+"ratingCount": 3757,
+"gst": 12,
+"popularity": 12632,
+"createdAt": "2026-09-04T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p165",
+"slug": "veg-momos",
+"name": "Veg Momos",
+"brand": "ChillChef",
+"categoryId": "c18",
+"description": "Veg Momos by ChillChef. Ready-to-cook frozen foods. Delivered frozen, cooked in minutes.",
+"highlights": [
+"Ready in minutes",
+"Frozen at peak freshness",
+"No preservatives",
+"Keep frozen at -18\u00b0C"
+],
+"images": [
+"/img/p/veg-momos-1.webp",
+"/img/p/veg-momos-2.webp",
+"/img/p/veg-momos-3.webp"
+],
+"variants": [
+{
+"id": "p165v1",
+"label": "12 pcs",
+"mrp": 199,
+"price": 169,
+"stock": 55,
+"sku": "HD1651"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 4.3,
+"ratingCount": 1292,
+"gst": 12,
+"popularity": 9870,
+"createdAt": "2026-06-03T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p166",
+"slug": "margherita-pizza",
+"name": "Margherita Pizza",
+"brand": "ChillChef",
+"categoryId": "c18",
+"description": "Margherita Pizza by ChillChef. Ready-to-cook frozen foods. Delivered frozen, cooked in minutes.",
+"highlights": [
+"Ready in minutes",
+"Frozen at peak freshness",
+"No preservatives",
+"Keep frozen at -18\u00b0C"
+],
+"images": [
+"/img/p/margherita-pizza-1.webp",
+"/img/p/margherita-pizza-2.webp",
+"/img/p/margherita-pizza-3.webp"
+],
+"variants": [
+{
+"id": "p166v1",
+"label": "1 pc (7 in)",
+"mrp": 249,
+"price": 199,
+"stock": 25,
+"sku": "HD1661"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.3,
+"ratingCount": 3094,
+"gst": 12,
+"popularity": 2231,
+"createdAt": "2026-10-02T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p167",
+"slug": "chicken-sausages",
+"name": "Chicken Sausages",
+"brand": "ChillChef",
+"categoryId": "c18",
+"description": "Chicken Sausages by ChillChef. Ready-to-cook frozen foods. Delivered frozen, cooked in minutes.",
+"highlights": [
+"Ready in minutes",
+"Frozen at peak freshness",
+"No preservatives",
+"Keep frozen at -18\u00b0C"
+],
+"images": [
+"/img/p/chicken-sausages-1.webp",
+"/img/p/chicken-sausages-2.webp",
+"/img/p/chicken-sausages-3.webp"
+],
+"variants": [
+{
+"id": "p167v1",
+"label": "250 g",
+"mrp": 220,
+"price": 189,
+"stock": 64,
+"sku": "HD1671"
+}
+],
+"tags": [],
+"rating": 4.6,
+"ratingCount": 3407,
+"gst": 12,
+"popularity": 5893,
+"createdAt": "2026-12-14T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p168",
+"slug": "vanilla-ice-cream-tub",
+"name": "Vanilla Ice Cream Tub",
+"brand": "Frost Bite",
+"categoryId": "c18",
+"description": "Vanilla Ice Cream Tub by Frost Bite. Ready-to-cook frozen foods. Delivered frozen, cooked in minutes.",
+"highlights": [
+"Ready in minutes",
+"Frozen at peak freshness",
+"No preservatives",
+"Keep frozen at -18\u00b0C"
+],
+"images": [
+"/img/p/vanilla-ice-cream-tub-1.webp",
+"/img/p/vanilla-ice-cream-tub-2.webp",
+"/img/p/vanilla-ice-cream-tub-3.webp"
+],
+"variants": [
+{
+"id": "p168v1",
+"label": "1 L",
+"mrp": 299,
+"price": 249,
+"stock": 18,
+"sku": "HD1681"
+}
+],
+"tags": [
+"bestseller"
+],
+"rating": 4.9,
+"ratingCount": 2601,
+"gst": 12,
+"popularity": 9861,
+"createdAt": "2026-06-17T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p169",
+"slug": "kulfi-sticks",
+"name": "Kulfi Sticks",
+"brand": "Frost Bite",
+"categoryId": "c18",
+"description": "Kulfi Sticks by Frost Bite. Ready-to-cook frozen foods. Delivered frozen, cooked in minutes.",
+"highlights": [
+"Ready in minutes",
+"Frozen at peak freshness",
+"No preservatives",
+"Keep frozen at -18\u00b0C"
+],
+"images": [
+"/img/p/kulfi-sticks-1.webp",
+"/img/p/kulfi-sticks-2.webp",
+"/img/p/kulfi-sticks-3.webp"
+],
+"variants": [
+{
+"id": "p169v1",
+"label": "Pack of 4",
+"mrp": 160,
+"price": 140,
+"stock": 40,
+"sku": "HD1691"
+}
+],
+"tags": [
+"flash"
+],
+"rating": 4.7,
+"ratingCount": 2910,
+"gst": 12,
+"popularity": 9213,
+"createdAt": "2026-08-04T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p170",
+"slug": "chicken-curry-cut",
+"name": "Chicken Curry Cut",
+"brand": "Tender Cuts",
+"categoryId": "c19",
+"description": "Chicken Curry Cut by Tender Cuts. Fresh, antibiotic-residue-free cuts, cleaned and hygienically packed.",
+"highlights": [
+"Cleaned and cut",
+"Chilled delivery",
+"Hygienically packed",
+"Cook within 24 hours"
+],
+"images": [
+"/img/p/chicken-curry-cut-1.webp",
+"/img/p/chicken-curry-cut-2.webp",
+"/img/p/chicken-curry-cut-3.webp"
+],
+"variants": [
+{
+"id": "p170v1",
+"label": "500 g",
+"mrp": 199,
+"price": 179,
+"stock": 40,
+"sku": "HD1701"
+},
+{
+"id": "p170v2",
+"label": "1 kg",
+"mrp": 390,
+"price": 349,
+"stock": 18,
+"sku": "HD1702"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.5,
+"ratingCount": 2232,
+"gst": 0,
+"popularity": 4574,
+"createdAt": "2026-07-09T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p171",
+"slug": "chicken-breast-boneless",
+"name": "Chicken Breast Boneless",
+"brand": "Tender Cuts",
+"categoryId": "c19",
+"description": "Chicken Breast Boneless by Tender Cuts. Fresh, antibiotic-residue-free cuts, cleaned and hygienically packed.",
+"highlights": [
+"Cleaned and cut",
+"Chilled delivery",
+"Hygienically packed",
+"Cook within 24 hours"
+],
+"images": [
+"/img/p/chicken-breast-boneless-1.webp",
+"/img/p/chicken-breast-boneless-2.webp",
+"/img/p/chicken-breast-boneless-3.webp"
+],
+"variants": [
+{
+"id": "p171v1",
+"label": "500 g",
+"mrp": 299,
+"price": 269,
+"stock": 64,
+"sku": "HD1711"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 4.3,
+"ratingCount": 1528,
+"gst": 0,
+"popularity": 4447,
+"createdAt": "2026-10-13T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p172",
+"slug": "mutton-curry-cut",
+"name": "Mutton Curry Cut",
+"brand": "Tender Cuts",
+"categoryId": "c19",
+"description": "Mutton Curry Cut by Tender Cuts. Fresh, antibiotic-residue-free cuts, cleaned and hygienically packed.",
+"highlights": [
+"Cleaned and cut",
+"Chilled delivery",
+"Hygienically packed",
+"Cook within 24 hours"
+],
+"images": [
+"/img/p/mutton-curry-cut-1.webp",
+"/img/p/mutton-curry-cut-2.webp",
+"/img/p/mutton-curry-cut-3.webp"
+],
+"variants": [
+{
+"id": "p172v1",
+"label": "500 g",
+"mrp": 499,
+"price": 459,
+"stock": 18,
+"sku": "HD1721"
+}
+],
+"tags": [
+"bestseller"
+],
+"rating": 4.0,
+"ratingCount": 4387,
+"gst": 0,
+"popularity": 7624,
+"createdAt": "2026-09-14T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p173",
+"slug": "tiger-prawns",
+"name": "Tiger Prawns",
+"brand": "Coastal Catch",
+"categoryId": "c19",
+"description": "Tiger Prawns by Coastal Catch. Fresh, antibiotic-residue-free cuts, cleaned and hygienically packed.",
+"highlights": [
+"Cleaned and cut",
+"Chilled delivery",
+"Hygienically packed",
+"Cook within 24 hours"
+],
+"images": [
+"/img/p/tiger-prawns-1.webp",
+"/img/p/tiger-prawns-2.webp",
+"/img/p/tiger-prawns-3.webp"
+],
+"variants": [
+{
+"id": "p173v1",
+"label": "250 g",
+"mrp": 399,
+"price": 349,
+"stock": 55,
+"sku": "HD1731"
+}
+],
+"tags": [
+"flash"
+],
+"rating": 4.6,
+"ratingCount": 4691,
+"gst": 0,
+"popularity": 9868,
+"createdAt": "2026-06-02T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p174",
+"slug": "rohu-fish-steaks",
+"name": "Rohu Fish Steaks",
+"brand": "Coastal Catch",
+"categoryId": "c19",
+"description": "Rohu Fish Steaks by Coastal Catch. Fresh, antibiotic-residue-free cuts, cleaned and hygienically packed.",
+"highlights": [
+"Cleaned and cut",
+"Chilled delivery",
+"Hygienically packed",
+"Cook within 24 hours"
+],
+"images": [
+"/img/p/rohu-fish-steaks-1.webp",
+"/img/p/rohu-fish-steaks-2.webp",
+"/img/p/rohu-fish-steaks-3.webp"
+],
+"variants": [
+{
+"id": "p174v1",
+"label": "500 g",
+"mrp": 299,
+"price": 259,
+"stock": 18,
+"sku": "HD1741"
+}
+],
+"tags": [],
+"rating": 4.6,
+"ratingCount": 2271,
+"gst": 0,
+"popularity": 7359,
+"createdAt": "2026-11-14T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p175",
+"slug": "seer-fish-surmai",
+"name": "Seer Fish (Surmai)",
+"brand": "Coastal Catch",
+"categoryId": "c19",
+"description": "Seer Fish (Surmai) by Coastal Catch. Fresh, antibiotic-residue-free cuts, cleaned and hygienically packed.",
+"highlights": [
+"Cleaned and cut",
+"Chilled delivery",
+"Hygienically packed",
+"Cook within 24 hours"
+],
+"images": [
+"/img/p/seer-fish-surmai-1.webp",
+"/img/p/seer-fish-surmai-2.webp",
+"/img/p/seer-fish-surmai-3.webp"
+],
+"variants": [
+{
+"id": "p175v1",
+"label": "500 g",
+"mrp": 699,
+"price": 629,
+"stock": 120,
+"sku": "HD1751"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.3,
+"ratingCount": 1807,
+"gst": 0,
+"popularity": 8494,
+"createdAt": "2026-06-12T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p176",
+"slug": "fresh-crab",
+"name": "Fresh Crab",
+"brand": "Coastal Catch",
+"categoryId": "c19",
+"description": "Fresh Crab by Coastal Catch. Fresh, antibiotic-residue-free cuts, cleaned and hygienically packed.",
+"highlights": [
+"Cleaned and cut",
+"Chilled delivery",
+"Hygienically packed",
+"Cook within 24 hours"
+],
+"images": [
+"/img/p/fresh-crab-1.webp",
+"/img/p/fresh-crab-2.webp",
+"/img/p/fresh-crab-3.webp"
+],
+"variants": [
+{
+"id": "p176v1",
+"label": "500 g",
+"mrp": 449,
+"price": 399,
+"stock": 55,
+"sku": "HD1761"
+}
+],
+"tags": [],
+"rating": 4.6,
+"ratingCount": 4028,
+"gst": 0,
+"popularity": 8733,
+"createdAt": "2026-11-10T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p177",
+"slug": "squid-rings",
+"name": "Squid Rings",
+"brand": "Coastal Catch",
+"categoryId": "c19",
+"description": "Squid Rings by Coastal Catch. Fresh, antibiotic-residue-free cuts, cleaned and hygienically packed.",
+"highlights": [
+"Cleaned and cut",
+"Chilled delivery",
+"Hygienically packed",
+"Cook within 24 hours"
+],
+"images": [
+"/img/p/squid-rings-1.webp",
+"/img/p/squid-rings-2.webp",
+"/img/p/squid-rings-3.webp"
+],
+"variants": [
+{
+"id": "p177v1",
+"label": "250 g",
+"mrp": 299,
+"price": 259,
+"stock": 4,
+"sku": "HD1771"
+}
+],
+"tags": [],
+"rating": 4.9,
+"ratingCount": 490,
+"gst": 0,
+"popularity": 225,
+"createdAt": "2026-07-10T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p178",
+"slug": "organic-jaggery-powder",
+"name": "Organic Jaggery Powder",
+"brand": "Mitti Organics",
+"categoryId": "c20",
+"description": "Organic Jaggery Powder by Mitti Organics. Certified organic products grown without chemical pesticides.",
+"highlights": [
+"Certified organic",
+"No chemical pesticides",
+"Farm to home",
+"Sustainably sourced"
+],
+"images": [
+"/img/p/organic-jaggery-powder-1.webp",
+"/img/p/organic-jaggery-powder-2.webp",
+"/img/p/organic-jaggery-powder-3.webp"
+],
+"variants": [
+{
+"id": "p178v1",
+"label": "500 g",
+"mrp": 120,
+"price": 99,
+"stock": 32,
+"sku": "HD1781"
+}
+],
+"tags": [
+"bestseller",
+"organic"
+],
+"rating": 4.7,
+"ratingCount": 2413,
+"gst": 5,
+"popularity": 9475,
+"createdAt": "2026-06-01T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p179",
+"slug": "organic-wild-honey",
+"name": "Organic Wild Honey",
+"brand": "Pure Earth",
+"categoryId": "c20",
+"description": "Organic Wild Honey by Pure Earth. Certified organic products grown without chemical pesticides.",
+"highlights": [
+"Certified organic",
+"No chemical pesticides",
+"Farm to home",
+"Sustainably sourced"
+],
+"images": [
+"/img/p/organic-wild-honey-1.webp",
+"/img/p/organic-wild-honey-2.webp",
+"/img/p/organic-wild-honey-3.webp"
+],
+"variants": [
+{
+"id": "p179v1",
+"label": "500 g",
+"mrp": 399,
+"price": 329,
+"stock": 32,
+"sku": "HD1791"
+}
+],
+"tags": [
+"bestseller",
+"organic",
+"trending"
+],
+"rating": 4.3,
+"ratingCount": 1927,
+"gst": 5,
+"popularity": 14296,
+"createdAt": "2026-10-12T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p180",
+"slug": "organic-spinach",
+"name": "Organic Spinach",
+"brand": "Mitti Organics",
+"categoryId": "c20",
+"description": "Organic Spinach by Mitti Organics. Certified organic products grown without chemical pesticides.",
+"highlights": [
+"Certified organic",
+"No chemical pesticides",
+"Farm to home",
+"Sustainably sourced"
+],
+"images": [
+"/img/p/organic-spinach-1.webp",
+"/img/p/organic-spinach-2.webp",
+"/img/p/organic-spinach-3.webp"
+],
+"variants": [
+{
+"id": "p180v1",
+"label": "250 g",
+"mrp": 45,
+"price": 39,
+"stock": 18,
+"sku": "HD1801"
+}
+],
+"tags": [
+"organic"
+],
+"rating": 4.3,
+"ratingCount": 3808,
+"gst": 5,
+"popularity": 1375,
+"createdAt": "2026-12-11T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p181",
+"slug": "organic-brown-rice",
+"name": "Organic Brown Rice",
+"brand": "Pure Earth",
+"categoryId": "c20",
+"description": "Organic Brown Rice by Pure Earth. Certified organic products grown without chemical pesticides.",
+"highlights": [
+"Certified organic",
+"No chemical pesticides",
+"Farm to home",
+"Sustainably sourced"
+],
+"images": [
+"/img/p/organic-brown-rice-1.webp",
+"/img/p/organic-brown-rice-2.webp",
+"/img/p/organic-brown-rice-3.webp"
+],
+"variants": [
+{
+"id": "p181v1",
+"label": "1 kg",
+"mrp": 180,
+"price": 155,
+"stock": 80,
+"sku": "HD1811"
+}
+],
+"tags": [
+"organic"
+],
+"rating": 4.6,
+"ratingCount": 3463,
+"gst": 5,
+"popularity": 4843,
+"createdAt": "2026-06-13T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p182",
+"slug": "organic-toor-dal",
+"name": "Organic Toor Dal",
+"brand": "Mitti Organics",
+"categoryId": "c20",
+"description": "Organic Toor Dal by Mitti Organics. Certified organic products grown without chemical pesticides.",
+"highlights": [
+"Certified organic",
+"No chemical pesticides",
+"Farm to home",
+"Sustainably sourced"
+],
+"images": [
+"/img/p/organic-toor-dal-1.webp",
+"/img/p/organic-toor-dal-2.webp",
+"/img/p/organic-toor-dal-3.webp"
+],
+"variants": [
+{
+"id": "p182v1",
+"label": "1 kg",
+"mrp": 230,
+"price": 199,
+"stock": 4,
+"sku": "HD1821"
+}
+],
+"tags": [
+"organic"
+],
+"rating": 4.1,
+"ratingCount": 3811,
+"gst": 5,
+"popularity": 6028,
+"createdAt": "2026-06-14T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p183",
+"slug": "organic-bananas",
+"name": "Organic Bananas",
+"brand": "Pure Earth",
+"categoryId": "c20",
+"description": "Organic Bananas by Pure Earth. Certified organic products grown without chemical pesticides.",
+"highlights": [
+"Certified organic",
+"No chemical pesticides",
+"Farm to home",
+"Sustainably sourced"
+],
+"images": [
+"/img/p/organic-bananas-1.webp",
+"/img/p/organic-bananas-2.webp",
+"/img/p/organic-bananas-3.webp"
+],
+"variants": [
+{
+"id": "p183v1",
+"label": "6 pcs",
+"mrp": 80,
+"price": 69,
+"stock": 40,
+"sku": "HD1831"
+}
+],
+"tags": [
+"organic",
+"new"
+],
+"rating": 4.3,
+"ratingCount": 3322,
+"gst": 5,
+"popularity": 8684,
+"createdAt": "2026-06-13T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p184",
+"slug": "organic-avocado",
+"name": "Organic Avocado",
+"brand": "Pure Earth",
+"categoryId": "c20",
+"description": "Organic Avocado by Pure Earth. Certified organic products grown without chemical pesticides.",
+"highlights": [
+"Certified organic",
+"No chemical pesticides",
+"Farm to home",
+"Sustainably sourced"
+],
+"images": [
+"/img/p/organic-avocado-1.webp",
+"/img/p/organic-avocado-2.webp",
+"/img/p/organic-avocado-3.webp"
+],
+"variants": [
+{
+"id": "p184v1",
+"label": "2 pcs",
+"mrp": 299,
+"price": 249,
+"stock": 64,
+"sku": "HD1841"
+}
+],
+"tags": [
+"organic"
+],
+"rating": 4.1,
+"ratingCount": 1419,
+"gst": 5,
+"popularity": 1351,
+"createdAt": "2026-10-04T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p185",
+"slug": "organic-green-tea",
+"name": "Organic Green Tea",
+"brand": "Mitti Organics",
+"categoryId": "c20",
+"description": "Organic Green Tea by Mitti Organics. Certified organic products grown without chemical pesticides.",
+"highlights": [
+"Certified organic",
+"No chemical pesticides",
+"Farm to home",
+"Sustainably sourced"
+],
+"images": [
+"/img/p/organic-green-tea-1.webp",
+"/img/p/organic-green-tea-2.webp",
+"/img/p/organic-green-tea-3.webp"
+],
+"variants": [
+{
+"id": "p185v1",
+"label": "100 g",
+"mrp": 249,
+"price": 199,
+"stock": 40,
+"sku": "HD1851"
+}
+],
+"tags": [
+"organic"
+],
+"rating": 4.8,
+"ratingCount": 2904,
+"gst": 5,
+"popularity": 5852,
+"createdAt": "2026-11-05T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p186",
+"slug": "multivitamin-tablets",
+"name": "Multivitamin Tablets",
+"brand": "Ayur Wellness",
+"categoryId": "c21",
+"description": "Multivitamin Tablets by Ayur Wellness. Wellness essentials to support a healthy, active lifestyle.",
+"highlights": [
+"Quality assured",
+"Trusted ingredients",
+"Supports daily wellness",
+"Consult a doctor if unsure"
+],
+"images": [
+"/img/p/multivitamin-tablets-1.webp",
+"/img/p/multivitamin-tablets-2.webp",
+"/img/p/multivitamin-tablets-3.webp"
+],
+"variants": [
+{
+"id": "p186v1",
+"label": "60 tabs",
+"mrp": 599,
+"price": 449,
+"stock": 32,
+"sku": "HD1861"
+}
+],
+"tags": [
+"bestseller",
+"trending"
+],
+"rating": 4.2,
+"ratingCount": 1463,
+"gst": 12,
+"popularity": 15969,
+"createdAt": "2026-07-03T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p187",
+"slug": "whey-protein-chocolate",
+"name": "Whey Protein (Chocolate)",
+"brand": "NutriFit",
+"categoryId": "c21",
+"description": "Whey Protein (Chocolate) by NutriFit. Wellness essentials to support a healthy, active lifestyle.",
+"highlights": [
+"Quality assured",
+"Trusted ingredients",
+"Supports daily wellness",
+"Consult a doctor if unsure"
+],
+"images": [
+"/img/p/whey-protein-chocolate-1.webp",
+"/img/p/whey-protein-chocolate-2.webp",
+"/img/p/whey-protein-chocolate-3.webp"
+],
+"variants": [
+{
+"id": "p187v1",
+"label": "1 kg",
+"mrp": 2999,
+"price": 2199,
+"stock": 120,
+"sku": "HD1871"
+}
+],
+"tags": [
+"bestseller",
+"flash"
+],
+"rating": 4.4,
+"ratingCount": 4660,
+"gst": 12,
+"popularity": 13594,
+"createdAt": "2026-09-11T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p188",
+"slug": "digital-thermometer",
+"name": "Digital Thermometer",
+"brand": "Ayur Wellness",
+"categoryId": "c21",
+"description": "Digital Thermometer by Ayur Wellness. Wellness essentials to support a healthy, active lifestyle.",
+"highlights": [
+"Quality assured",
+"Trusted ingredients",
+"Supports daily wellness",
+"Consult a doctor if unsure"
+],
+"images": [
+"/img/p/digital-thermometer-1.webp",
+"/img/p/digital-thermometer-2.webp",
+"/img/p/digital-thermometer-3.webp"
+],
+"variants": [
+{
+"id": "p188v1",
+"label": "1 pc",
+"mrp": 299,
+"price": 199,
+"stock": 32,
+"sku": "HD1881"
+}
+],
+"tags": [],
+"rating": 4.3,
+"ratingCount": 3883,
+"gst": 12,
+"popularity": 7345,
+"createdAt": "2026-11-10T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p189",
+"slug": "first-aid-bandages",
+"name": "First Aid Bandages",
+"brand": "Ayur Wellness",
+"categoryId": "c21",
+"description": "First Aid Bandages by Ayur Wellness. Wellness essentials to support a healthy, active lifestyle.",
+"highlights": [
+"Quality assured",
+"Trusted ingredients",
+"Supports daily wellness",
+"Consult a doctor if unsure"
+],
+"images": [
+"/img/p/first-aid-bandages-1.webp",
+"/img/p/first-aid-bandages-2.webp",
+"/img/p/first-aid-bandages-3.webp"
+],
+"variants": [
+{
+"id": "p189v1",
+"label": "Pack of 50",
+"mrp": 120,
+"price": 99,
+"stock": 18,
+"sku": "HD1891"
+}
+],
+"tags": [
+"daily"
+],
+"rating": 4.3,
+"ratingCount": 649,
+"gst": 12,
+"popularity": 5185,
+"createdAt": "2026-09-15T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p190",
+"slug": "chyawanprash",
+"name": "Chyawanprash",
+"brand": "Ayur Wellness",
+"categoryId": "c21",
+"description": "Chyawanprash by Ayur Wellness. Wellness essentials to support a healthy, active lifestyle.",
+"highlights": [
+"Quality assured",
+"Trusted ingredients",
+"Supports daily wellness",
+"Consult a doctor if unsure"
+],
+"images": [
+"/img/p/chyawanprash-1.webp",
+"/img/p/chyawanprash-2.webp",
+"/img/p/chyawanprash-3.webp"
+],
+"variants": [
+{
+"id": "p190v1",
+"label": "1 kg",
+"mrp": 399,
+"price": 349,
+"stock": 4,
+"sku": "HD1901"
+}
+],
+"tags": [],
+"rating": 4.7,
+"ratingCount": 670,
+"gst": 12,
+"popularity": 1579,
+"createdAt": "2026-10-17T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p191",
+"slug": "ashwagandha-capsules",
+"name": "Ashwagandha Capsules",
+"brand": "Ayur Wellness",
+"categoryId": "c21",
+"description": "Ashwagandha Capsules by Ayur Wellness. Wellness essentials to support a healthy, active lifestyle.",
+"highlights": [
+"Quality assured",
+"Trusted ingredients",
+"Supports daily wellness",
+"Consult a doctor if unsure"
+],
+"images": [
+"/img/p/ashwagandha-capsules-1.webp",
+"/img/p/ashwagandha-capsules-2.webp",
+"/img/p/ashwagandha-capsules-3.webp"
+],
+"variants": [
+{
+"id": "p191v1",
+"label": "60 caps",
+"mrp": 449,
+"price": 379,
+"stock": 18,
+"sku": "HD1911"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.3,
+"ratingCount": 4725,
+"gst": 12,
+"popularity": 3184,
+"createdAt": "2026-08-16T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p192",
+"slug": "oats-muesli-fruit-nut",
+"name": "Oats Muesli (Fruit & Nut)",
+"brand": "NutriFit",
+"categoryId": "c21",
+"description": "Oats Muesli (Fruit & Nut) by NutriFit. Wellness essentials to support a healthy, active lifestyle.",
+"highlights": [
+"Quality assured",
+"Trusted ingredients",
+"Supports daily wellness",
+"Consult a doctor if unsure"
+],
+"images": [
+"/img/p/oats-muesli-fruit-nut-1.webp",
+"/img/p/oats-muesli-fruit-nut-2.webp",
+"/img/p/oats-muesli-fruit-nut-3.webp"
+],
+"variants": [
+{
+"id": "p192v1",
+"label": "750 g",
+"mrp": 450,
+"price": 379,
+"stock": 18,
+"sku": "HD1921"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 4.4,
+"ratingCount": 2855,
+"gst": 12,
+"popularity": 3481,
+"createdAt": "2026-10-06T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p193",
+"slug": "california-almonds",
+"name": "California Almonds",
+"brand": "Royal Dry Fruits",
+"categoryId": "c22",
+"description": "California Almonds by Royal Dry Fruits. Premium-grade nuts and dry fruits, rich in nutrients and taste.",
+"highlights": [
+"Premium grade",
+"Rich in nutrients",
+"Perfect for gifting",
+"Store in an airtight jar"
+],
+"images": [
+"/img/p/california-almonds-1.webp",
+"/img/p/california-almonds-2.webp",
+"/img/p/california-almonds-3.webp"
+],
+"variants": [
+{
+"id": "p193v1",
+"label": "250 g",
+"mrp": 350,
+"price": 289,
+"stock": 7,
+"sku": "HD1931"
+},
+{
+"id": "p193v2",
+"label": "500 g",
+"mrp": 690,
+"price": 549,
+"stock": 120,
+"sku": "HD1932"
+}
+],
+"tags": [
+"bestseller",
+"trending"
+],
+"rating": 4.4,
+"ratingCount": 1342,
+"gst": 5,
+"popularity": 12062,
+"createdAt": "2026-08-10T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p194",
+"slug": "whole-cashews-w240",
+"name": "Whole Cashews (W240)",
+"brand": "Royal Dry Fruits",
+"categoryId": "c22",
+"description": "Whole Cashews (W240) by Royal Dry Fruits. Premium-grade nuts and dry fruits, rich in nutrients and taste.",
+"highlights": [
+"Premium grade",
+"Rich in nutrients",
+"Perfect for gifting",
+"Store in an airtight jar"
+],
+"images": [
+"/img/p/whole-cashews-w240-1.webp",
+"/img/p/whole-cashews-w240-2.webp",
+"/img/p/whole-cashews-w240-3.webp"
+],
+"variants": [
+{
+"id": "p194v1",
+"label": "250 g",
+"mrp": 399,
+"price": 329,
+"stock": 18,
+"sku": "HD1941"
+}
+],
+"tags": [
+"bestseller"
+],
+"rating": 4.7,
+"ratingCount": 2783,
+"gst": 5,
+"popularity": 5179,
+"createdAt": "2026-08-04T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p195",
+"slug": "black-raisins",
+"name": "Black Raisins",
+"brand": "NutCraft",
+"categoryId": "c22",
+"description": "Black Raisins by NutCraft. Premium-grade nuts and dry fruits, rich in nutrients and taste.",
+"highlights": [
+"Premium grade",
+"Rich in nutrients",
+"Perfect for gifting",
+"Store in an airtight jar"
+],
+"images": [
+"/img/p/black-raisins-1.webp",
+"/img/p/black-raisins-2.webp",
+"/img/p/black-raisins-3.webp"
+],
+"variants": [
+{
+"id": "p195v1",
+"label": "250 g",
+"mrp": 180,
+"price": 149,
+"stock": 55,
+"sku": "HD1951"
+}
+],
+"tags": [],
+"rating": 4.6,
+"ratingCount": 1273,
+"gst": 5,
+"popularity": 5561,
+"createdAt": "2026-06-05T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p196",
+"slug": "walnut-kernels",
+"name": "Walnut Kernels",
+"brand": "NutCraft",
+"categoryId": "c22",
+"description": "Walnut Kernels by NutCraft. Premium-grade nuts and dry fruits, rich in nutrients and taste.",
+"highlights": [
+"Premium grade",
+"Rich in nutrients",
+"Perfect for gifting",
+"Store in an airtight jar"
+],
+"images": [
+"/img/p/walnut-kernels-1.webp",
+"/img/p/walnut-kernels-2.webp",
+"/img/p/walnut-kernels-3.webp"
+],
+"variants": [
+{
+"id": "p196v1",
+"label": "250 g",
+"mrp": 450,
+"price": 379,
+"stock": 55,
+"sku": "HD1961"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.9,
+"ratingCount": 3252,
+"gst": 5,
+"popularity": 2212,
+"createdAt": "2026-10-03T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p197",
+"slug": "pistachios-salted",
+"name": "Pistachios (Salted)",
+"brand": "Royal Dry Fruits",
+"categoryId": "c22",
+"description": "Pistachios (Salted) by Royal Dry Fruits. Premium-grade nuts and dry fruits, rich in nutrients and taste.",
+"highlights": [
+"Premium grade",
+"Rich in nutrients",
+"Perfect for gifting",
+"Store in an airtight jar"
+],
+"images": [
+"/img/p/pistachios-salted-1.webp",
+"/img/p/pistachios-salted-2.webp",
+"/img/p/pistachios-salted-3.webp"
+],
+"variants": [
+{
+"id": "p197v1",
+"label": "200 g",
+"mrp": 399,
+"price": 339,
+"stock": 80,
+"sku": "HD1971"
+}
+],
+"tags": [
+"flash"
+],
+"rating": 4.5,
+"ratingCount": 2732,
+"gst": 5,
+"popularity": 2193,
+"createdAt": "2026-11-17T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p198",
+"slug": "dry-coconut-copra",
+"name": "Dry Coconut (Copra)",
+"brand": "NutCraft",
+"categoryId": "c22",
+"description": "Dry Coconut (Copra) by NutCraft. Premium-grade nuts and dry fruits, rich in nutrients and taste.",
+"highlights": [
+"Premium grade",
+"Rich in nutrients",
+"Perfect for gifting",
+"Store in an airtight jar"
+],
+"images": [
+"/img/p/dry-coconut-copra-1.webp",
+"/img/p/dry-coconut-copra-2.webp",
+"/img/p/dry-coconut-copra-3.webp"
+],
+"variants": [
+{
+"id": "p198v1",
+"label": "500 g",
+"mrp": 220,
+"price": 189,
+"stock": 80,
+"sku": "HD1981"
+}
+],
+"tags": [],
+"rating": 4.4,
+"ratingCount": 191,
+"gst": 5,
+"popularity": 6040,
+"createdAt": "2026-08-06T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p199",
+"slug": "dried-blueberries",
+"name": "Dried Blueberries",
+"brand": "NutCraft",
+"categoryId": "c22",
+"description": "Dried Blueberries by NutCraft. Premium-grade nuts and dry fruits, rich in nutrients and taste.",
+"highlights": [
+"Premium grade",
+"Rich in nutrients",
+"Perfect for gifting",
+"Store in an airtight jar"
+],
+"images": [
+"/img/p/dried-blueberries-1.webp",
+"/img/p/dried-blueberries-2.webp",
+"/img/p/dried-blueberries-3.webp"
+],
+"variants": [
+{
+"id": "p199v1",
+"label": "150 g",
+"mrp": 399,
+"price": 329,
+"stock": 64,
+"sku": "HD1991"
+}
+],
+"tags": [],
+"rating": 4.8,
+"ratingCount": 4025,
+"gst": 5,
+"popularity": 3245,
+"createdAt": "2026-07-05T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p200",
+"slug": "red-chilli-powder",
+"name": "Red Chilli Powder",
+"brand": "Masala Mahal",
+"categoryId": "c23",
+"description": "Red Chilli Powder by Masala Mahal. Authentic spices and masalas ground for rich colour and aroma.",
+"highlights": [
+"Rich aroma",
+"No artificial colour",
+"Authentic taste",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/red-chilli-powder-1.webp",
+"/img/p/red-chilli-powder-2.webp",
+"/img/p/red-chilli-powder-3.webp"
+],
+"variants": [
+{
+"id": "p200v1",
+"label": "200 g",
+"mrp": 90,
+"price": 79,
+"stock": 55,
+"sku": "HD2001"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.7,
+"ratingCount": 870,
+"gst": 5,
+"popularity": 12417,
+"createdAt": "2026-12-18T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p201",
+"slug": "turmeric-powder",
+"name": "Turmeric Powder",
+"brand": "Masala Mahal",
+"categoryId": "c23",
+"description": "Turmeric Powder by Masala Mahal. Authentic spices and masalas ground for rich colour and aroma.",
+"highlights": [
+"Rich aroma",
+"No artificial colour",
+"Authentic taste",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/turmeric-powder-1.webp",
+"/img/p/turmeric-powder-2.webp",
+"/img/p/turmeric-powder-3.webp"
+],
+"variants": [
+{
+"id": "p201v1",
+"label": "200 g",
+"mrp": 70,
+"price": 62,
+"stock": 18,
+"sku": "HD2011"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.6,
+"ratingCount": 1115,
+"gst": 5,
+"popularity": 13885,
+"createdAt": "2026-09-05T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p202",
+"slug": "garam-masala",
+"name": "Garam Masala",
+"brand": "Spice Route",
+"categoryId": "c23",
+"description": "Garam Masala by Spice Route. Authentic spices and masalas ground for rich colour and aroma.",
+"highlights": [
+"Rich aroma",
+"No artificial colour",
+"Authentic taste",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/garam-masala-1.webp",
+"/img/p/garam-masala-2.webp",
+"/img/p/garam-masala-3.webp"
+],
+"variants": [
+{
+"id": "p202v1",
+"label": "100 g",
+"mrp": 95,
+"price": 85,
+"stock": 32,
+"sku": "HD2021"
+}
+],
+"tags": [
+"bestseller"
+],
+"rating": 4.6,
+"ratingCount": 399,
+"gst": 5,
+"popularity": 10831,
+"createdAt": "2026-08-08T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p203",
+"slug": "iodised-salt",
+"name": "Iodised Salt",
+"brand": "Spice Route",
+"categoryId": "c23",
+"description": "Iodised Salt by Spice Route. Authentic spices and masalas ground for rich colour and aroma.",
+"highlights": [
+"Rich aroma",
+"No artificial colour",
+"Authentic taste",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/iodised-salt-1.webp",
+"/img/p/iodised-salt-2.webp",
+"/img/p/iodised-salt-3.webp"
+],
+"variants": [
+{
+"id": "p203v1",
+"label": "1 kg",
+"mrp": 28,
+"price": 26,
+"stock": 120,
+"sku": "HD2031"
+}
+],
+"tags": [
+"daily"
+],
+"rating": 4.1,
+"ratingCount": 2001,
+"gst": 5,
+"popularity": 5170,
+"createdAt": "2026-12-16T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p204",
+"slug": "coriander-powder",
+"name": "Coriander Powder",
+"brand": "Masala Mahal",
+"categoryId": "c23",
+"description": "Coriander Powder by Masala Mahal. Authentic spices and masalas ground for rich colour and aroma.",
+"highlights": [
+"Rich aroma",
+"No artificial colour",
+"Authentic taste",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/coriander-powder-1.webp",
+"/img/p/coriander-powder-2.webp",
+"/img/p/coriander-powder-3.webp"
+],
+"variants": [
+{
+"id": "p204v1",
+"label": "200 g",
+"mrp": 65,
+"price": 58,
+"stock": 40,
+"sku": "HD2041"
+}
+],
+"tags": [],
+"rating": 4.3,
+"ratingCount": 4714,
+"gst": 5,
+"popularity": 7318,
+"createdAt": "2026-09-10T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p205",
+"slug": "biryani-masala",
+"name": "Biryani Masala",
+"brand": "Spice Route",
+"categoryId": "c23",
+"description": "Biryani Masala by Spice Route. Authentic spices and masalas ground for rich colour and aroma.",
+"highlights": [
+"Rich aroma",
+"No artificial colour",
+"Authentic taste",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/biryani-masala-1.webp",
+"/img/p/biryani-masala-2.webp",
+"/img/p/biryani-masala-3.webp"
+],
+"variants": [
+{
+"id": "p205v1",
+"label": "50 g",
+"mrp": 75,
+"price": 68,
+"stock": 80,
+"sku": "HD2051"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 4.9,
+"ratingCount": 1677,
+"gst": 5,
+"popularity": 4367,
+"createdAt": "2026-12-09T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p206",
+"slug": "garlic-paste",
+"name": "Garlic Paste",
+"brand": "Masala Mahal",
+"categoryId": "c23",
+"description": "Garlic Paste by Masala Mahal. Authentic spices and masalas ground for rich colour and aroma.",
+"highlights": [
+"Rich aroma",
+"No artificial colour",
+"Authentic taste",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/garlic-paste-1.webp",
+"/img/p/garlic-paste-2.webp",
+"/img/p/garlic-paste-3.webp"
+],
+"variants": [
+{
+"id": "p206v1",
+"label": "200 g",
+"mrp": 80,
+"price": 69,
+"stock": 4,
+"sku": "HD2061"
+}
+],
+"tags": [],
+"rating": 4.8,
+"ratingCount": 4584,
+"gst": 5,
+"popularity": 1780,
+"createdAt": "2026-11-17T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p207",
+"slug": "dried-bay-leaves",
+"name": "Dried Bay Leaves",
+"brand": "Spice Route",
+"categoryId": "c23",
+"description": "Dried Bay Leaves by Spice Route. Authentic spices and masalas ground for rich colour and aroma.",
+"highlights": [
+"Rich aroma",
+"No artificial colour",
+"Authentic taste",
+"Store in an airtight container"
+],
+"images": [
+"/img/p/dried-bay-leaves-1.webp",
+"/img/p/dried-bay-leaves-2.webp",
+"/img/p/dried-bay-leaves-3.webp"
+],
+"variants": [
+{
+"id": "p207v1",
+"label": "50 g",
+"mrp": 60,
+"price": 50,
+"stock": 55,
+"sku": "HD2071"
+}
+],
+"tags": [],
+"rating": 4.0,
+"ratingCount": 1355,
+"gst": 5,
+"popularity": 4569,
+"createdAt": "2026-09-17T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p208",
+"slug": "masala-instant-noodles",
+"name": "Masala Instant Noodles",
+"brand": "QuickBite",
+"categoryId": "c24",
+"description": "Masala Instant Noodles by QuickBite. Delicious meals in minutes when you are short on time.",
+"highlights": [
+"Ready in minutes",
+"Tasty and filling",
+"Easy to cook",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/masala-instant-noodles-1.webp",
+"/img/p/masala-instant-noodles-2.webp",
+"/img/p/masala-instant-noodles-3.webp"
+],
+"variants": [
+{
+"id": "p208v1",
+"label": "Pack of 4",
+"mrp": 60,
+"price": 56,
+"stock": 80,
+"sku": "HD2081"
+},
+{
+"id": "p208v2",
+"label": "Pack of 12",
+"mrp": 180,
+"price": 160,
+"stock": 40,
+"sku": "HD2082"
+}
+],
+"tags": [
+"bestseller",
+"daily"
+],
+"rating": 4.7,
+"ratingCount": 2905,
+"gst": 12,
+"popularity": 4536,
+"createdAt": "2026-09-02T10:00:00.000Z",
+"featured": true,
+"active": true
+},
+{
+"id": "p209",
+"slug": "ready-dal-makhani",
+"name": "Ready Dal Makhani",
+"brand": "Ready Rasoi",
+"categoryId": "c24",
+"description": "Ready Dal Makhani by Ready Rasoi. Delicious meals in minutes when you are short on time.",
+"highlights": [
+"Ready in minutes",
+"Tasty and filling",
+"Easy to cook",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/ready-dal-makhani-1.webp",
+"/img/p/ready-dal-makhani-2.webp",
+"/img/p/ready-dal-makhani-3.webp"
+],
+"variants": [
+{
+"id": "p209v1",
+"label": "300 g",
+"mrp": 150,
+"price": 125,
+"stock": 80,
+"sku": "HD2091"
+}
+],
+"tags": [
+"trending"
+],
+"rating": 4.9,
+"ratingCount": 3113,
+"gst": 12,
+"popularity": 5778,
+"createdAt": "2026-06-11T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p210",
+"slug": "ready-veg-biryani",
+"name": "Ready Veg Biryani",
+"brand": "Ready Rasoi",
+"categoryId": "c24",
+"description": "Ready Veg Biryani by Ready Rasoi. Delicious meals in minutes when you are short on time.",
+"highlights": [
+"Ready in minutes",
+"Tasty and filling",
+"Easy to cook",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/ready-veg-biryani-1.webp",
+"/img/p/ready-veg-biryani-2.webp",
+"/img/p/ready-veg-biryani-3.webp"
+],
+"variants": [
+{
+"id": "p210v1",
+"label": "350 g",
+"mrp": 180,
+"price": 149,
+"stock": 64,
+"sku": "HD2101"
+}
+],
+"tags": [],
+"rating": 4.7,
+"ratingCount": 1169,
+"gst": 12,
+"popularity": 727,
+"createdAt": "2026-08-16T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p211",
+"slug": "instant-pasta-cheesy",
+"name": "Instant Pasta (Cheesy)",
+"brand": "QuickBite",
+"categoryId": "c24",
+"description": "Instant Pasta (Cheesy) by QuickBite. Delicious meals in minutes when you are short on time.",
+"highlights": [
+"Ready in minutes",
+"Tasty and filling",
+"Easy to cook",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/instant-pasta-cheesy-1.webp",
+"/img/p/instant-pasta-cheesy-2.webp",
+"/img/p/instant-pasta-cheesy-3.webp"
+],
+"variants": [
+{
+"id": "p211v1",
+"label": "70 g",
+"mrp": 45,
+"price": 40,
+"stock": 32,
+"sku": "HD2111"
+}
+],
+"tags": [
+"new"
+],
+"rating": 4.7,
+"ratingCount": 3884,
+"gst": 12,
+"popularity": 7449,
+"createdAt": "2026-10-01T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p212",
+"slug": "tomato-soup-mix",
+"name": "Tomato Soup Mix",
+"brand": "QuickBite",
+"categoryId": "c24",
+"description": "Tomato Soup Mix by QuickBite. Delicious meals in minutes when you are short on time.",
+"highlights": [
+"Ready in minutes",
+"Tasty and filling",
+"Easy to cook",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/tomato-soup-mix-1.webp",
+"/img/p/tomato-soup-mix-2.webp",
+"/img/p/tomato-soup-mix-3.webp"
+],
+"variants": [
+{
+"id": "p212v1",
+"label": "Pack of 4",
+"mrp": 120,
+"price": 99,
+"stock": 18,
+"sku": "HD2121"
+}
+],
+"tags": [],
+"rating": 4.2,
+"ratingCount": 1266,
+"gst": 12,
+"popularity": 9091,
+"createdAt": "2026-11-17T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p213",
+"slug": "corn-flakes",
+"name": "Corn Flakes",
+"brand": "Ready Rasoi",
+"categoryId": "c24",
+"description": "Corn Flakes by Ready Rasoi. Delicious meals in minutes when you are short on time.",
+"highlights": [
+"Ready in minutes",
+"Tasty and filling",
+"Easy to cook",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/corn-flakes-1.webp",
+"/img/p/corn-flakes-2.webp",
+"/img/p/corn-flakes-3.webp"
+],
+"variants": [
+{
+"id": "p213v1",
+"label": "500 g",
+"mrp": 199,
+"price": 169,
+"stock": 55,
+"sku": "HD2131"
+}
+],
+"tags": [
+"bestseller"
+],
+"rating": 4.1,
+"ratingCount": 1040,
+"gst": 12,
+"popularity": 4882,
+"createdAt": "2026-07-14T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p214",
+"slug": "chinese-fried-rice-kit",
+"name": "Chinese Fried Rice Kit",
+"brand": "QuickBite",
+"categoryId": "c24",
+"description": "Chinese Fried Rice Kit by QuickBite. Delicious meals in minutes when you are short on time.",
+"highlights": [
+"Ready in minutes",
+"Tasty and filling",
+"Easy to cook",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/chinese-fried-rice-kit-1.webp",
+"/img/p/chinese-fried-rice-kit-2.webp",
+"/img/p/chinese-fried-rice-kit-3.webp"
+],
+"variants": [
+{
+"id": "p214v1",
+"label": "1 kit",
+"mrp": 150,
+"price": 125,
+"stock": 25,
+"sku": "HD2141"
+}
+],
+"tags": [
+"flash"
+],
+"rating": 4.0,
+"ratingCount": 4136,
+"gst": 12,
+"popularity": 9876,
+"createdAt": "2026-10-01T10:00:00.000Z",
+"featured": false,
+"active": true
+},
+{
+"id": "p215",
+"slug": "poha-instant-cup",
+"name": "Poha Instant Cup",
+"brand": "Ready Rasoi",
+"categoryId": "c24",
+"description": "Poha Instant Cup by Ready Rasoi. Delicious meals in minutes when you are short on time.",
+"highlights": [
+"Ready in minutes",
+"Tasty and filling",
+"Easy to cook",
+"Store in a cool, dry place"
+],
+"images": [
+"/img/p/poha-instant-cup-1.webp",
+"/img/p/poha-instant-cup-2.webp",
+"/img/p/poha-instant-cup-3.webp"
+],
+"variants": [
+{
+"id": "p215v1",
+"label": "Pack of 4",
+"mrp": 120,
+"price": 99,
+"stock": 40,
+"sku": "HD2151"
+}
+],
+"tags": [],
+"rating": 4.6,
+"ratingCount": 2428,
+"gst": 12,
+"popularity": 7132,
+"createdAt": "2026-06-12T10:00:00.000Z",
+"featured": false,
+"active": true
+}
+],
+"brands": [
+{
+"name": "HD Fresh",
+"slug": "hd-fresh",
+"image": "/img/p/fresh-bananas-robusta-1.webp",
+"count": 10
+},
+{
+"name": "Sweet Crumb",
+"slug": "sweet-crumb",
+"image": "/img/p/choco-chip-cookies-1.webp",
+"count": 8
+},
+{
+"name": "Kisan Bagh",
+"slug": "kisan-bagh",
+"image": "/img/p/shimla-red-apples-1.webp",
+"count": 6
+},
+{
+"name": "Oven Fresh",
+"slug": "oven-fresh",
+"image": "/img/p/brown-bread-1.webp",
+"count": 6
+},
+{
+"name": "Green Basket",
+"slug": "green-basket",
+"image": "/img/p/alphonso-mangoes-1.webp",
+"count": 5
+},
+{
+"name": "Kheti Gold",
+"slug": "kheti-gold",
+"image": "/img/p/sona-masoori-rice-1.webp",
+"count": 5
+},
+{
+"name": "Little Bloom",
+"slug": "little-bloom",
+"image": "/img/p/baby-feeding-bottle-1.webp",
+"count": 5
+},
+{
+"name": "HomeBright",
+"slug": "homebright",
+"image": "/img/p/toilet-tissue-rolls-1.webp",
+"count": 5
+},
+{
+"name": "Zentrix",
+"slug": "zentrix",
+"image": "/img/p/led-bulb-9w-1.webp",
+"count": 5
+},
+{
+"name": "Coastal Catch",
+"slug": "coastal-catch",
+"image": "/img/p/tiger-prawns-1.webp",
+"count": 5
+},
+{
+"name": "Ayur Wellness",
+"slug": "ayur-wellness",
+"image": "/img/p/multivitamin-tablets-1.webp",
+"count": 5
+},
+{
+"name": "Gauri Dairy",
+"slug": "gauri-dairy",
+"image": "/img/p/toned-milk-1.webp",
+"count": 4
+},
+{
+"name": "Morning Pure",
+"slug": "morning-pure",
+"image": "/img/p/full-cream-milk-1.webp",
+"count": 4
+},
+{
+"name": "Chai Bagan",
+"slug": "chai-bagan",
+"image": "/img/p/assam-premium-tea-1.webp",
+"count": 4
+},
+{
+"name": "Fruitee",
+"slug": "fruitee",
+"image": "/img/p/mixed-fruit-juice-1.webp",
+"count": 4
+},
+{
+"name": "PureGlow",
+"slug": "pureglow",
+"image": "/img/p/aloe-vera-body-lotion-1.webp",
+"count": 4
+},
+{
+"name": "Velvet Bloom",
+"slug": "velvet-bloom",
+"image": "/img/p/matte-lipstick-ruby-red-1.webp",
+"count": 4
+},
+{
+"name": "Kitchen Kraft",
+"slug": "kitchen-kraft",
+"image": "/img/p/non-stick-fry-pan-1.webp",
+"count": 4
+},
+{
+"name": "CookEase",
+"slug": "cookease",
+"image": "/img/p/steel-tiffin-box-1.webp",
+"count": 4
+},
+{
+"name": "Volt",
+"slug": "volt",
+"image": "/img/p/fast-charger-20w-1.webp",
+"count": 4
+},
+{
+"name": "Scholar",
+"slug": "scholar",
+"image": "/img/p/ruled-notebooks-1.webp",
+"count": 4
+},
+{
+"name": "InkLine",
+"slug": "inkline",
+"image": "/img/p/hb-pencils-1.webp",
+"count": 4
+},
+{
+"name": "PawPal",
+"slug": "pawpal",
+"image": "/img/p/adult-dog-food-chicken-1.webp",
+"count": 4
+},
+{
+"name": "Frost Bite",
+"slug": "frost-bite",
+"image": "/img/p/frozen-green-peas-1.webp",
+"count": 4
+},
+{
+"name": "ChillChef",
+"slug": "chillchef",
+"image": "/img/p/french-fries-1.webp",
+"count": 4
+},
+{
+"name": "Mitti Organics",
+"slug": "mitti-organics",
+"image": "/img/p/organic-jaggery-powder-1.webp",
+"count": 4
+},
+{
+"name": "Pure Earth",
+"slug": "pure-earth",
+"image": "/img/p/organic-wild-honey-1.webp",
+"count": 4
+},
+{
+"name": "NutCraft",
+"slug": "nutcraft",
+"image": "/img/p/black-raisins-1.webp",
+"count": 4
+},
+{
+"name": "Masala Mahal",
+"slug": "masala-mahal",
+"image": "/img/p/red-chilli-powder-1.webp",
+"count": 4
+},
+{
+"name": "Spice Route",
+"slug": "spice-route",
+"image": "/img/p/garam-masala-1.webp",
+"count": 4
+},
+{
+"name": "QuickBite",
+"slug": "quickbite",
+"image": "/img/p/masala-instant-noodles-1.webp",
+"count": 4
+},
+{
+"name": "Ready Rasoi",
+"slug": "ready-rasoi",
+"image": "/img/p/ready-dal-makhani-1.webp",
+"count": 4
+},
+{
+"name": "Royal Harvest",
+"slug": "royal-harvest",
+"image": "/img/p/premium-basmati-rice-1.webp",
+"count": 3
+},
+{
+"name": "Desi Chakki",
+"slug": "desi-chakki",
+"image": "/img/p/whole-wheat-atta-1.webp",
+"count": 3
+},
+{
+"name": "Kachi Ghani Co.",
+"slug": "kachi-ghani-co",
+"image": "/img/p/cold-pressed-groundnut-oil-1.webp",
+"count": 3
+},
+{
+"name": "NutriFit",
+"slug": "nutrifit",
+"image": "/img/p/malt-health-drink-1.webp",
+"count": 3
+},
+{
+"name": "Coolio",
+"slug": "coolio",
+"image": "/img/p/tender-coconut-water-1.webp",
+"count": 3
+},
+{
+"name": "Herbal Roots",
+"slug": "herbal-roots",
+"image": "/img/p/neem-face-wash-1.webp",
+"count": 3
+},
+{
+"name": "Glam Street",
+"slug": "glam-street",
+"image": "/img/p/vitamin-c-face-serum-1.webp",
+"count": 3
+},
+{
+"name": "Tiny Toes",
+"slug": "tiny-toes",
+"image": "/img/p/baby-diapers-m-1.webp",
+"count": 3
+},
+{
+"name": "Sparkle Home",
+"slug": "sparkle-home",
+"image": "/img/p/garbage-bags-medium-1.webp",
+"count": 3
+},
+{
+"name": "CleanPro",
+"slug": "cleanpro",
+"image": "/img/p/floor-cleaner-lavender-1.webp",
+"count": 3
+},
+{
+"name": "ShineMax",
+"slug": "shinemax",
+"image": "/img/p/dishwash-gel-lemon-1.webp",
+"count": 3
+},
+{
+"name": "Tender Cuts",
+"slug": "tender-cuts",
+"image": "/img/p/chicken-curry-cut-1.webp",
+"count": 3
+},
+{
+"name": "Royal Dry Fruits",
+"slug": "royal-dry-fruits",
+"image": "/img/p/california-almonds-1.webp",
+"count": 3
+},
+{
+"name": "Suryodaya",
+"slug": "suryodaya",
+"image": "/img/p/refined-sunflower-oil-1.webp",
+"count": 2
+},
+{
+"name": "Crunchy Bites",
+"slug": "crunchy-bites",
+"image": "/img/p/classic-salted-chips-1.webp",
+"count": 2
+},
+{
+"name": "Namkeen House",
+"slug": "namkeen-house",
+"image": "/img/p/aloo-bhujia-1.webp",
+"count": 2
+},
+{
+"name": "Munchwala",
+"slug": "munchwala",
+"image": "/img/p/butter-popcorn-1.webp",
+"count": 2
+},
+{
+"name": "Cocoa Craft",
+"slug": "cocoa-craft",
+"image": "/img/p/dark-chocolate-70-1.webp",
+"count": 2
+},
+{
+"name": "Brew Bharat",
+"slug": "brew-bharat",
+"image": "/img/p/instant-coffee-1.webp",
+"count": 2
+},
+{
+"name": "Fizzup",
+"slug": "fizzup",
+"image": "/img/p/cola-fizz-1.webp",
+"count": 2
+},
+{
+"name": "Fresh Mint",
+"slug": "fresh-mint",
+"image": "/img/p/soft-bristle-toothbrush-1.webp",
+"count": 2
+},
+{
+"name": "Aqua Life",
+"slug": "aqua-life",
+"image": "/img/p/aquarium-fish-food-1.webp",
+"count": 2
+},
+{
+"name": "Desi Poultry",
+"slug": "desi-poultry",
+"image": "/img/p/farm-fresh-eggs-1.webp",
+"count": 1
+},
+{
+"name": "Ghee Ghar",
+"slug": "ghee-ghar",
+"image": "/img/p/pure-desi-cow-ghee-1.webp",
+"count": 1
+},
+{
+"name": "Oliva Gold",
+"slug": "oliva-gold",
+"image": "/img/p/extra-virgin-olive-oil-1.webp",
+"count": 1
+},
+{
+"name": "Kerala Pure",
+"slug": "kerala-pure",
+"image": "/img/p/virgin-coconut-oil-1.webp",
+"count": 1
+},
+{
+"name": "Kaapi Co.",
+"slug": "kaapi-co",
+"image": "/img/p/filter-coffee-powder-1.webp",
+"count": 1
+},
+{
+"name": "SharpEdge",
+"slug": "sharpedge",
+"image": "/img/p/men-s-razor-3-blade-1.webp",
+"count": 1
+},
+{
+"name": "Boomtune",
+"slug": "boomtune",
+"image": "/img/p/bluetooth-speaker-1.webp",
+"count": 1
+},
+{
+"name": "ReadMore",
+"slug": "readmore",
+"image": "/img/p/story-book-collection-1.webp",
+"count": 1
+},
+{
+"name": "Whisker Co.",
+"slug": "whisker-co",
+"image": "/img/p/cat-food-ocean-fish-1.webp",
+"count": 1
+}
+]
+}
